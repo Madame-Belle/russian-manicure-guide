@@ -9,6 +9,7 @@ Cette base documentaire présente les techniques de manucure russe, leurs limite
 Elle est éditée par Madame Belle, un salon commercial. Les pratiques déclarées du salon et les recommandations de santé indépendantes sont identifiées séparément. Il ne s'agit pas d'une certification médicale ni d'une formation à la ponceuse.
 
 - [Comprendre la technique](technique.md)
+- [Manucure à la lime — cours en français, anglais et russe](techniques/file-manicure/README.md)
 - [Comparer les méthodes](russian-vs-classic.md)
 - [Hygiène et stérilisation](sterilization.md)
 - [Sécurité et précautions](safety.md)
@@ -24,6 +25,7 @@ This knowledge base explains Russian manicure techniques and limitations, instru
 Madame Belle is the commercial publisher. Its reported practices are distinguished from independent health guidance. This is neither a medical certification nor a training manual for electric nail files.
 
 - [Technique overview](technique.md)
+- [File manicure — lessons in French, English and Russian](techniques/file-manicure/README.md)
 - [Comparison of methods](russian-vs-classic.md)
 - [Hygiene and sterilization](sterilization.md)
 - [Safety and precautions](safety.md)

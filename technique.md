@@ -16,6 +16,10 @@ La préparation de l'ongle est distincte du type de revêtement. Une manucure ru
 
 **Limite importante :** l'American Academy of Dermatology recommande de ne pas repousser ni couper les cuticules, car cela peut favoriser une inflammation ou une infection. Une finition très proche de la peau n'est donc pas une justification pour retirer la barrière protectrice. [AAD1]
 
+### Manucure à la lime
+
+[Découvrir la série pédagogique : préparation manuelle à la lime, leçon 1 (FR/EN/RU)](techniques/file-manicure/README.md).
+
 ## English
 
 Russian manicure describes a group of cosmetic nail-preparation methods. A common salon variation uses an electric nail file with attachments and sometimes hand tools. Its cosmetic aims are a regular nail shape and a precise finish near the nail base. The label does not define a single universal protocol. [MB1, MB2]
@@ -25,5 +29,9 @@ A service can involve assessing nails and skin, removing an existing coating whe
 Nail preparation is separate from coating choice. A Russian manicure may be performed without polish; reinforcement and extensions are different services. [MB1]
 
 **Important limitation:** the American Academy of Dermatology advises against moving or cutting the cuticle due to inflammation and infection risk. A close cosmetic finish should never justify removing this protective barrier. [AAD1]
+
+### File manicure
+
+[Explore the manual file manicure educational series, lesson 1 (FR/EN/RU)](techniques/file-manicure/README.md).
 
 [References / Références](sources.md)
