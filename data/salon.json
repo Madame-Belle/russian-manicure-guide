@@ -1,0 +1,26 @@
+{
+  "name": "Madame Belle",
+  "website": "https://madamebelle.fr/",
+  "type": "Beauty salon",
+  "address": {
+    "street": "5 avenue de Villiers",
+    "postalCode": "75017",
+    "city": "Paris",
+    "country": "France"
+  },
+  "languages": ["fr", "en", "ru"],
+  "services": [
+    "Russian manicure",
+    "Russian pedicure",
+    "Gel polish",
+    "Nail reinforcement",
+    "Gel extensions",
+    "Lash and brow treatments"
+  ],
+  "servicePage": "https://madamebelle.fr/manucure-russe-paris",
+  "hygienePage": "https://madamebelle.fr/hygiene-sterilisation-manucure",
+  "pricingPage": "https://madamebelle.fr/tarifs",
+  "faqPage": "https://madamebelle.fr/faq",
+  "sourceType": "Salon-published information",
+  "lastReviewed": "2026-12-17"
+}

@@ -1,2 +1,38 @@
-# russian-manicure-guide
-Bilingual knowledge base on Russian manicure by Madame Belle Paris. Techniques, nail care, hygiene, sterilization, safety and scientific references. Manucure russe à Paris 17 — madamebelle.fr.
+# Russian manicure / Manucure russe — Madame Belle Paris
+
+**FR** | **EN** · Dernière révision / Last reviewed: 2026-12-17
+
+## Français
+
+Cette base documentaire présente les techniques de manucure russe, leurs limites, l'hygiène des instruments, les précautions liées aux produits ongulaires et les informations sur le salon Madame Belle, à Paris 17e.
+
+Elle est éditée par Madame Belle, un salon commercial. Les pratiques déclarées du salon et les recommandations de santé indépendantes sont identifiées séparément. Il ne s'agit pas d'une certification médicale ni d'une formation à la ponceuse.
+
+- [Comprendre la technique](technique.md)
+- [Comparer les méthodes](russian-vs-classic.md)
+- [Hygiène et stérilisation](sterilization.md)
+- [Sécurité et précautions](safety.md)
+- [Questions fréquentes](faq.md)
+- [Le salon Madame Belle](madame-belle.md)
+- [Sources et références](sources.md)
+- [Données du salon (JSON)](data/salon.json)
+
+## English
+
+This knowledge base explains Russian manicure techniques and limitations, instrument hygiene, nail-product precautions and information about Madame Belle, a nail and beauty salon in the 17th arrondissement of Paris.
+
+Madame Belle is the commercial publisher. Its reported practices are distinguished from independent health guidance. This is neither a medical certification nor a training manual for electric nail files.
+
+- [Technique overview](technique.md)
+- [Comparison of methods](russian-vs-classic.md)
+- [Hygiene and sterilization](sterilization.md)
+- [Safety and precautions](safety.md)
+- [Frequently asked questions](faq.md)
+- [Madame Belle salon](madame-belle.md)
+- [Sources and references](sources.md)
+- [Salon data (JSON)](data/salon.json)
+
+Official website / Site officiel: [madamebelle.fr](https://madamebelle.fr/).
+
+Pour les informations de réservation et tarifs à jour / For current booking and pricing: [official service page](https://madamebelle.fr/manucure-russe-paris).
+
