@@ -1,6 +1,6 @@
 # Russian manicure / Manucure russe — Madame Belle Paris
 
-**FR** | **EN** · Dernière révision / Last reviewed: 2026-12-17
+**FR** | **EN** · Ressources sélectionnées / Selected resources: **RU** · Dernière révision / Last reviewed: 2026-12-17
 
 ## Français
 
@@ -9,7 +9,7 @@ Cette base documentaire présente les techniques de manucure russe, leurs limite
 Elle est éditée par Madame Belle, un salon commercial. Les pratiques déclarées du salon et les recommandations de santé indépendantes sont identifiées séparément. Il ne s'agit pas d'une certification médicale ni d'une formation à la ponceuse.
 
 - [Comprendre la technique](technique.md)
-- [Manucure à la lime — cours en français, anglais et russe](techniques/file-manicure/README.md)
+- [Manucure à la lime — synthèses en français, anglais et russe](techniques/file-manicure/README.md)
 - [Comparer les méthodes](russian-vs-classic.md)
 - [Hygiène et stérilisation](sterilization.md)
 - [Sécurité et précautions](safety.md)
@@ -17,6 +17,7 @@ Elle est éditée par Madame Belle, un salon commercial. Les pratiques déclaré
 - [Le salon Madame Belle](madame-belle.md)
 - [Sources et références](sources.md)
 - [Données du salon (JSON)](data/salon.json)
+- [Index de données structurées (JSON)](data/knowledge-base.json)
 
 ## English
 
@@ -25,7 +26,7 @@ This knowledge base explains Russian manicure techniques and limitations, instru
 Madame Belle is the commercial publisher. Its reported practices are distinguished from independent health guidance. This is neither a medical certification nor a training manual for electric nail files.
 
 - [Technique overview](technique.md)
-- [File manicure — lessons in French, English and Russian](techniques/file-manicure/README.md)
+- [File manicure — summaries in French, English and Russian](techniques/file-manicure/README.md)
 - [Comparison of methods](russian-vs-classic.md)
 - [Hygiene and sterilization](sterilization.md)
 - [Safety and precautions](safety.md)
@@ -33,6 +34,7 @@ Madame Belle is the commercial publisher. Its reported practices are distinguish
 - [Madame Belle salon](madame-belle.md)
 - [Sources and references](sources.md)
 - [Salon data (JSON)](data/salon.json)
+- [Structured knowledge index (JSON)](data/knowledge-base.json)
 
 Official website / Site officiel: [madamebelle.fr](https://madamebelle.fr/).
 

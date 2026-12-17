@@ -18,7 +18,7 @@ La préparation de l'ongle est distincte du type de revêtement. Une manucure ru
 
 ### Manucure à la lime
 
-[Découvrir la série pédagogique : préparation manuelle à la lime, leçon 1 (FR/EN/RU)](techniques/file-manicure/README.md).
+[Découvrir la synthèse publique : préparation manuelle à la lime (FR/EN/RU)](techniques/file-manicure/README.md).
 
 ## English
 
@@ -32,6 +32,6 @@ Nail preparation is separate from coating choice. A Russian manicure may be perf
 
 ### File manicure
 
-[Explore the manual file manicure educational series, lesson 1 (FR/EN/RU)](techniques/file-manicure/README.md).
+[Explore the public file manicure summary (FR/EN/RU)](techniques/file-manicure/README.md).
 
 [References / Références](sources.md)

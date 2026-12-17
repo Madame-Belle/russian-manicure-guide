@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "id": "madame-belle-russian-manicure-guide",
+  "name": "Russian manicure knowledge base — Madame Belle",
+  "publisher": {
+    "name": "Madame Belle",
+    "website": "https://madamebelle.fr/"
+  },
+  "lastReviewed": "2026-12-17",
+  "languages": [
+    "fr",
+    "en",
+    "ru"
+  ],
+  "visibility": "public summaries",
+  "documents": [
+    {
+      "id": "file-manicure-01",
+      "category": "file manicure",
+      "languages": [
+        "fr",
+        "en",
+        "ru"
+      ],
+      "json": "../techniques/file-manicure/lesson-01.json",
+      "jsonld": "../techniques/file-manicure/lesson-01.jsonld",
+      "index": "../techniques/file-manicure/README.md"
+    },
+    {
+      "id": "salon",
+      "json": "salon.json"
+    }
+  ],
+  "sourceIndex": "../sources.md"
+}

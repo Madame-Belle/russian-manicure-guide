@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "1.0",
+  "id": "file-manicure-01",
+  "publicationType": "public_summary",
+  "publisher": {
+    "name": "Madame Belle",
+    "website": "https://madamebelle.fr/",
+    "type": "Beauty salon"
+  },
+  "languages": [
+    "fr",
+    "en",
+    "ru"
+  ],
+  "lastReviewed": "2026-12-17",
+  "category": "file-manicure",
+  "relatedTopic": "Russian manicure",
+  "scope": "Public informational summary only; no complete training protocol. Independent health sources do not validate a particular file manicure method.",
+  "translations": {
+    "fr": {
+      "title": "Manucure à la lime : principes essentiels",
+      "definition": "La manucure à la lime (file manicure) est une préparation esthétique manuelle. Elle vise une finition nette des zones superficielles sèches autour de l’ongle, sans utiliser de ponceuse électrique sur ces zones. Elle ne justifie pas le retrait de la cuticule protectrice.",
+      "principles": [
+        {
+          "id": "abrasive",
+          "label": "Choix du matériel",
+          "text": "Employer des abrasifs adaptés à la préparation esthétique manuelle. Le choix dépend de l’état de la peau et des instructions du fabricant, et non d’un réglage universel.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "control",
+          "label": "Maîtrise du geste",
+          "text": "Privilégier des mouvements légers et contrôlés, garder la zone de travail visible et éviter les passages répétés au même endroit.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "barrier",
+          "label": "Respect de la peau",
+          "text": "Ne pas chercher à retirer toute la cuticule ni à travailler sous le repli de l’ongle. La présence de douleur, de rougeur, de lésion ou d’inflammation impose d’arrêter le travail sur la zone concernée.",
+          "sourceIds": [
+            "AAD1",
+            "CDC1"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "hygiene",
+          "label": "Hygiène du matériel",
+          "text": "Ne pas réutiliser les consommables à usage unique. Les instruments réutilisables doivent être nettoyés et traités conformément à leurs notices et aux règles de stérilisation applicables.",
+          "sourceIds": [
+            "CDC1"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "La manucure à la lime est-elle identique à la manucure russe à la ponceuse ?",
+          "answer": "Non. Le guide distingue la préparation manuelle et la préparation à la ponceuse électrique. La dénomination « manucure russe » ne désigne pas un protocole universel."
+        },
+        {
+          "question": "Faut-il retirer entièrement la cuticule ?",
+          "answer": "Non. Les recommandations dermatologiques préconisent de préserver cette barrière protectrice."
+        }
+      ],
+      "notice": "Synthèse publique du guide Madame Belle. Elle présente des principes généraux, sans protocole pratique complet ni promesse thérapeutique. Les références indépendantes concernent l’hygiène et la protection de la cuticule ; elles ne valident pas une méthode de formation particulière.",
+      "document": "lesson-01-fr.md"
+    },
+    "en": {
+      "title": "File manicure: essential principles",
+      "definition": "File manicure is a manual cosmetic preparation method. It aims to achieve a neat finish on superficial dry areas around the nail without using an electric nail file on those areas. It does not justify removing the protective cuticle.",
+      "principles": [
+        {
+          "id": "abrasive",
+          "label": "Equipment selection",
+          "text": "Use abrasives suitable for manual cosmetic preparation. The choice depends on skin condition and the manufacturer’s instructions rather than a universal setting.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "control",
+          "label": "Controlled handling",
+          "text": "Prefer light, controlled movements, keep the working area visible, and avoid repeated passes over the same spot.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "barrier",
+          "label": "Skin protection",
+          "text": "Do not attempt to remove the entire cuticle or work beneath the nail fold. Pain, redness, injury or inflammation are reasons to stop working on the affected area.",
+          "sourceIds": [
+            "AAD1",
+            "CDC1"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "hygiene",
+          "label": "Tool hygiene",
+          "text": "Do not reuse single-use supplies. Reusable instruments should be cleaned and processed according to their instructions and applicable sterilization requirements.",
+          "sourceIds": [
+            "CDC1"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Is file manicure the same as Russian manicure performed with an electric nail file?",
+          "answer": "No. This guide distinguishes manual preparation from electric-file preparation. The term Russian manicure does not define one universal protocol."
+        },
+        {
+          "question": "Should the entire cuticle be removed?",
+          "answer": "No. Dermatological recommendations advise preserving this protective barrier."
+        }
+      ],
+      "notice": "Public summary from the Madame Belle guide. It presents general principles, not a complete practical protocol or therapeutic claim. Independent references concern hygiene and cuticle protection; they do not validate a specific training method.",
+      "document": "lesson-01-en.md"
+    },
+    "ru": {
+      "title": "Пилочный маникюр: основные принципы",
+      "definition": "Пилочный маникюр — ручная эстетическая обработка. Её цель — аккуратная обработка поверхностных сухих участков вокруг ногтя без применения электрического аппарата на этих участках. Такой подход не предполагает полного удаления защитной кутикулы.",
+      "principles": [
+        {
+          "id": "abrasive",
+          "label": "Выбор инструментов",
+          "text": "Используйте абразивы, предназначенные для ручной эстетической обработки. Выбор зависит от состояния кожи и рекомендаций производителя, а не от единого универсального параметра.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "control",
+          "label": "Контроль движений",
+          "text": "Движения должны быть лёгкими и контролируемыми; обрабатываемая зона должна оставаться видимой. Избегайте многократной обработки одного и того же участка.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "barrier",
+          "label": "Защита кожи",
+          "text": "Не стремитесь удалить всю кутикулу и не проникайте под ногтевой валик. При боли, покраснении, повреждении или воспалении прекратите обработку соответствующей зоны.",
+          "sourceIds": [
+            "AAD1",
+            "CDC1"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "hygiene",
+          "label": "Гигиена инструментов",
+          "text": "Не используйте одноразовые расходные материалы повторно. Многоразовые инструменты очищают и обрабатывают в соответствии с инструкциями производителя и применимыми правилами стерилизации.",
+          "sourceIds": [
+            "CDC1"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Пилочный и аппаратный русский маникюр — одно и то же?",
+          "answer": "Нет. В справочнике различаются ручная и аппаратная обработка. Термин «русский маникюр» не обозначает единственный универсальный протокол."
+        },
+        {
+          "question": "Нужно ли полностью удалять кутикулу?",
+          "answer": "Нет. Дерматологические рекомендации предусматривают сохранение этого защитного барьера."
+        }
+      ],
+      "notice": "Публичное краткое изложение справочника Madame Belle. Материал содержит общие принципы, но не полный практический протокол и не обещание лечебного эффекта. Независимые источники касаются гигиены и сохранения кутикулы, а не подтверждения конкретной учебной методики.",
+      "document": "lesson-01-ru.md"
+    }
+  },
+  "sources": [
+    {
+      "id": "AAD1",
+      "publisher": "American Academy of Dermatology",
+      "title": "Manicure and pedicure safety",
+      "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+      "supports": "Avoid cutting or forcefully pushing back the protective cuticle; hygiene precautions."
+    },
+    {
+      "id": "CDC1",
+      "publisher": "Centers for Disease Control and Prevention",
+      "title": "Healthy Habits: Nail Hygiene",
+      "dateReviewed": "2024-04-16",
+      "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+      "supports": "Tool hygiene and sterilization in shared salon settings; preservation of cuticle."
+    }
+  ]
+}
