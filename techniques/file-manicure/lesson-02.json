@@ -1,0 +1,183 @@
+{
+  "schemaVersion": "1.0",
+  "id": "file-manicure-02",
+  "publicationType": "public_summary",
+  "publisher": {
+    "name": "Madame Belle",
+    "website": "https://madamebelle.fr/",
+    "type": "Beauty salon"
+  },
+  "languages": [
+    "fr",
+    "en",
+    "ru"
+  ],
+  "lastReviewed": "2026-12-17",
+  "category": "file-manicure",
+  "relatedTopic": "Russian manicure",
+  "scope": "Original public summary of ergonomics and cuticle protection; not a third-party protocol or medically validated technique.",
+  "translations": {
+    "fr": {
+      "title": "Manucure à la lime : positionnement et maîtrise des gestes",
+      "definition": "Une préparation manuelle demande une bonne visibilité de la zone de travail, un positionnement confortable des mains et des gestes contrôlés. L'ergonomie concerne à la fois la précision du travail et la santé professionnelle.",
+      "principles": [
+        {
+          "id": "position",
+          "label": "Installer le poste",
+          "text": "Ajuster l'éclairage et la hauteur du siège ; soutenir la main de la cliente sur un appui confortable afin d'éviter de se pencher excessivement.",
+          "sourceIds": [
+            "OSHA1"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "visibility",
+          "label": "Maintenir une bonne visibilité",
+          "text": "Repositionner la main et s'arrêter pour observer la zone si elle n'est plus clairement visible. Ne pas poursuivre un geste à l'aveugle.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "repetition",
+          "label": "Limiter les contraintes répétitives",
+          "text": "Éviter une prise excessivement crispée et prévoir des changements de position et des pauses lorsque cela est possible.",
+          "sourceIds": [
+            "OSHA1"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "protection",
+          "label": "Préserver la cuticule",
+          "text": "La recherche d'un contour net ne doit pas conduire à retirer la barrière protectrice ni à abraser la peau vivante.",
+          "sourceIds": [
+            "CDC-NH"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Pourquoi ajuster la hauteur de la main ?",
+          "answer": "Un appui adapté et un éclairage suffisant limitent le besoin de se pencher et améliorent la visibilité du poste."
+        }
+      ],
+      "notice": "Fiche originale de synthèse éditée par Madame Belle, fondée sur des principes généraux d'ergonomie et d'hygiène. Elle ne contient pas de protocole de formation tiers et ne remplace pas un apprentissage pratique encadré.",
+      "document": "lesson-02-fr.md"
+    },
+    "en": {
+      "title": "File manicure: hand positioning and movement control",
+      "definition": "Manual nail preparation requires visibility of the work area, comfortable hand positioning and controlled movements. Ergonomics concerns both work precision and occupational health.",
+      "principles": [
+        {
+          "id": "position",
+          "label": "Set up the workstation",
+          "text": "Adjust lighting and chair height; support the client's hand comfortably to reduce excessive leaning.",
+          "sourceIds": [
+            "OSHA1"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "visibility",
+          "label": "Maintain clear visibility",
+          "text": "Reposition the hand and stop to inspect the area whenever it is no longer clearly visible. Avoid working without a clear view.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "repetition",
+          "label": "Reduce repetitive strain",
+          "text": "Avoid an excessively tense grip and change positions or take breaks when possible.",
+          "sourceIds": [
+            "OSHA1"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "protection",
+          "label": "Protect the cuticle",
+          "text": "A neat cosmetic outline should not require removing the protective barrier or abrading living skin.",
+          "sourceIds": [
+            "CDC-NH"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Why adjust the height of the client's hand?",
+          "answer": "Suitable support and lighting reduce the need to lean over and improve workplace visibility."
+        }
+      ],
+      "notice": "Original educational summary published by Madame Belle, based on general ergonomics and hygiene principles. It does not contain a third-party training protocol and does not replace supervised practical instruction.",
+      "document": "lesson-02-en.md"
+    },
+    "ru": {
+      "title": "Пилочный маникюр: постановка рук и контроль движений",
+      "definition": "Ручная подготовка ногтей требует хорошего обзора рабочей зоны, удобного положения рук и контролируемых движений. Эргономика важна как для точности работы, так и для здоровья мастера.",
+      "principles": [
+        {
+          "id": "position",
+          "label": "Организация рабочего места",
+          "text": "Настройте освещение и высоту стула; обеспечьте удобную опору для руки клиента, чтобы меньше наклоняться.",
+          "sourceIds": [
+            "OSHA1"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "visibility",
+          "label": "Хороший обзор",
+          "text": "Меняйте положение руки и останавливайтесь для осмотра, если рабочая зона плохо видна. Не выполняйте движения вслепую.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "repetition",
+          "label": "Снижение повторяющейся нагрузки",
+          "text": "Избегайте чрезмерно напряжённого захвата, меняйте положение тела и по возможности делайте перерывы.",
+          "sourceIds": [
+            "OSHA1"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "protection",
+          "label": "Сохранение кутикулы",
+          "text": "Стремление к аккуратному контуру не должно приводить к удалению защитного барьера или абразивной обработке живой кожи.",
+          "sourceIds": [
+            "CDC-NH"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Зачем менять высоту положения руки клиента?",
+          "answer": "Удобная опора и достаточное освещение помогают меньше наклоняться и улучшают обзор рабочей зоны."
+        }
+      ],
+      "notice": "Оригинальное краткое изложение Madame Belle, основанное на общих принципах эргономики и гигиены. Оно не содержит чужой учебной методики и не заменяет практическое обучение под наблюдением специалиста.",
+      "document": "lesson-02-ru.md"
+    }
+  },
+  "sources": [
+    {
+      "id": "OSHA1",
+      "publisher": "Occupational Safety and Health Administration",
+      "title": "Health Hazards in Nail Salons — Awkward Positions and Repetitive Motions",
+      "url": "https://www.osha.gov/nail-salons/positions-motions",
+      "accessed": "2026-12-17",
+      "supports": "Workstation ergonomics and repetitive motion prevention"
+    },
+    {
+      "id": "CDC-NH",
+      "publisher": "Centers for Disease Control and Prevention",
+      "title": "Healthy Habits: Nail Hygiene",
+      "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+      "dateReviewed": "2024-04-16",
+      "supports": "Cuticle preservation and tool hygiene"
+    }
+  ]
+}

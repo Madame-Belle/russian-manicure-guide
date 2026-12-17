@@ -16,4 +16,12 @@ Public educational summaries in French, English and Russian. Full practical cour
 - [Structured knowledge (JSON)](lesson-01.json)
 - [Semantic metadata (JSON-LD / Schema.org)](lesson-01.jsonld)
 
+## Урок 2 / Leçon 2 / Lesson 2
+
+- [Русский — постановка рук и контроль движений](lesson-02-ru.md)
+- [Français — positionnement et maîtrise des gestes](lesson-02-fr.md)
+- [English — hand positioning and movement control](lesson-02-en.md)
+- [Structured knowledge (JSON)](lesson-02.json)
+- [Semantic metadata (JSON-LD / Schema.org)](lesson-02.jsonld)
+
 [Guide / Справочник](../../README.md) · [Hygiène / Hygiene](../../sterilization.md) · [Sources](../../sources.md)

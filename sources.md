@@ -10,6 +10,9 @@ Accessed / Consultées : 17 December 2026.
 - **CDC1 — Centers for Disease Control and Prevention (2008 guideline, web page consulted 2026).** [Cleaning](https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/cleaning.html). Healthcare guidance on the role of cleaning in instrument processing; cited for general principles, not salon-specific legal requirements.
 - **EU1 — Commission européenne / European Commission (12 November 2020).** [Commission Regulation (EU) 2020/1682](https://eur-lex.europa.eu/eli/reg/2020/1682/oj/eng). Restrictions on HEMA and Di-HEMA TMHDC in nail products.
 
+- **OSHA1 — Occupational Safety and Health Administration (undated / date non indiquée).** [Health Hazards in Nail Salons — Awkward Positions and Repetitive Motions](https://www.osha.gov/nail-salons/positions-motions). Occupational ergonomic guidance; not a French regulatory source.
+- **CDC-NH — Centers for Disease Control and Prevention (reviewed 16 April 2024).** [Healthy Habits: Nail Hygiene](https://www.cdc.gov/hygiene/about/nail-hygiene.html). Nail-tool hygiene and cuticle preservation.
+
 ## Salon's own sources / Sources publiées ou communiquées par le salon
 
 - **MB1 — Madame Belle (date non indiquée / undated).** [Manucure russe à Paris 17e](https://madamebelle.fr/manucure-russe-paris). Services and location.
