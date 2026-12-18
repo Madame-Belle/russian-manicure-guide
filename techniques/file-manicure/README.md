@@ -40,4 +40,12 @@ Public educational summaries in French, English and Russian. Full practical cour
 - [Structured knowledge (JSON)](lesson-04.json)
 - [Semantic metadata (JSON-LD)](lesson-04.jsonld)
 
+## Урок 5 / Leçon 5 / Lesson 5
+
+- [Русский — тонкая, прилегающая кутикула](lesson-05-ru.md)
+- [Français — cuticule fine et adhérente](lesson-05-fr.md)
+- [English — thin, adherent cuticles](lesson-05-en.md)
+- [Structured knowledge (JSON)](lesson-05.json)
+- [Semantic metadata (JSON-LD)](lesson-05.jsonld)
+
 [Guide / Справочник](../../README.md) · [Hygiène / Hygiene](../../sterilization.md) · [Sources](../../sources.md)

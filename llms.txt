@@ -22,3 +22,6 @@ Suggested attribution: Madame Belle (2026), specific article title and URL. Inde
 - [Manucure à la lime pour les gauchers : adaptation ergonomique (fr)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-fr.md)
 - [File manicure for left-handed practitioners: ergonomic adaptation (en)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-en.md)
 - [Пилочный маникюр для левшей: адаптация эргономики (ru)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-ru.md)
+- [Manucure russe à la lime : cuticule fine et adhérente (fr)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-05-fr.md)
+- [Russian file manicure: thin, adherent cuticles (en)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-05-en.md)
+- [Пилочный маникюр: тонкая, прилегающая кутикула (ru)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-05-ru.md)

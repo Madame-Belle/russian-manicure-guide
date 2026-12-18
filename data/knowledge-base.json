@@ -63,6 +63,18 @@
       "index": "../techniques/file-manicure/README.md"
     },
     {
+      "id": "file-manicure-05",
+      "category": "file manicure",
+      "languages": [
+        "fr",
+        "en",
+        "ru"
+      ],
+      "json": "../techniques/file-manicure/lesson-05.json",
+      "jsonld": "../techniques/file-manicure/lesson-05.jsonld",
+      "index": "../techniques/file-manicure/README.md"
+    },
+    {
       "id": "salon",
       "json": "salon.json"
     }
