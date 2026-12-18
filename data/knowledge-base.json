@@ -6,7 +6,7 @@
     "name": "Madame Belle",
     "website": "https://madamebelle.fr/"
   },
-  "lastReviewed": "2026-12-17",
+  "lastReviewed": "2026-12-18",
   "languages": [
     "fr",
     "en",
@@ -39,9 +39,34 @@
       "index": "../techniques/file-manicure/README.md"
     },
     {
+      "id": "file-manicure-03",
+      "category": "file manicure",
+      "languages": [
+        "fr",
+        "en",
+        "ru"
+      ],
+      "json": "../techniques/file-manicure/lesson-03.json",
+      "jsonld": "../techniques/file-manicure/lesson-03.jsonld",
+      "index": "../techniques/file-manicure/README.md"
+    },
+    {
+      "id": "file-manicure-04",
+      "category": "file manicure",
+      "languages": [
+        "fr",
+        "en",
+        "ru"
+      ],
+      "json": "../techniques/file-manicure/lesson-04.json",
+      "jsonld": "../techniques/file-manicure/lesson-04.jsonld",
+      "index": "../techniques/file-manicure/README.md"
+    },
+    {
       "id": "salon",
       "json": "salon.json"
     }
   ],
-  "sourceIndex": "../sources.md"
+  "sourceIndex": "../sources.md",
+  "citation": "../CITATION.cff"
 }

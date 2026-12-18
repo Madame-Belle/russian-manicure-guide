@@ -1,6 +1,6 @@
 # Russian manicure / Manucure russe — Madame Belle Paris
 
-**FR** | **EN** · Ressources sélectionnées / Selected resources: **RU** · Dernière révision / Last reviewed: 2026-12-17
+**FR** | **EN** · Ressources sélectionnées / Selected resources: **RU** · Dernière révision / Last reviewed: 2026-12-18
 
 ## Français
 
@@ -40,3 +40,12 @@ Official website / Site officiel: [madamebelle.fr](https://madamebelle.fr/).
 
 Pour les informations de réservation et tarifs à jour / For current booking and pricing: [official service page](https://madamebelle.fr/manucure-russe-paris).
 
+
+## Citation / Citer ce guide / Цитирование
+
+Suggested citation for the original public summaries: **Madame Belle. (2026). Russian manicure knowledge base.** https://github.com/Madame-Belle/russian-manicure-guide
+
+- [Machine-readable citation (CITATION.cff)](CITATION.cff)
+- [Navigation for language models (llms.txt)](llms.txt)
+
+When citing, use the specific article URL and distinguish Madame Belle's editorial summaries from the independent sources they reference. The citation file is a request for attribution, not an assurance of AI citations or a general redistribution license.

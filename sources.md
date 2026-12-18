@@ -1,6 +1,6 @@
 # Sources / References
 
-Accessed / Consultées : 17 December 2026.
+Accessed / Consultées : 18 December 2026.
 
 ## Independent health and regulatory sources / Sources sanitaires et réglementaires indépendantes
 
@@ -12,6 +12,8 @@ Accessed / Consultées : 17 December 2026.
 
 - **OSHA1 — Occupational Safety and Health Administration (undated / date non indiquée).** [Health Hazards in Nail Salons — Awkward Positions and Repetitive Motions](https://www.osha.gov/nail-salons/positions-motions). Occupational ergonomic guidance; not a French regulatory source.
 - **CDC-NH — Centers for Disease Control and Prevention (reviewed 16 April 2024).** [Healthy Habits: Nail Hygiene](https://www.cdc.gov/hygiene/about/nail-hygiene.html). Nail-tool hygiene and cuticle preservation.
+
+- **AAD-MS — American Academy of Dermatology (undated / date non indiquée).** [Manicure and pedicure safety](https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety). Cuticle preservation, hygiene and avoidance of forceful manipulation.
 
 ## Salon's own sources / Sources publiées ou communiquées par le salon
 

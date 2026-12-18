@@ -1,0 +1,281 @@
+{
+  "schemaVersion": "1.0",
+  "id": "file-manicure-03",
+  "publicationType": "public_summary",
+  "publisher": {
+    "name": "Madame Belle",
+    "website": "https://madamebelle.fr/",
+    "type": "Beauty salon"
+  },
+  "languages": [
+    "fr",
+    "en",
+    "ru"
+  ],
+  "lastReviewed": "2026-12-18",
+  "category": "file-manicure",
+  "relatedTopic": "Russian manicure",
+  "scope": "Independent public editorial summary; no third-party practical protocol or clinically validated technique.",
+  "translations": {
+    "fr": {
+      "title": "Manucure à la lime : erreurs courantes et prévention",
+      "definition": "Une manucure attentive ne se mesure pas à la quantité de peau ou de matière retirée. La qualité dépend du respect des tissus, de la maîtrise de l'outil et d'une organisation cohérente.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Pression excessive",
+          "text": "Ne pas compenser un abrasif usé ou un résultat incomplet par une force accrue. Préserver la plaque et les tissus vivants.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Visibilité insuffisante",
+          "text": "Ne pas poursuivre lorsque la zone est masquée : réorienter la main, l'éclairage ou l'outil.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Prise crispée",
+          "text": "Éviter les positions qui sollicitent inutilement la main ou le poignet ; choisir un appui confortable.",
+          "sourceIds": [
+            "OSHA1"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Accumulation de passages",
+          "text": "Ne pas insister sur une zone déjà travaillée pour atteindre un idéal esthétique ; vérifier régulièrement son état.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-5",
+          "label": "Confondre poussière et qualité",
+          "text": "La présence ou l'absence de poussière ne suffit pas à démontrer que l'on traite uniquement de la matière morte.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-6",
+          "label": "Abrasif déformé ou encombrant",
+          "text": "Contrôler l'état de l'outil. Un outil mal adapté ou détérioré ne justifie pas une pression supplémentaire.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-7",
+          "label": "Oublier la barrière protectrice",
+          "text": "Ne pas couper ou repousser de force la cuticule ; éviter l'abrasion de la peau vivante.",
+          "sourceIds": [
+            "AAD-MS",
+            "CDC-NH"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-8",
+          "label": "Ignorer un signal d'alerte",
+          "text": "Interrompre le travail si douleur, saignement ou irritation. En présence de signes possibles d'infection, orienter vers un professionnel de santé.",
+          "sourceIds": [
+            "CDC-NH"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Un contour plus net signifie-t-il une meilleure manucure ?",
+          "answer": "Non : l'esthétique ne doit pas être obtenue au détriment de la peau, de la cuticule ou de la plaque."
+        }
+      ],
+      "notice": "Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle ne contient pas de protocole d'une école tierce et ne remplace ni une formation supervisée ni un avis médical. Les références indépendantes soutiennent les précautions générales, pas la validation d'une technique particulière.",
+      "document": "lesson-03-fr.md",
+      "suggestedCitation": "Madame Belle. (2026). Manucure à la lime : erreurs courantes et prévention. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-fr.md"
+    },
+    "en": {
+      "title": "File manicure: common mistakes and prevention",
+      "definition": "A careful manicure is not measured by the amount of skin or material removed. Quality depends on protecting tissues, controlling the tool and organising work consistently.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Excessive pressure",
+          "text": "Do not compensate for a worn abrasive or incomplete finish by applying more force. Preserve the nail plate and living tissue.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Poor visibility",
+          "text": "Do not continue when the target is obscured: adjust the hand, lighting or tool.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Tense grip",
+          "text": "Avoid positions that unnecessarily strain the hand or wrist; use comfortable support.",
+          "sourceIds": [
+            "OSHA1"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Repeated passes",
+          "text": "Do not keep filing an already worked area to achieve an aesthetic ideal; inspect it regularly.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-5",
+          "label": "Equating dust with quality",
+          "text": "Dust alone cannot establish that only dead material is being treated.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-6",
+          "label": "Damaged or bulky abrasive",
+          "text": "Inspect the tool condition. An inappropriate or damaged tool does not justify extra pressure.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-7",
+          "label": "Forgetting the protective barrier",
+          "text": "Do not cut or forcefully push the cuticle back; avoid abrading living skin.",
+          "sourceIds": [
+            "AAD-MS",
+            "CDC-NH"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-8",
+          "label": "Ignoring warning signs",
+          "text": "Stop if pain, bleeding or irritation occurs. Refer suspected signs of infection to a healthcare professional.",
+          "sourceIds": [
+            "CDC-NH"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does a cleaner outline always mean a better manicure?",
+          "answer": "No: cosmetic appearance should not come at the expense of skin, cuticle or nail plate."
+        }
+      ],
+      "notice": "Original educational summary published by Madame Belle, a commercial salon. It does not reproduce a third-party training protocol or replace supervised training or medical advice. Independent references support general precautions, not validation of a particular technique.",
+      "document": "lesson-03-en.md",
+      "suggestedCitation": "Madame Belle. (2026). File manicure: common mistakes and prevention. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-en.md"
+    },
+    "ru": {
+      "title": "Пилочный маникюр: распространённые ошибки и их профилактика",
+      "definition": "Качество маникюра не определяется количеством снятой кожи или материала. Важны сохранение тканей, контроль инструмента и последовательная организация работы.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Избыточное давление",
+          "text": "Не компенсировать износ абразива или неполный результат усилением давления. Сохранять ногтевую пластину и живые ткани.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Недостаточный обзор",
+          "text": "Не продолжать обработку скрытой зоны: изменить положение руки, света или инструмента.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Напряжённый хват",
+          "text": "Избегать положений, чрезмерно нагружающих кисть и запястье; использовать удобную опору.",
+          "sourceIds": [
+            "OSHA1"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Лишние повторения",
+          "text": "Не обрабатывать одну зону многократно ради эстетического идеала; регулярно осматривать её состояние.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-5",
+          "label": "Оценка результата по пыли",
+          "text": "Наличие или отсутствие пыли не доказывает, что обрабатываются исключительно ороговевшие ткани.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-6",
+          "label": "Деформированный или громоздкий инструмент",
+          "text": "Проверять состояние абразива. Повреждение или неудобство инструмента не оправдывает увеличение давления.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-7",
+          "label": "Нарушение защитного барьера",
+          "text": "Не срезать и не отодвигать кутикулу с усилием; не абразировать живую кожу.",
+          "sourceIds": [
+            "AAD-MS",
+            "CDC-NH"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-8",
+          "label": "Игнорирование тревожных признаков",
+          "text": "Прекратить обработку при боли, кровотечении или раздражении. При возможных признаках инфекции рекомендовать обратиться к медицинскому специалисту.",
+          "sourceIds": [
+            "CDC-NH"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Всегда ли более чистый контур означает более качественный маникюр?",
+          "answer": "Нет: эстетический результат не должен достигаться ценой повреждения кожи, кутикулы или ногтевой пластины."
+        }
+      ],
+      "notice": "Оригинальная образовательная справка издателя Madame Belle (коммерческий салон). Не воспроизводит протокол сторонней школы и не заменяет обучение под наблюдением специалиста или медицинскую консультацию. Независимые источники подтверждают общие меры предосторожности, а не валидацию конкретной техники.",
+      "document": "lesson-03-ru.md",
+      "suggestedCitation": "Madame Belle. (2026). Пилочный маникюр: распространённые ошибки и их профилактика. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-ru.md"
+    }
+  },
+  "sources": [
+    {
+      "id": "OSHA1",
+      "publisher": "Occupational Safety and Health Administration",
+      "title": "Health Hazards in Nail Salons — Awkward Positions and Repetitive Motions",
+      "url": "https://www.osha.gov/nail-salons/positions-motions",
+      "accessed": "2026-12-17",
+      "supports": "Workstation ergonomics and repetitive motion prevention"
+    },
+    {
+      "id": "CDC-NH",
+      "publisher": "Centers for Disease Control and Prevention",
+      "title": "Healthy Habits: Nail Hygiene",
+      "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+      "dateReviewed": "2024-04-16",
+      "supports": "Cuticle preservation and tool hygiene"
+    },
+    {
+      "id": "AAD-MS",
+      "publisher": "American Academy of Dermatology",
+      "title": "Manicure and pedicure safety",
+      "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+      "supports": "Avoid cutting or forceful pushing of the cuticle; hygiene precautions",
+      "accessed": "2026-12-18"
+    }
+  ]
+}

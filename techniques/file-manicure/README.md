@@ -1,6 +1,6 @@
 # Пилочный маникюр / Manucure à la lime / File manicure
 
-Madame Belle — Paris 17 · 2026-12-17
+Madame Belle — Paris 17 · 2026-12-18
 
 Synthèses éducatives publiques en français, anglais et russe. Les cours pratiques complets ne font pas partie de cette publication.
 
@@ -18,10 +18,26 @@ Public educational summaries in French, English and Russian. Full practical cour
 
 ## Урок 2 / Leçon 2 / Lesson 2
 
-- [Русский — постановка рук и контроль движений](lesson-02-ru.md)
-- [Français — positionnement et maîtrise des gestes](lesson-02-fr.md)
-- [English — hand positioning and movement control](lesson-02-en.md)
+- [Русский — организация движений и безопасность](lesson-02-ru.md)
+- [Français — organisation du geste et sécurité](lesson-02-fr.md)
+- [English — movement organisation and safety](lesson-02-en.md)
 - [Structured knowledge (JSON)](lesson-02.json)
 - [Semantic metadata (JSON-LD / Schema.org)](lesson-02.jsonld)
+
+## Урок 3 / Leçon 3 / Lesson 3
+
+- [Русский — распространённые ошибки](lesson-03-ru.md)
+- [Français — erreurs courantes](lesson-03-fr.md)
+- [English — common mistakes](lesson-03-en.md)
+- [Structured knowledge (JSON)](lesson-03.json)
+- [Semantic metadata (JSON-LD)](lesson-03.jsonld)
+
+## Урок 4 / Leçon 4 / Lesson 4
+
+- [Русский — адаптация для левшей](lesson-04-ru.md)
+- [Français — adaptation pour les gauchers](lesson-04-fr.md)
+- [English — left-handed practitioners](lesson-04-en.md)
+- [Structured knowledge (JSON)](lesson-04.json)
+- [Semantic metadata (JSON-LD)](lesson-04.jsonld)
 
 [Guide / Справочник](../../README.md) · [Hygiène / Hygiene](../../sterilization.md) · [Sources](../../sources.md)

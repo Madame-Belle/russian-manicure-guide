@@ -12,154 +12,205 @@
     "en",
     "ru"
   ],
-  "lastReviewed": "2026-12-17",
+  "lastReviewed": "2026-12-18",
   "category": "file-manicure",
   "relatedTopic": "Russian manicure",
-  "scope": "Original public summary of ergonomics and cuticle protection; not a third-party protocol or medically validated technique.",
+  "scope": "Independent public editorial summary; no third-party practical protocol or clinically validated technique.",
   "translations": {
     "fr": {
-      "title": "Manucure à la lime : positionnement et maîtrise des gestes",
-      "definition": "Une préparation manuelle demande une bonne visibilité de la zone de travail, un positionnement confortable des mains et des gestes contrôlés. L'ergonomie concerne à la fois la précision du travail et la santé professionnelle.",
+      "title": "Manucure à la lime : organisation du geste et sécurité",
+      "definition": "La préparation à la lime manuelle s'organise autour d'une observation initiale, d'un travail superficiel contrôlé et d'une vérification finale. Une finition cosmétique n'exige pas de retirer la cuticule protectrice.",
       "principles": [
         {
-          "id": "position",
-          "label": "Installer le poste",
-          "text": "Ajuster l'éclairage et la hauteur du siège ; soutenir la main de la cliente sur un appui confortable afin d'éviter de se pencher excessivement.",
+          "id": "principle-1",
+          "label": "Préparation",
+          "text": "Observer l'état apparent de la peau et de l'ongle, préparer un outil propre, un éclairage suffisant et un appui stable.",
           "sourceIds": [
+            "CDC-NH",
             "OSHA1"
           ],
           "evidenceType": "independent-guidance-and-editorial-precautions"
         },
         {
-          "id": "visibility",
-          "label": "Maintenir une bonne visibilité",
-          "text": "Repositionner la main et s'arrêter pour observer la zone si elle n'est plus clairement visible. Ne pas poursuivre un geste à l'aveugle.",
+          "id": "principle-2",
+          "label": "Organisation",
+          "text": "Prévoir des zones de travail distinctes : bord libre, pourtour et replis latéraux, puis inspection finale. Il s'agit d'une carte d'observation, non d'une prescription de limage.",
           "sourceIds": [],
           "evidenceType": "editorial-general-principle"
         },
         {
-          "id": "repetition",
-          "label": "Limiter les contraintes répétitives",
-          "text": "Éviter une prise excessivement crispée et prévoir des changements de position et des pauses lorsque cela est possible.",
+          "id": "principle-3",
+          "label": "Visibilité",
+          "text": "Réorienter la main lorsque nécessaire, garder la zone visible et interrompre le geste si le contrôle se perd.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-4",
+          "label": "Protection",
+          "text": "Ne pas abraser la peau vivante, amincir la plaque ni retirer la barrière cuticulaire. L'AAD déconseille toute coupe ou repousse forcée de la cuticule.",
+          "sourceIds": [
+            "AAD-MS",
+            "CDC-NH"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-5",
+          "label": "Ergonomie",
+          "text": "Éviter une prise crispée et les positions prolongées ; soutenir les bras et varier les positions si possible.",
           "sourceIds": [
             "OSHA1"
           ],
           "evidenceType": "independent-guidance-and-editorial-precautions"
         },
         {
-          "id": "protection",
-          "label": "Préserver la cuticule",
-          "text": "La recherche d'un contour net ne doit pas conduire à retirer la barrière protectrice ni à abraser la peau vivante.",
-          "sourceIds": [
-            "CDC-NH"
-          ],
-          "evidenceType": "independent-guidance-and-editorial-precautions"
+          "id": "principle-6",
+          "label": "Contrôle final",
+          "text": "Ne pas multiplier les passages pour obtenir un contour artificiellement parfait. Arrêter en cas de douleur, saignement ou irritation.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
         }
       ],
       "faq": [
         {
-          "question": "Pourquoi ajuster la hauteur de la main ?",
-          "answer": "Un appui adapté et un éclairage suffisant limitent le besoin de se pencher et améliorent la visibilité du poste."
+          "question": "Pourquoi organiser le travail par zones ?",
+          "answer": "Pour garder une vue dégagée et contrôler la finition sans répétitions inutiles."
         }
       ],
-      "notice": "Fiche originale de synthèse éditée par Madame Belle, fondée sur des principes généraux d'ergonomie et d'hygiène. Elle ne contient pas de protocole de formation tiers et ne remplace pas un apprentissage pratique encadré.",
-      "document": "lesson-02-fr.md"
+      "notice": "Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle ne contient pas de protocole d'une école tierce et ne remplace ni une formation supervisée ni un avis médical. Les références indépendantes soutiennent les précautions générales, pas la validation d'une technique particulière.",
+      "document": "lesson-02-fr.md",
+      "suggestedCitation": "Madame Belle. (2026). Manucure à la lime : organisation du geste et sécurité. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-fr.md"
     },
     "en": {
-      "title": "File manicure: hand positioning and movement control",
-      "definition": "Manual nail preparation requires visibility of the work area, comfortable hand positioning and controlled movements. Ergonomics concerns both work precision and occupational health.",
+      "title": "File manicure: movement organisation and safety",
+      "definition": "Manual file preparation involves initial observation, controlled superficial work and final inspection. A cosmetic finish does not require removal of the protective cuticle.",
       "principles": [
         {
-          "id": "position",
-          "label": "Set up the workstation",
-          "text": "Adjust lighting and chair height; support the client's hand comfortably to reduce excessive leaning.",
+          "id": "principle-1",
+          "label": "Preparation",
+          "text": "Inspect the visible condition of the skin and nail; prepare a clean tool, adequate lighting and stable support.",
           "sourceIds": [
+            "CDC-NH",
             "OSHA1"
           ],
           "evidenceType": "independent-guidance-and-editorial-precautions"
         },
         {
-          "id": "visibility",
-          "label": "Maintain clear visibility",
-          "text": "Reposition the hand and stop to inspect the area whenever it is no longer clearly visible. Avoid working without a clear view.",
+          "id": "principle-2",
+          "label": "Organisation",
+          "text": "Plan separate areas: free edge, nail perimeter and lateral folds, followed by a final inspection. This is an observation map, not a filing prescription.",
           "sourceIds": [],
           "evidenceType": "editorial-general-principle"
         },
         {
-          "id": "repetition",
-          "label": "Reduce repetitive strain",
-          "text": "Avoid an excessively tense grip and change positions or take breaks when possible.",
+          "id": "principle-3",
+          "label": "Visibility",
+          "text": "Reposition the hand when needed, keep the target visible and stop whenever control is lost.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-4",
+          "label": "Protection",
+          "text": "Do not abrade living skin, thin the nail plate or remove the cuticle barrier. The AAD advises against cutting or forcefully pushing back the cuticle.",
+          "sourceIds": [
+            "AAD-MS",
+            "CDC-NH"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-5",
+          "label": "Ergonomics",
+          "text": "Avoid a strained grip and sustained awkward posture; support the arms and vary positions when possible.",
           "sourceIds": [
             "OSHA1"
           ],
           "evidenceType": "independent-guidance-and-editorial-precautions"
         },
         {
-          "id": "protection",
-          "label": "Protect the cuticle",
-          "text": "A neat cosmetic outline should not require removing the protective barrier or abrading living skin.",
-          "sourceIds": [
-            "CDC-NH"
-          ],
-          "evidenceType": "independent-guidance-and-editorial-precautions"
+          "id": "principle-6",
+          "label": "Final check",
+          "text": "Avoid repeated passes merely to achieve an artificially perfect outline. Stop if pain, bleeding or irritation occurs.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
         }
       ],
       "faq": [
         {
-          "question": "Why adjust the height of the client's hand?",
-          "answer": "Suitable support and lighting reduce the need to lean over and improve workplace visibility."
+          "question": "Why organise work by area?",
+          "answer": "A clear view helps control the finish without unnecessary repetition."
         }
       ],
-      "notice": "Original educational summary published by Madame Belle, based on general ergonomics and hygiene principles. It does not contain a third-party training protocol and does not replace supervised practical instruction.",
-      "document": "lesson-02-en.md"
+      "notice": "Original educational summary published by Madame Belle, a commercial salon. It does not reproduce a third-party training protocol or replace supervised training or medical advice. Independent references support general precautions, not validation of a particular technique.",
+      "document": "lesson-02-en.md",
+      "suggestedCitation": "Madame Belle. (2026). File manicure: movement organisation and safety. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-en.md"
     },
     "ru": {
-      "title": "Пилочный маникюр: постановка рук и контроль движений",
-      "definition": "Ручная подготовка ногтей требует хорошего обзора рабочей зоны, удобного положения рук и контролируемых движений. Эргономика важна как для точности работы, так и для здоровья мастера.",
+      "title": "Пилочный маникюр: организация движений и безопасность",
+      "definition": "Ручная обработка пилкой включает предварительный осмотр, контролируемую поверхностную работу и итоговую проверку. Для аккуратного косметического результата не требуется удалять защитную кутикулу.",
       "principles": [
         {
-          "id": "position",
-          "label": "Организация рабочего места",
-          "text": "Настройте освещение и высоту стула; обеспечьте удобную опору для руки клиента, чтобы меньше наклоняться.",
+          "id": "principle-1",
+          "label": "Подготовка",
+          "text": "Оценить видимое состояние кожи и ногтя, подготовить чистый инструмент, хорошее освещение и устойчивую опору.",
           "sourceIds": [
+            "CDC-NH",
             "OSHA1"
           ],
           "evidenceType": "independent-guidance-and-editorial-precautions"
         },
         {
-          "id": "visibility",
-          "label": "Хороший обзор",
-          "text": "Меняйте положение руки и останавливайтесь для осмотра, если рабочая зона плохо видна. Не выполняйте движения вслепую.",
+          "id": "principle-2",
+          "label": "Организация",
+          "text": "Выделить отдельные зоны оценки: свободный край, контур ногтя и боковые валики, затем выполнить итоговый осмотр. Это схема осмотра, а не инструкция по опилу.",
           "sourceIds": [],
           "evidenceType": "editorial-general-principle"
         },
         {
-          "id": "repetition",
-          "label": "Снижение повторяющейся нагрузки",
-          "text": "Избегайте чрезмерно напряжённого захвата, меняйте положение тела и по возможности делайте перерывы.",
+          "id": "principle-3",
+          "label": "Обзор",
+          "text": "При необходимости менять положение руки, сохранять обзор рабочей зоны и останавливаться при потере контроля.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-4",
+          "label": "Защита",
+          "text": "Не абразировать живую кожу, не истончать ногтевую пластину и не удалять защитный барьер кутикулы. AAD не рекомендует срезать или с усилием отодвигать кутикулу.",
+          "sourceIds": [
+            "AAD-MS",
+            "CDC-NH"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-5",
+          "label": "Эргономика",
+          "text": "Избегать напряжённого хвата и длительного неудобного положения; обеспечить опору рук и менять позу по возможности.",
           "sourceIds": [
             "OSHA1"
           ],
           "evidenceType": "independent-guidance-and-editorial-precautions"
         },
         {
-          "id": "protection",
-          "label": "Сохранение кутикулы",
-          "text": "Стремление к аккуратному контуру не должно приводить к удалению защитного барьера или абразивной обработке живой кожи.",
-          "sourceIds": [
-            "CDC-NH"
-          ],
-          "evidenceType": "independent-guidance-and-editorial-precautions"
+          "id": "principle-6",
+          "label": "Итоговый контроль",
+          "text": "Не повторять движения только ради идеально чистого контура. При боли, кровотечении или раздражении прекратить обработку.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
         }
       ],
       "faq": [
         {
-          "question": "Зачем менять высоту положения руки клиента?",
-          "answer": "Удобная опора и достаточное освещение помогают меньше наклоняться и улучшают обзор рабочей зоны."
+          "question": "Зачем организовывать работу по зонам?",
+          "answer": "Чтобы сохранять обзор и контролировать результат без лишних повторов."
         }
       ],
-      "notice": "Оригинальное краткое изложение Madame Belle, основанное на общих принципах эргономики и гигиены. Оно не содержит чужой учебной методики и не заменяет практическое обучение под наблюдением специалиста.",
-      "document": "lesson-02-ru.md"
+      "notice": "Оригинальная образовательная справка издателя Madame Belle (коммерческий салон). Не воспроизводит протокол сторонней школы и не заменяет обучение под наблюдением специалиста или медицинскую консультацию. Независимые источники подтверждают общие меры предосторожности, а не валидацию конкретной техники.",
+      "document": "lesson-02-ru.md",
+      "suggestedCitation": "Madame Belle. (2026). Пилочный маникюр: организация движений и безопасность. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-ru.md"
     }
   },
   "sources": [
@@ -178,6 +229,14 @@
       "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
       "dateReviewed": "2024-04-16",
       "supports": "Cuticle preservation and tool hygiene"
+    },
+    {
+      "id": "AAD-MS",
+      "publisher": "American Academy of Dermatology",
+      "title": "Manicure and pedicure safety",
+      "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+      "supports": "Avoid cutting or forceful pushing of the cuticle; hygiene precautions",
+      "accessed": "2026-12-18"
     }
   ]
 }

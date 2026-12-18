@@ -1,0 +1,173 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher",
+      "name": "Madame Belle",
+      "url": "https://madamebelle.fr/"
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-fr.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-fr.md",
+      "name": "Manucure à la lime pour les gauchers : adaptation ergonomique",
+      "headline": "Manucure à la lime pour les gauchers : adaptation ergonomique",
+      "description": "L'usage de la main gauche implique d'adapter le poste et la manière de stabiliser la main de la cliente. Cela ne change ni l'anatomie de l'ongle ni les règles de protection des tissus.",
+      "inLanguage": "fr",
+      "dateModified": "2026-12-18",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Manucure à la lime pour les gauchers : adaptation ergonomique"
+      },
+      "learningResourceType": "Synthèse publique",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Health Hazards in Nail Salons — Awkward Positions and Repetitive Motions",
+          "url": "https://www.osha.gov/nail-salons/positions-motions",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Occupational Safety and Health Administration"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-en.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-en.md",
+      "name": "File manicure for left-handed practitioners: ergonomic adaptation",
+      "headline": "File manicure for left-handed practitioners: ergonomic adaptation",
+      "description": "Using the left hand calls for adapting the workstation and client-hand support. It does not change nail anatomy or tissue-protection principles.",
+      "inLanguage": "en",
+      "dateModified": "2026-12-18",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "File manicure for left-handed practitioners: ergonomic adaptation"
+      },
+      "learningResourceType": "Public summary",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Health Hazards in Nail Salons — Awkward Positions and Repetitive Motions",
+          "url": "https://www.osha.gov/nail-salons/positions-motions",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Occupational Safety and Health Administration"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-ru.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-ru.md",
+      "name": "Пилочный маникюр для левшей: адаптация эргономики",
+      "headline": "Пилочный маникюр для левшей: адаптация эргономики",
+      "description": "Работа левой рукой требует адаптировать рабочее место и способ поддержки руки клиента. Анатомия ногтя и требования к сохранению тканей при этом не меняются.",
+      "inLanguage": "ru",
+      "dateModified": "2026-12-18",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Пилочный маникюр для левшей: адаптация эргономики"
+      },
+      "learningResourceType": "Публичная справка",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Health Hazards in Nail Salons — Awkward Positions and Repetitive Motions",
+          "url": "https://www.osha.gov/nail-salons/positions-motions",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Occupational Safety and Health Administration"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true
+    }
+  ]
+}

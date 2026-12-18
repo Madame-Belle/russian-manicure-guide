@@ -1,0 +1,173 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher",
+      "name": "Madame Belle",
+      "url": "https://madamebelle.fr/"
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-fr.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-fr.md",
+      "name": "Manucure à la lime : erreurs courantes et prévention",
+      "headline": "Manucure à la lime : erreurs courantes et prévention",
+      "description": "Une manucure attentive ne se mesure pas à la quantité de peau ou de matière retirée. La qualité dépend du respect des tissus, de la maîtrise de l'outil et d'une organisation cohérente.",
+      "inLanguage": "fr",
+      "dateModified": "2026-12-18",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Manucure à la lime : erreurs courantes et prévention"
+      },
+      "learningResourceType": "Synthèse publique",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Health Hazards in Nail Salons — Awkward Positions and Repetitive Motions",
+          "url": "https://www.osha.gov/nail-salons/positions-motions",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Occupational Safety and Health Administration"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-en.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-en.md",
+      "name": "File manicure: common mistakes and prevention",
+      "headline": "File manicure: common mistakes and prevention",
+      "description": "A careful manicure is not measured by the amount of skin or material removed. Quality depends on protecting tissues, controlling the tool and organising work consistently.",
+      "inLanguage": "en",
+      "dateModified": "2026-12-18",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "File manicure: common mistakes and prevention"
+      },
+      "learningResourceType": "Public summary",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Health Hazards in Nail Salons — Awkward Positions and Repetitive Motions",
+          "url": "https://www.osha.gov/nail-salons/positions-motions",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Occupational Safety and Health Administration"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-ru.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-ru.md",
+      "name": "Пилочный маникюр: распространённые ошибки и их профилактика",
+      "headline": "Пилочный маникюр: распространённые ошибки и их профилактика",
+      "description": "Качество маникюра не определяется количеством снятой кожи или материала. Важны сохранение тканей, контроль инструмента и последовательная организация работы.",
+      "inLanguage": "ru",
+      "dateModified": "2026-12-18",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Пилочный маникюр: распространённые ошибки и их профилактика"
+      },
+      "learningResourceType": "Публичная справка",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Health Hazards in Nail Salons — Awkward Positions and Repetitive Motions",
+          "url": "https://www.osha.gov/nail-salons/positions-motions",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Occupational Safety and Health Administration"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true
+    }
+  ]
+}
