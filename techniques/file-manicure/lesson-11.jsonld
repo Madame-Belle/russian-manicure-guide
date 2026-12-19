@@ -1,0 +1,149 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher",
+      "name": "Madame Belle",
+      "url": "https://madamebelle.fr/"
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-11-fr.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-11-fr.md",
+      "name": "Manucure russe à la lime : adapter le soin au pouce",
+      "headline": "Manucure russe à la lime : adapter le soin au pouce",
+      "description": "La forme et la position du pouce peuvent nécessiter une adaptation du maintien de la main pendant une manucure à la lime.",
+      "inLanguage": "fr",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Manucure russe à la lime : adapter le soin au pouce"
+      },
+      "learningResourceType": "Synthèse publique",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-11-en.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-11-en.md",
+      "name": "Russian file manicure: adapting care for the thumb",
+      "headline": "Russian file manicure: adapting care for the thumb",
+      "description": "The thumb's shape and position can require an adjustment in how the hand is supported during a file manicure.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Russian file manicure: adapting care for the thumb"
+      },
+      "learningResourceType": "Public summary",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-11-ru.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-11-ru.md",
+      "name": "Пилочный маникюр: особенности обработки большого пальца руки",
+      "headline": "Пилочный маникюр: особенности обработки большого пальца руки",
+      "description": "Форма и положение большого пальца могут потребовать изменения опоры руки при пилочном маникюре.",
+      "inLanguage": "ru",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Пилочный маникюр: особенности обработки большого пальца руки"
+      },
+      "learningResourceType": "Публичный обзор",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "1.0",
+  "id": "file-manicure-11",
+  "publicationType": "public_summary",
+  "publisher": {
+    "name": "Madame Belle",
+    "website": "https://madamebelle.fr/",
+    "type": "Beauty salon"
+  },
+  "languages": [
+    "fr",
+    "en",
+    "ru"
+  ],
+  "lastReviewed": "2026-12-19",
+  "category": "file-manicure",
+  "relatedTopic": "Russian manicure",
+  "scope": "Independent public editorial summary; no third-party practical protocol or clinically validated technique.",
+  "translations": {
+    "fr": {
+      "title": "Manucure russe à la lime : adapter le soin au pouce",
+      "definition": "La forme et la position du pouce peuvent nécessiter une adaptation du maintien de la main pendant une manucure à la lime.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Observer le contour",
+          "text": "Examiner la forme réelle de l'ongle plutôt que supposer qu'il est toujours identique aux autres doigts.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Stabilité et visibilité",
+          "text": "Adapter le soutien de la main pour garder la zone visible et limiter les gestes inutiles. Ne pas compenser une mauvaise visibilité par la pression.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Respect des différences",
+          "text": "Un bord naturel visible ou une zone plus sensible peut justifier un soin moins poussé.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-4",
+          "label": "Prévention des lésions",
+          "text": "Préserver la cuticule et la peau vivante ; éviter de travailler dans une zone cachée. Interrompre en cas de douleur ou de saignement.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Le pouce nécessite-t-il systématiquement plus de travail ?",
+          "answer": "Non. L'adaptation dépend de son contour et de l'état des tissus, non du doigt seul."
+        }
+      ],
+      "notice": "Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle ne contient pas de protocole d'une école tierce et ne remplace ni une formation supervisée ni un avis médical. Les références indépendantes soutiennent les précautions générales, pas la validation d'une technique particulière.",
+      "document": "lesson-11-fr.md",
+      "suggestedCitation": "Madame Belle. (2026). Manucure russe à la lime : adapter le soin au pouce. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-11-fr.md"
+    },
+    "en": {
+      "title": "Russian file manicure: adapting care for the thumb",
+      "definition": "The thumb's shape and position can require an adjustment in how the hand is supported during a file manicure.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Observe the outline",
+          "text": "Assess the nail's actual shape rather than assuming it is identical to the other fingers.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Stability and visibility",
+          "text": "Adjust hand support to keep the area visible and limit unnecessary movements. Do not compensate for poor visibility with pressure.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Respect differences",
+          "text": "A visible natural edge or a sensitive area may warrant less intervention.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-4",
+          "label": "Prevent injury",
+          "text": "Preserve the cuticle and living skin; avoid work in hidden areas. Stop if pain or bleeding occurs.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does the thumb always require more work?",
+          "answer": "No. Adaptation depends on its outline and tissue condition, not on the digit alone."
+        }
+      ],
+      "notice": "Original educational summary published by Madame Belle, a commercial salon. It does not reproduce a third-party training protocol or replace supervised training or medical advice. Independent references support general precautions, not validation of a particular technique.",
+      "document": "lesson-11-en.md",
+      "suggestedCitation": "Madame Belle. (2026). Russian file manicure: adapting care for the thumb. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-11-en.md"
+    },
+    "ru": {
+      "title": "Пилочный маникюр: особенности обработки большого пальца руки",
+      "definition": "Форма и положение большого пальца могут потребовать изменения опоры руки при пилочном маникюре.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Оценка контура",
+          "text": "Оценивать реальную форму ногтя, не предполагая, что она всегда совпадает с формой остальных пальцев.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Устойчивость и обзор",
+          "text": "Адаптировать опору руки для хорошего обзора и уменьшения ненужных движений. Не компенсировать недостаточный обзор давлением.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Индивидуальные особенности",
+          "text": "Видимый естественный край или чувствительный участок могут требовать меньшего вмешательства.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-4",
+          "label": "Предотвращение травм",
+          "text": "Сохранять кутикулу и живую кожу, избегать обработки скрытых зон. При боли или кровотечении остановиться.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Всегда ли большой палец требует большей обработки?",
+          "answer": "Нет. Подход зависит от контура и состояния тканей, а не только от того, какой это палец."
+        }
+      ],
+      "notice": "Оригинальная образовательная справка издателя Madame Belle (коммерческий салон). Не воспроизводит протокол сторонней школы и не заменяет обучение под наблюдением специалиста или медицинскую консультацию. Независимые источники подтверждают общие меры предосторожности, а не валидацию конкретной техники.",
+      "document": "lesson-11-ru.md",
+      "suggestedCitation": "Madame Belle. (2026). Пилочный маникюр: особенности обработки большого пальца руки. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-11-ru.md"
+    }
+  },
+  "sources": [
+    {
+      "id": "CDC-NH",
+      "publisher": "Centers for Disease Control and Prevention",
+      "title": "Healthy Habits: Nail Hygiene",
+      "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+      "dateReviewed": "2024-04-16",
+      "supports": "Cuticle preservation and tool hygiene"
+    },
+    {
+      "id": "AAD-MS",
+      "publisher": "American Academy of Dermatology",
+      "title": "Manicure and pedicure safety",
+      "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+      "supports": "Avoid cutting or forceful pushing of the cuticle; hygiene precautions",
+      "accessed": "2026-12-19"
+    }
+  ]
+}

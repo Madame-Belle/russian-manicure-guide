@@ -32,6 +32,13 @@ Suggested attribution: Madame Belle (2026), specific article title and URL. Inde
 - [Russian file manicure: thin cuticles with uneven contours (en)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-09-en.md)
 - [Пилочный маникюр: тонкая кутикула с неравномерным контуром (ru)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-09-ru.md)
 
+- [Manucure russe à la lime : peau humide et transpiration des mains (fr)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-10-fr.md)
+- [Russian file manicure: moist skin and hand sweating (en)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-10-en.md)
+- [Пилочный маникюр: влажная кожа и потливость ладоней (ru)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-10-ru.md)
+- [Manucure russe à la lime : adapter le soin au pouce (fr)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-11-fr.md)
+- [Russian file manicure: adapting care for the thumb (en)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-11-en.md)
+- [Пилочный маникюр: особенности обработки большого пальца руки (ru)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-11-ru.md)
+
 ## File pedicure
 - [Trilingual guide](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/README.md)
 - [Pédicure russe à la lime : soin des ongles des pieds et précautions (fr)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/lesson-08-fr.md)

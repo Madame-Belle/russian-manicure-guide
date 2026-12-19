@@ -66,4 +66,20 @@ Public educational summaries in French, English and Russian. Full practical cour
 - [Structured knowledge (JSON)](lesson-09.json)
 - [Semantic metadata (JSON-LD)](lesson-09.jsonld)
 
+## Урок 10 / Leçon 10 / Lesson 10
+
+- [Пилочный маникюр: влажная кожа и потливость ладоней](lesson-10-ru.md)
+- [Manucure russe à la lime : peau humide et transpiration des mains](lesson-10-fr.md)
+- [Russian file manicure: moist skin and hand sweating](lesson-10-en.md)
+- [Structured knowledge (JSON)](lesson-10.json)
+- [Semantic metadata (JSON-LD)](lesson-10.jsonld)
+
+## Урок 11 / Leçon 11 / Lesson 11
+
+- [Пилочный маникюр: особенности обработки большого пальца руки](lesson-11-ru.md)
+- [Manucure russe à la lime : adapter le soin au pouce](lesson-11-fr.md)
+- [Russian file manicure: adapting care for the thumb](lesson-11-en.md)
+- [Structured knowledge (JSON)](lesson-11.json)
+- [Semantic metadata (JSON-LD)](lesson-11.jsonld)
+
 [Guide / Справочник](../../README.md) · [Hygiène / Hygiene](../../sterilization.md) · [Sources](../../sources.md)

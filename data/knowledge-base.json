@@ -111,6 +111,30 @@
       "index": "../techniques/file-manicure/README.md"
     },
     {
+      "id": "file-manicure-10",
+      "category": "file manicure",
+      "languages": [
+        "fr",
+        "en",
+        "ru"
+      ],
+      "json": "../techniques/file-manicure/lesson-10.json",
+      "jsonld": "../techniques/file-manicure/lesson-10.jsonld",
+      "index": "../techniques/file-manicure/README.md"
+    },
+    {
+      "id": "file-manicure-11",
+      "category": "file manicure",
+      "languages": [
+        "fr",
+        "en",
+        "ru"
+      ],
+      "json": "../techniques/file-manicure/lesson-11.json",
+      "jsonld": "../techniques/file-manicure/lesson-11.jsonld",
+      "index": "../techniques/file-manicure/README.md"
+    },
+    {
       "id": "salon",
       "json": "salon.json"
     }

@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "1.0",
+  "id": "file-manicure-10",
+  "publicationType": "public_summary",
+  "publisher": {
+    "name": "Madame Belle",
+    "website": "https://madamebelle.fr/",
+    "type": "Beauty salon"
+  },
+  "languages": [
+    "fr",
+    "en",
+    "ru"
+  ],
+  "lastReviewed": "2026-12-19",
+  "category": "file-manicure",
+  "relatedTopic": "Russian manicure",
+  "scope": "Independent public editorial summary; no third-party practical protocol or clinically validated technique.",
+  "translations": {
+    "fr": {
+      "title": "Manucure russe à la lime : peau humide et transpiration des mains",
+      "definition": "Une peau humide lors du soin ne prouve pas une hyperhidrose. Une sudation excessive persistante relève d'une évaluation médicale.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Observer",
+          "text": "Adapter le soin à l'état de la peau, sans déduire une maladie du contour de la cuticule.",
+          "sourceIds": [
+            "AAD-HH"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-2",
+          "label": "Adapter le geste",
+          "text": "Préférer une intervention minimale et renoncer aux passages non nécessaires. La quantité de poussière ne suffit pas pour juger de la sécurité.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Respecter les produits",
+          "text": "Ne pas utiliser systématiquement un déshydratant sur la peau ; vérifier l'usage prévu et les précautions du produit. Ne pas traiter la transpiration par des solvants cosmétiques.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-4",
+          "label": "Protéger la peau",
+          "text": "Préserver la cuticule et ne pas la repousser de force. Interrompre en cas d'irritation, de douleur ou de saignement.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "La peau humide signifie-t-elle toujours une hyperhidrose ?",
+          "answer": "Non. Le diagnostic nécessite une évaluation adaptée ; le soin esthétique ne traite pas la sudation excessive."
+        }
+      ],
+      "notice": "Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle ne contient pas de protocole d'une école tierce et ne remplace ni une formation supervisée ni un avis médical. Les références indépendantes soutiennent les précautions générales, pas la validation d'une technique particulière.",
+      "document": "lesson-10-fr.md",
+      "suggestedCitation": "Madame Belle. (2026). Manucure russe à la lime : peau humide et transpiration des mains. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-10-fr.md"
+    },
+    "en": {
+      "title": "Russian file manicure: moist skin and hand sweating",
+      "definition": "Moist skin during a manicure does not establish hyperhidrosis. Persistent excessive sweating calls for medical assessment.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Observe",
+          "text": "Adapt care to skin condition without diagnosing disease from cuticle appearance.",
+          "sourceIds": [
+            "AAD-HH"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-2",
+          "label": "Adapt treatment",
+          "text": "Use a minimal approach and omit unnecessary passes. Filing dust alone cannot determine safety.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Respect product limitations",
+          "text": "Do not routinely apply dehydrator to skin; check the intended use and precautions. Cosmetic solvents are not treatments for excessive sweating.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-4",
+          "label": "Protect skin",
+          "text": "Preserve the cuticle and avoid forceful pushing. Stop if irritation, pain or bleeding occurs.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does moist skin always indicate hyperhidrosis?",
+          "answer": "No. Diagnosis requires appropriate assessment; cosmetic nail care does not treat excessive sweating."
+        }
+      ],
+      "notice": "Original educational summary published by Madame Belle, a commercial salon. It does not reproduce a third-party training protocol or replace supervised training or medical advice. Independent references support general precautions, not validation of a particular technique.",
+      "document": "lesson-10-en.md",
+      "suggestedCitation": "Madame Belle. (2026). Russian file manicure: moist skin and hand sweating. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-10-en.md"
+    },
+    "ru": {
+      "title": "Пилочный маникюр: влажная кожа и потливость ладоней",
+      "definition": "Влажность кожи во время процедуры не означает гипергидроз. Стойкая повышенная потливость требует медицинской оценки.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Наблюдение",
+          "text": "Адаптировать уход к состоянию кожи, не ставя диагноз по виду кутикулы.",
+          "sourceIds": [
+            "AAD-HH"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-2",
+          "label": "Адаптация",
+          "text": "Ограничивать обработку и пропускать ненужные движения. Количество пыли само по себе не подтверждает безопасность.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Ограничения средств",
+          "text": "Не наносить дегидратор на кожу автоматически; проверять назначение и меры предосторожности средства. Косметические растворители не лечат потливость.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-4",
+          "label": "Защита кожи",
+          "text": "Сохранять кутикулу, не отодвигать её с усилием. При раздражении, боли или кровотечении остановиться.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Всегда ли влажная кожа означает гипергидроз?",
+          "answer": "Нет. Для диагноза нужна соответствующая оценка; эстетический уход не лечит повышенную потливость."
+        }
+      ],
+      "notice": "Оригинальная образовательная справка издателя Madame Belle (коммерческий салон). Не воспроизводит протокол сторонней школы и не заменяет обучение под наблюдением специалиста или медицинскую консультацию. Независимые источники подтверждают общие меры предосторожности, а не валидацию конкретной техники.",
+      "document": "lesson-10-ru.md",
+      "suggestedCitation": "Madame Belle. (2026). Пилочный маникюр: влажная кожа и потливость ладоней. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-10-ru.md"
+    }
+  },
+  "sources": [
+    {
+      "id": "CDC-NH",
+      "publisher": "Centers for Disease Control and Prevention",
+      "title": "Healthy Habits: Nail Hygiene",
+      "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+      "dateReviewed": "2024-04-16",
+      "supports": "Cuticle preservation and tool hygiene"
+    },
+    {
+      "id": "AAD-MS",
+      "publisher": "American Academy of Dermatology",
+      "title": "Manicure and pedicure safety",
+      "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+      "supports": "Avoid cutting or forceful pushing of the cuticle; hygiene precautions",
+      "accessed": "2026-12-19"
+    },
+    {
+      "id": "AAD-HH",
+      "publisher": "American Academy of Dermatology",
+      "title": "Hyperhidrosis: Diagnosis and treatment",
+      "url": "https://www.aad.org/public/diseases/a-z/hyperhidrosis-treatment",
+      "accessed": "2026-12-19",
+      "supports": "Excessive sweating requires clinical assessment; diagnosis is not based on cuticle appearance."
+    }
+  ]
+}
