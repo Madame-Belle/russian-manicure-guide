@@ -1,0 +1,218 @@
+{
+  "schemaVersion": "1.0",
+  "id": "file-manicure-12",
+  "publicationType": "public_summary",
+  "publisher": {
+    "name": "Madame Belle",
+    "website": "https://madamebelle.fr/",
+    "type": "Beauty salon"
+  },
+  "languages": [
+    "fr",
+    "en",
+    "ru"
+  ],
+  "lastReviewed": "2026-12-19",
+  "category": "file-manicure",
+  "relatedTopic": "Russian manicure",
+  "scope": "Independent public editorial summary; no third-party practical protocol or clinically validated technique.",
+  "translations": {
+    "fr": {
+      "title": "Manucure russe à la lime : mains matures et peau rugueuse",
+      "definition": "Avec l'âge, la peau peut devenir plus fine et plus sèche. Des replis rugueux ne signifient donc pas qu'il faut augmenter l'intensité du limage.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Observer",
+          "text": "Évaluer chaque contour indépendamment de l'âge de la cliente et noter les zones sensibles, sèches ou irritées.",
+          "sourceIds": [
+            "AAD-AGE"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-2",
+          "label": "Adapter l'abrasion",
+          "text": "La rugosité n'est pas une indication automatique de choisir un abrasif plus agressif. Limiter les passages et éviter la pression excessive.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Préserver les tissus",
+          "text": "Ne pas rechercher l'ablation complète de la cuticule ni intervenir profondément sous celle-ci. Éviter de la couper ou de la repousser de force.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Confort et visibilité",
+          "text": "Ajuster le soutien de la main et la posture de travail sans compenser un défaut de visibilité par une pression supérieure.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-5",
+          "label": "Savoir s'arrêter",
+          "text": "Ne pas limer une peau fissurée, irritée ou blessée. Interrompre en cas de douleur ou saignement et orienter vers un professionnel de santé si nécessaire.",
+          "sourceIds": [
+            "AAD-AGE"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Les mains matures nécessitent-elles une lime plus abrasive ?",
+          "answer": "Non. Le choix du matériel dépend de l'état réel des tissus. Une peau mature peut être fragile même quand certaines zones paraissent épaissies."
+        }
+      ],
+      "notice": "Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle ne contient pas de protocole d'une école tierce et ne remplace ni une formation supervisée ni un avis médical. Les références indépendantes soutiennent les précautions générales, pas la validation d'une technique particulière.",
+      "document": "lesson-12-fr.md",
+      "suggestedCitation": "Madame Belle. (2026). Manucure russe à la lime : mains matures et peau rugueuse. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-fr.md"
+    },
+    "en": {
+      "title": "Russian file manicure: mature hands and rough nail folds",
+      "definition": "As skin ages, it can become thinner and drier. Rough nail folds therefore do not automatically justify more intensive filing.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Observe",
+          "text": "Assess each nail outline regardless of the client's age and note sensitive, dry or irritated areas.",
+          "sourceIds": [
+            "AAD-AGE"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-2",
+          "label": "Adapt abrasion",
+          "text": "Roughness does not automatically call for a coarser abrasive. Limit passes and avoid excessive pressure.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Protect tissue",
+          "text": "Do not seek complete cuticle removal or deep access beneath it. Avoid cutting or forcefully pushing it back.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Comfort and visibility",
+          "text": "Adjust hand support and working posture without compensating for poor visibility with extra pressure.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-5",
+          "label": "Know when to stop",
+          "text": "Do not file cracked, irritated or injured skin. Stop for pain or bleeding and recommend healthcare advice when appropriate.",
+          "sourceIds": [
+            "AAD-AGE"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Do mature hands need a coarser file?",
+          "answer": "No. Tool selection depends on the actual tissue condition. Mature skin can be fragile even when some areas appear thickened."
+        }
+      ],
+      "notice": "Original educational summary published by Madame Belle, a commercial salon. It does not reproduce a third-party training protocol or replace supervised training or medical advice. Independent references support general precautions, not validation of a particular technique.",
+      "document": "lesson-12-en.md",
+      "suggestedCitation": "Madame Belle. (2026). Russian file manicure: mature hands and rough nail folds. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-en.md"
+    },
+    "ru": {
+      "title": "Пилочный маникюр: возрастные руки и огрубевшие валики",
+      "definition": "С возрастом кожа может становиться более тонкой и сухой. Поэтому огрубевшие валики сами по себе не означают, что следует увеличивать интенсивность опила.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Осмотр",
+          "text": "Оценивать контур каждого ногтя независимо от возраста клиента, отмечать чувствительные, сухие или раздражённые участки.",
+          "sourceIds": [
+            "AAD-AGE"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-2",
+          "label": "Адаптация абразива",
+          "text": "Шероховатость — не повод автоматически выбирать более грубый абразив. Ограничивать количество проходов и избегать избыточного давления.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Защита тканей",
+          "text": "Не стремиться полностью удалять кутикулу или углубляться под неё. Не срезать её и не отодвигать с усилием.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Комфорт и обзор",
+          "text": "Адаптировать опору руки и рабочую позу, не компенсируя недостаточный обзор давлением.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-5",
+          "label": "Своевременная остановка",
+          "text": "Не обрабатывать пилкой потрескавшуюся, раздражённую или повреждённую кожу. При боли или кровотечении остановиться, при необходимости рекомендовать медицинскую консультацию.",
+          "sourceIds": [
+            "AAD-AGE"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Нужна ли для возрастных рук более грубая пилка?",
+          "answer": "Нет. Выбор инструмента зависит от состояния тканей. Возрастная кожа может быть уязвимой даже при наличии огрубевших участков."
+        }
+      ],
+      "notice": "Оригинальная образовательная справка издателя Madame Belle (коммерческий салон). Не воспроизводит протокол сторонней школы и не заменяет обучение под наблюдением специалиста или медицинскую консультацию. Независимые источники подтверждают общие меры предосторожности, а не валидацию конкретной техники.",
+      "document": "lesson-12-ru.md",
+      "suggestedCitation": "Madame Belle. (2026). Пилочный маникюр: возрастные руки и огрубевшие валики. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-ru.md"
+    }
+  },
+  "sources": [
+    {
+      "id": "CDC-NH",
+      "publisher": "Centers for Disease Control and Prevention",
+      "title": "Healthy Habits: Nail Hygiene",
+      "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+      "dateReviewed": "2024-04-16",
+      "supports": "Cuticle preservation and tool hygiene"
+    },
+    {
+      "id": "AAD-MS",
+      "publisher": "American Academy of Dermatology",
+      "title": "Manicure and pedicure safety",
+      "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+      "supports": "Avoid cutting or forceful pushing of the cuticle; hygiene precautions",
+      "accessed": "2026-12-19"
+    },
+    {
+      "id": "AAD-AGE",
+      "publisher": "American Academy of Dermatology",
+      "title": "How to care for your skin in your 60s and 70s",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-in-your-60s-and-70s",
+      "accessed": "2026-12-19",
+      "supports": "Skin can become thinner and drier with age; gentle care."
+    }
+  ]
+}

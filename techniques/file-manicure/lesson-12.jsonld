@@ -1,0 +1,176 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher",
+      "name": "Madame Belle",
+      "url": "https://madamebelle.fr/"
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-fr.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-fr.md",
+      "name": "Manucure russe à la lime : mains matures et peau rugueuse",
+      "headline": "Manucure russe à la lime : mains matures et peau rugueuse",
+      "description": "Avec l'âge, la peau peut devenir plus fine et plus sèche. Des replis rugueux ne signifient donc pas qu'il faut augmenter l'intensité du limage.",
+      "inLanguage": "fr",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Manucure russe à la lime : mains matures et peau rugueuse"
+      },
+      "learningResourceType": "Synthèse publique",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "How to care for your skin in your 60s and 70s",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-in-your-60s-and-70s",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-en.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-en.md",
+      "name": "Russian file manicure: mature hands and rough nail folds",
+      "headline": "Russian file manicure: mature hands and rough nail folds",
+      "description": "As skin ages, it can become thinner and drier. Rough nail folds therefore do not automatically justify more intensive filing.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Russian file manicure: mature hands and rough nail folds"
+      },
+      "learningResourceType": "Public summary",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "How to care for your skin in your 60s and 70s",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-in-your-60s-and-70s",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-ru.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-ru.md",
+      "name": "Пилочный маникюр: возрастные руки и огрубевшие валики",
+      "headline": "Пилочный маникюр: возрастные руки и огрубевшие валики",
+      "description": "С возрастом кожа может становиться более тонкой и сухой. Поэтому огрубевшие валики сами по себе не означают, что следует увеличивать интенсивность опила.",
+      "inLanguage": "ru",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Пилочный маникюр: возрастные руки и огрубевшие валики"
+      },
+      "learningResourceType": "Публичный обзор",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "How to care for your skin in your 60s and 70s",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-in-your-60s-and-70s",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true
+    }
+  ]
+}

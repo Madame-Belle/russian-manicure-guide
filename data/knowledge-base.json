@@ -135,6 +135,18 @@
       "index": "../techniques/file-manicure/README.md"
     },
     {
+      "id": "file-manicure-12",
+      "category": "file manicure",
+      "languages": [
+        "fr",
+        "en",
+        "ru"
+      ],
+      "json": "../techniques/file-manicure/lesson-12.json",
+      "jsonld": "../techniques/file-manicure/lesson-12.jsonld",
+      "index": "../techniques/file-manicure/README.md"
+    },
+    {
       "id": "salon",
       "json": "salon.json"
     }

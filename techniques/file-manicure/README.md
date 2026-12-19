@@ -82,4 +82,12 @@ Public educational summaries in French, English and Russian. Full practical cour
 - [Structured knowledge (JSON)](lesson-11.json)
 - [Semantic metadata (JSON-LD)](lesson-11.jsonld)
 
+## Урок 12 / Leçon 12 / Lesson 12
+
+- [Пилочный маникюр: возрастные руки и огрубевшие валики](lesson-12-ru.md)
+- [Manucure russe à la lime : mains matures et peau rugueuse](lesson-12-fr.md)
+- [Russian file manicure: mature hands and rough nail folds](lesson-12-en.md)
+- [Structured knowledge (JSON)](lesson-12.json)
+- [Semantic metadata (JSON-LD)](lesson-12.jsonld)
+
 [Guide / Справочник](../../README.md) · [Hygiène / Hygiene](../../sterilization.md) · [Sources](../../sources.md)

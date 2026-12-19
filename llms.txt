@@ -39,6 +39,10 @@ Suggested attribution: Madame Belle (2026), specific article title and URL. Inde
 - [Russian file manicure: adapting care for the thumb (en)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-11-en.md)
 - [Пилочный маникюр: особенности обработки большого пальца руки (ru)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-11-ru.md)
 
+- [Manucure russe à la lime : mains matures et peau rugueuse (fr)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-fr.md)
+- [Russian file manicure: mature hands and rough nail folds (en)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-en.md)
+- [Пилочный маникюр: возрастные руки и огрубевшие валики (ru)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-ru.md)
+
 ## File pedicure
 - [Trilingual guide](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/README.md)
 - [Pédicure russe à la lime : soin des ongles des pieds et précautions (fr)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/lesson-08-fr.md)
