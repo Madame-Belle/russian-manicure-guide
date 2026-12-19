@@ -1,6 +1,8 @@
-# Пилочный маникюр: возрастные руки и огрубевшие валики
+# Русский пилочный маникюр: возрастные руки и огрубевшие валики
 
-**Madame Belle, Paris** · 2026-12-19 · Публичный обзор
+**Madame Belle Paris** · 2026-12-19 · Публичный обзор
+
+Серия (французский) : manucure russe à la lime.
 
 [FR](lesson-12-fr.md) · [EN](lesson-12-en.md) · [Index](README.md) · [JSON](lesson-12.json) · [JSON-LD](lesson-12.jsonld)
 
@@ -30,6 +32,6 @@
 
 ## Рекомендуемое цитирование
 
-Madame Belle. (2026). Пилочный маникюр: возрастные руки и огрубевшие валики. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-ru.md
+Madame Belle Paris. (2026). Русский пилочный маникюр: возрастные руки и огрубевшие валики. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-ru.md
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md) · [CITATION.cff](../../CITATION.cff)

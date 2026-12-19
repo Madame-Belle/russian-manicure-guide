@@ -1,6 +1,8 @@
-# Пилочный маникюр для левшей: адаптация эргономики
+# Русский пилочный маникюр для левшей: адаптация эргономики
 
-**Madame Belle, Paris** · 2026-12-18 · Публичная справка
+**Madame Belle Paris** · 2026-12-18 · Публичная справка
+
+Серия (французский) : manucure russe à la lime.
 
 [FR](lesson-04-fr.md) · [EN](lesson-04-en.md) · [Index](README.md) · [JSON](lesson-04.json) · [JSON-LD](lesson-04.jsonld)
 
@@ -30,6 +32,6 @@
 
 ## Рекомендуемое цитирование
 
-Madame Belle. (2026). Пилочный маникюр для левшей: адаптация эргономики. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-ru.md
+Madame Belle Paris. (2026). Русский пилочный маникюр для левшей: адаптация эргономики. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-ru.md
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md) · [CITATION.cff](../../CITATION.cff)

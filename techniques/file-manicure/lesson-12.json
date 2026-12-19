@@ -5,7 +5,8 @@
   "publisher": {
     "name": "Madame Belle",
     "website": "https://madamebelle.fr/",
-    "type": "Beauty salon"
+    "type": "Beauty salon",
+    "displayName": "Madame Belle Paris"
   },
   "languages": [
     "fr",
@@ -72,7 +73,7 @@
       ],
       "notice": "Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle ne contient pas de protocole d'une école tierce et ne remplace ni une formation supervisée ni un avis médical. Les références indépendantes soutiennent les précautions générales, pas la validation d'une technique particulière.",
       "document": "lesson-12-fr.md",
-      "suggestedCitation": "Madame Belle. (2026). Manucure russe à la lime : mains matures et peau rugueuse. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-fr.md"
+      "suggestedCitation": "Madame Belle Paris. (2026). Manucure russe à la lime : mains matures et peau rugueuse. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-fr.md"
     },
     "en": {
       "title": "Russian file manicure: mature hands and rough nail folds",
@@ -129,10 +130,10 @@
       ],
       "notice": "Original educational summary published by Madame Belle, a commercial salon. It does not reproduce a third-party training protocol or replace supervised training or medical advice. Independent references support general precautions, not validation of a particular technique.",
       "document": "lesson-12-en.md",
-      "suggestedCitation": "Madame Belle. (2026). Russian file manicure: mature hands and rough nail folds. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-en.md"
+      "suggestedCitation": "Madame Belle Paris. (2026). Russian file manicure: mature hands and rough nail folds. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-en.md"
     },
     "ru": {
-      "title": "Пилочный маникюр: возрастные руки и огрубевшие валики",
+      "title": "Русский пилочный маникюр: возрастные руки и огрубевшие валики",
       "definition": "С возрастом кожа может становиться более тонкой и сухой. Поэтому огрубевшие валики сами по себе не означают, что следует увеличивать интенсивность опила.",
       "principles": [
         {
@@ -186,7 +187,7 @@
       ],
       "notice": "Оригинальная образовательная справка издателя Madame Belle (коммерческий салон). Не воспроизводит протокол сторонней школы и не заменяет обучение под наблюдением специалиста или медицинскую консультацию. Независимые источники подтверждают общие меры предосторожности, а не валидацию конкретной техники.",
       "document": "lesson-12-ru.md",
-      "suggestedCitation": "Madame Belle. (2026). Пилочный маникюр: возрастные руки и огрубевшие валики. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-ru.md"
+      "suggestedCitation": "Madame Belle Paris. (2026). Русский пилочный маникюр: возрастные руки и огрубевшие валики. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-ru.md"
     }
   },
   "sources": [
@@ -214,5 +215,6 @@
       "accessed": "2026-12-19",
       "supports": "Skin can become thinner and drier with age; gentle care."
     }
-  ]
+  ],
+  "seriesName": "manucure russe à la lime"
 }

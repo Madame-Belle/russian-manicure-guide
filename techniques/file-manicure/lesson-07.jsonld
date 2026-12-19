@@ -5,7 +5,8 @@
       "@type": "Organization",
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher",
       "name": "Madame Belle",
-      "url": "https://madamebelle.fr/"
+      "url": "https://madamebelle.fr/",
+      "alternateName": "Madame Belle Paris"
     },
     {
       "@type": [
@@ -51,7 +52,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     },
     {
       "@type": [
@@ -97,7 +103,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     },
     {
       "@type": [
@@ -106,8 +117,8 @@
       ],
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-07-ru.md",
       "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-07-ru.md",
-      "name": "Пилочный маникюр в конвейере: организация работы по этапам",
-      "headline": "Пилочный маникюр в конвейере: организация работы по этапам",
+      "name": "Русский пилочный маникюр в конвейере: организация работы по этапам",
+      "headline": "Русский пилочный маникюр в конвейере: организация работы по этапам",
       "description": "Конвейерный подход означает, что однотипную фазу ухода группируют на нескольких пальцах, а затем переходят к следующей. Цель — уменьшить число смен положения руки и инструмента, не отказываясь от индивидуальной оценки ногтей.",
       "inLanguage": "ru",
       "datePublished": "2026-12-19",
@@ -120,7 +131,7 @@
       },
       "about": {
         "@type": "Thing",
-        "name": "Пилочный маникюр в конвейере: организация работы по этапам"
+        "name": "Русский пилочный маникюр в конвейере: организация работы по этапам"
       },
       "learningResourceType": "Публичный обзор",
       "citation": [
@@ -143,7 +154,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     }
   ]
 }

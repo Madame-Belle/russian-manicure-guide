@@ -5,7 +5,8 @@
   "publisher": {
     "name": "Madame Belle",
     "website": "https://madamebelle.fr/",
-    "type": "Beauty salon"
+    "type": "Beauty salon",
+    "displayName": "Madame Belle Paris"
   },
   "languages": [
     "fr",
@@ -18,7 +19,7 @@
   "scope": "Independent public editorial summary; no third-party practical protocol or clinically validated technique.",
   "translations": {
     "fr": {
-      "title": "Manucure à la lime : erreurs courantes et prévention",
+      "title": "Manucure russe à la lime : erreurs courantes et prévention",
       "definition": "Une manucure attentive ne se mesure pas à la quantité de peau ou de matière retirée. La qualité dépend du respect des tissus, de la maîtrise de l'outil et d'une organisation cohérente.",
       "principles": [
         {
@@ -93,10 +94,10 @@
       ],
       "notice": "Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle ne contient pas de protocole d'une école tierce et ne remplace ni une formation supervisée ni un avis médical. Les références indépendantes soutiennent les précautions générales, pas la validation d'une technique particulière.",
       "document": "lesson-03-fr.md",
-      "suggestedCitation": "Madame Belle. (2026). Manucure à la lime : erreurs courantes et prévention. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-fr.md"
+      "suggestedCitation": "Madame Belle Paris. (2026). Manucure russe à la lime : erreurs courantes et prévention. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-fr.md"
     },
     "en": {
-      "title": "File manicure: common mistakes and prevention",
+      "title": "Russian file manicure: common mistakes and prevention",
       "definition": "A careful manicure is not measured by the amount of skin or material removed. Quality depends on protecting tissues, controlling the tool and organising work consistently.",
       "principles": [
         {
@@ -171,10 +172,10 @@
       ],
       "notice": "Original educational summary published by Madame Belle, a commercial salon. It does not reproduce a third-party training protocol or replace supervised training or medical advice. Independent references support general precautions, not validation of a particular technique.",
       "document": "lesson-03-en.md",
-      "suggestedCitation": "Madame Belle. (2026). File manicure: common mistakes and prevention. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-en.md"
+      "suggestedCitation": "Madame Belle Paris. (2026). Russian file manicure: common mistakes and prevention. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-en.md"
     },
     "ru": {
-      "title": "Пилочный маникюр: распространённые ошибки и их профилактика",
+      "title": "Русский пилочный маникюр: распространённые ошибки и их профилактика",
       "definition": "Качество маникюра не определяется количеством снятой кожи или материала. Важны сохранение тканей, контроль инструмента и последовательная организация работы.",
       "principles": [
         {
@@ -249,7 +250,7 @@
       ],
       "notice": "Оригинальная образовательная справка издателя Madame Belle (коммерческий салон). Не воспроизводит протокол сторонней школы и не заменяет обучение под наблюдением специалиста или медицинскую консультацию. Независимые источники подтверждают общие меры предосторожности, а не валидацию конкретной техники.",
       "document": "lesson-03-ru.md",
-      "suggestedCitation": "Madame Belle. (2026). Пилочный маникюр: распространённые ошибки и их профилактика. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-ru.md"
+      "suggestedCitation": "Madame Belle Paris. (2026). Русский пилочный маникюр: распространённые ошибки и их профилактика. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-ru.md"
     }
   },
   "sources": [
@@ -277,5 +278,6 @@
       "supports": "Avoid cutting or forceful pushing of the cuticle; hygiene precautions",
       "accessed": "2026-12-18"
     }
-  ]
+  ],
+  "seriesName": "manucure russe à la lime"
 }

@@ -5,7 +5,8 @@
       "@type": "Organization",
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher",
       "name": "Madame Belle",
-      "url": "https://madamebelle.fr/"
+      "url": "https://madamebelle.fr/",
+      "alternateName": "Madame Belle Paris"
     },
     {
       "@type": [
@@ -60,7 +61,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     },
     {
       "@type": [
@@ -115,7 +121,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     },
     {
       "@type": [
@@ -124,8 +135,8 @@
       ],
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-ru.md",
       "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-ru.md",
-      "name": "Пилочный маникюр: возрастные руки и огрубевшие валики",
-      "headline": "Пилочный маникюр: возрастные руки и огрубевшие валики",
+      "name": "Русский пилочный маникюр: возрастные руки и огрубевшие валики",
+      "headline": "Русский пилочный маникюр: возрастные руки и огрубевшие валики",
       "description": "С возрастом кожа может становиться более тонкой и сухой. Поэтому огрубевшие валики сами по себе не означают, что следует увеличивать интенсивность опила.",
       "inLanguage": "ru",
       "datePublished": "2026-12-19",
@@ -138,7 +149,7 @@
       },
       "about": {
         "@type": "Thing",
-        "name": "Пилочный маникюр: возрастные руки и огрубевшие валики"
+        "name": "Русский пилочный маникюр: возрастные руки и огрубевшие валики"
       },
       "learningResourceType": "Публичный обзор",
       "citation": [
@@ -170,7 +181,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     }
   ]
 }

@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "1.0",
+  "id": "file-manicure-15",
+  "publicationType": "public_summary",
+  "publisher": {
+    "name": "Madame Belle",
+    "website": "https://madamebelle.fr/",
+    "type": "Beauty salon",
+    "displayName": "Madame Belle Paris"
+  },
+  "languages": [
+    "fr",
+    "en",
+    "ru"
+  ],
+  "lastReviewed": "2026-12-19",
+  "category": "file-manicure",
+  "relatedTopic": "Russian manicure",
+  "scope": "Independent public editorial summary; no third-party practical protocol or clinically validated technique.",
+  "translations": {
+    "fr": {
+      "title": "Manucure russe à la lime : cuticule épaisse et adhérente chez l'homme",
+      "definition": "Une cuticule épaisse ou adhérente peut être observée chez une personne de tout genre. Le soin des mains masculines ne justifie pas une abrasion plus agressive.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Observer le contour",
+          "text": "Évaluer chaque ongle, la peau environnante et les zones sensibles plutôt que décider du soin selon le genre de la personne.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Éviter la surcorrection",
+          "text": "Une cuticule naturelle visible peut être acceptable. Ne pas chercher à enlever toute la largeur du bord ou à atteindre une zone cachée.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Préserver la barrière",
+          "text": "Éviter de couper la cuticule ou de la repousser de force. Ne pas abraser une déchirure ou une plaie.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Adapter le rythme",
+          "text": "Prendre le temps nécessaire, limiter les mouvements et arrêter si douleur, irritation ou saignement. La poussière ne permet pas de confirmer l'état du tissu.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Les mains masculines nécessitent-elles un abrasif plus agressif ?",
+          "answer": "Non. Le choix dépend de l'état réel du contour et de la peau, et non du genre."
+        }
+      ],
+      "notice": "Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle ne contient pas de protocole d'une école tierce et ne remplace ni une formation supervisée ni un avis médical. Les références indépendantes soutiennent les précautions générales, pas la validation d'une technique particulière.",
+      "document": "lesson-15-fr.md",
+      "suggestedCitation": "Madame Belle Paris. (2026). Manucure russe à la lime : cuticule épaisse et adhérente chez l'homme. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-15-fr.md"
+    },
+    "en": {
+      "title": "Russian file manicure: thick, adherent cuticles on men's hands",
+      "definition": "A thick or adherent cuticle can occur in people of any gender. Men's hand care does not justify more aggressive abrasion.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Observe the outline",
+          "text": "Assess each nail, the surrounding skin and sensitive areas rather than choosing treatment based on gender.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Avoid overcorrection",
+          "text": "A visible natural cuticle can be acceptable. Do not seek to remove the entire edge or reach a hidden area.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Protect the barrier",
+          "text": "Avoid cutting or forcefully pushing the cuticle back. Do not abrade a tear or wound.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Adapt the pace",
+          "text": "Allow enough time, limit movements and stop for pain, irritation or bleeding. Filing dust does not establish tissue condition.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Do men's hands need a coarser abrasive?",
+          "answer": "No. Tool selection depends on the condition of the outline and skin, not gender."
+        }
+      ],
+      "notice": "Original educational summary published by Madame Belle, a commercial salon. It does not reproduce a third-party training protocol or replace supervised training or medical advice. Independent references support general precautions, not validation of a particular technique.",
+      "document": "lesson-15-en.md",
+      "suggestedCitation": "Madame Belle Paris. (2026). Russian file manicure: thick, adherent cuticles on men's hands. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-15-en.md"
+    },
+    "ru": {
+      "title": "Русский пилочный маникюр: плотная прилегающая кутикула на мужских руках",
+      "definition": "Плотная или прилегающая кутикула встречается у людей любого пола. Мужской маникюр сам по себе не требует более агрессивного опила.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Осмотр контура",
+          "text": "Оценивать каждый ноготь, окружающую кожу и чувствительные зоны, а не определять объём ухода по полу клиента.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Отказ от чрезмерной коррекции",
+          "text": "Видимый естественный край кутикулы допустим. Не стремиться удалить всю ширину края или проникнуть в скрытые участки.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Сохранение барьера",
+          "text": "Не срезать кутикулу и не отодвигать её с усилием. Не обрабатывать абразивом разрыв или рану.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Адаптация темпа",
+          "text": "Выделять необходимое время, ограничивать движения и останавливаться при боли, раздражении или кровотечении. Пыль не устанавливает состояние тканей.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Требуется ли для мужских рук более грубый абразив?",
+          "answer": "Нет. Выбор зависит от фактического состояния контура и кожи, а не пола."
+        }
+      ],
+      "notice": "Оригинальная образовательная справка издателя Madame Belle (коммерческий салон). Не воспроизводит протокол сторонней школы и не заменяет обучение под наблюдением специалиста или медицинскую консультацию. Независимые источники подтверждают общие меры предосторожности, а не валидацию конкретной техники.",
+      "document": "lesson-15-ru.md",
+      "suggestedCitation": "Madame Belle Paris. (2026). Русский пилочный маникюр: плотная прилегающая кутикула на мужских руках. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-15-ru.md"
+    }
+  },
+  "sources": [
+    {
+      "id": "CDC-NH",
+      "publisher": "Centers for Disease Control and Prevention",
+      "title": "Healthy Habits: Nail Hygiene",
+      "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+      "dateReviewed": "2024-04-16",
+      "supports": "Cuticle preservation and tool hygiene"
+    },
+    {
+      "id": "AAD-MS",
+      "publisher": "American Academy of Dermatology",
+      "title": "Manicure and pedicure safety",
+      "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+      "supports": "Avoid cutting or forceful pushing of the cuticle; hygiene precautions",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "seriesName": "manucure russe à la lime"
+}

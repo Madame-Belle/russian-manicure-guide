@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher",
+      "name": "Madame Belle",
+      "url": "https://madamebelle.fr/",
+      "alternateName": "Madame Belle Paris"
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-13-fr.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-13-fr.md",
+      "name": "Manucure russe à la lime : entretien au polissoir uniquement",
+      "headline": "Manucure russe à la lime : entretien au polissoir uniquement",
+      "description": "Un entretien au polissoir seul peut être envisagé lorsque le contour est déjà régulier et qu'un soin plus important n'est pas nécessaire. Le polissoir reste un abrasif, même s'il est souple.",
+      "inLanguage": "fr",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Manucure russe à la lime : entretien au polissoir uniquement"
+      },
+      "learningResourceType": "Synthèse publique",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ],
+      "datePublished": "2026-12-19"
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-13-en.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-13-en.md",
+      "name": "Russian file manicure: buffer-only maintenance",
+      "headline": "Russian file manicure: buffer-only maintenance",
+      "description": "Buffer-only maintenance may be considered where the outline is already even and more extensive care is unnecessary. A buffer remains an abrasive tool even if it is flexible.",
+      "inLanguage": "en",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Russian file manicure: buffer-only maintenance"
+      },
+      "learningResourceType": "Public summary",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ],
+      "datePublished": "2026-12-19"
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-13-ru.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-13-ru.md",
+      "name": "Русский пилочный маникюр: поддерживающий уход только бафом",
+      "headline": "Русский пилочный маникюр: поддерживающий уход только бафом",
+      "description": "Поддерживающий уход одним бафом можно рассматривать, когда контур уже ровный и более обширная обработка не требуется. Баф остаётся абразивом, даже если он мягкий.",
+      "inLanguage": "ru",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Русский пилочный маникюр: поддерживающий уход только бафом"
+      },
+      "learningResourceType": "Публичный обзор",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ],
+      "datePublished": "2026-12-19"
+    }
+  ]
+}

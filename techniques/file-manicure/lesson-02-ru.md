@@ -1,6 +1,8 @@
-# Пилочный маникюр: организация движений и безопасность
+# Русский пилочный маникюр: организация движений и безопасность
 
-**Madame Belle, Paris** · 2026-12-18 · Публичная справка
+**Madame Belle Paris** · 2026-12-18 · Публичная справка
+
+Серия (французский) : manucure russe à la lime.
 
 [FR](lesson-02-fr.md) · [EN](lesson-02-en.md) · [Index](README.md) · [JSON](lesson-02.json) · [JSON-LD](lesson-02.jsonld)
 
@@ -31,6 +33,6 @@
 
 ## Рекомендуемое цитирование
 
-Madame Belle. (2026). Пилочный маникюр: организация движений и безопасность. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-ru.md
+Madame Belle Paris. (2026). Русский пилочный маникюр: организация движений и безопасность. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-ru.md
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md) · [CITATION.cff](../../CITATION.cff)

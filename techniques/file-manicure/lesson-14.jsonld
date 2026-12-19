@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher",
+      "name": "Madame Belle",
+      "url": "https://madamebelle.fr/",
+      "alternateName": "Madame Belle Paris"
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-14-fr.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-14-fr.md",
+      "name": "Manucure russe à la lime : cuticule fine et régulière",
+      "headline": "Manucure russe à la lime : cuticule fine et régulière",
+      "description": "Un contour fin et régulier peut demander moins d'intervention qu'un contour rugueux. La présence d'une cuticule naturelle visible ne signifie pas que le soin est incomplet.",
+      "inLanguage": "fr",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Manucure russe à la lime : cuticule fine et régulière"
+      },
+      "learningResourceType": "Synthèse publique",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ],
+      "datePublished": "2026-12-19"
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-14-en.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-14-en.md",
+      "name": "Russian file manicure: thin, even cuticles",
+      "headline": "Russian file manicure: thin, even cuticles",
+      "description": "A thin and even outline may need less intervention than a rough contour. A visible natural cuticle does not mean that treatment is incomplete.",
+      "inLanguage": "en",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Russian file manicure: thin, even cuticles"
+      },
+      "learningResourceType": "Public summary",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ],
+      "datePublished": "2026-12-19"
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-14-ru.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-14-ru.md",
+      "name": "Русский пилочный маникюр: тонкая и ровная кутикула",
+      "headline": "Русский пилочный маникюр: тонкая и ровная кутикула",
+      "description": "При тонком и ровном контуре может потребоваться меньше вмешательства, чем при выраженной шероховатости. Видимая естественная кутикула не означает, что уход не завершён.",
+      "inLanguage": "ru",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Русский пилочный маникюр: тонкая и ровная кутикула"
+      },
+      "learningResourceType": "Публичный обзор",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ],
+      "datePublished": "2026-12-19"
+    }
+  ]
+}

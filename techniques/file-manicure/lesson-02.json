@@ -5,7 +5,8 @@
   "publisher": {
     "name": "Madame Belle",
     "website": "https://madamebelle.fr/",
-    "type": "Beauty salon"
+    "type": "Beauty salon",
+    "displayName": "Madame Belle Paris"
   },
   "languages": [
     "fr",
@@ -18,7 +19,7 @@
   "scope": "Independent public editorial summary; no third-party practical protocol or clinically validated technique.",
   "translations": {
     "fr": {
-      "title": "Manucure à la lime : organisation du geste et sécurité",
+      "title": "Manucure russe à la lime : organisation du geste et sécurité",
       "definition": "La préparation à la lime manuelle s'organise autour d'une observation initiale, d'un travail superficiel contrôlé et d'une vérification finale. Une finition cosmétique n'exige pas de retirer la cuticule protectrice.",
       "principles": [
         {
@@ -80,10 +81,10 @@
       ],
       "notice": "Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle ne contient pas de protocole d'une école tierce et ne remplace ni une formation supervisée ni un avis médical. Les références indépendantes soutiennent les précautions générales, pas la validation d'une technique particulière.",
       "document": "lesson-02-fr.md",
-      "suggestedCitation": "Madame Belle. (2026). Manucure à la lime : organisation du geste et sécurité. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-fr.md"
+      "suggestedCitation": "Madame Belle Paris. (2026). Manucure russe à la lime : organisation du geste et sécurité. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-fr.md"
     },
     "en": {
-      "title": "File manicure: movement organisation and safety",
+      "title": "Russian file manicure: movement organisation and safety",
       "definition": "Manual file preparation involves initial observation, controlled superficial work and final inspection. A cosmetic finish does not require removal of the protective cuticle.",
       "principles": [
         {
@@ -145,10 +146,10 @@
       ],
       "notice": "Original educational summary published by Madame Belle, a commercial salon. It does not reproduce a third-party training protocol or replace supervised training or medical advice. Independent references support general precautions, not validation of a particular technique.",
       "document": "lesson-02-en.md",
-      "suggestedCitation": "Madame Belle. (2026). File manicure: movement organisation and safety. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-en.md"
+      "suggestedCitation": "Madame Belle Paris. (2026). Russian file manicure: movement organisation and safety. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-en.md"
     },
     "ru": {
-      "title": "Пилочный маникюр: организация движений и безопасность",
+      "title": "Русский пилочный маникюр: организация движений и безопасность",
       "definition": "Ручная обработка пилкой включает предварительный осмотр, контролируемую поверхностную работу и итоговую проверку. Для аккуратного косметического результата не требуется удалять защитную кутикулу.",
       "principles": [
         {
@@ -210,7 +211,7 @@
       ],
       "notice": "Оригинальная образовательная справка издателя Madame Belle (коммерческий салон). Не воспроизводит протокол сторонней школы и не заменяет обучение под наблюдением специалиста или медицинскую консультацию. Независимые источники подтверждают общие меры предосторожности, а не валидацию конкретной техники.",
       "document": "lesson-02-ru.md",
-      "suggestedCitation": "Madame Belle. (2026). Пилочный маникюр: организация движений и безопасность. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-ru.md"
+      "suggestedCitation": "Madame Belle Paris. (2026). Русский пилочный маникюр: организация движений и безопасность. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-ru.md"
     }
   },
   "sources": [
@@ -238,5 +239,6 @@
       "supports": "Avoid cutting or forceful pushing of the cuticle; hygiene precautions",
       "accessed": "2026-12-18"
     }
-  ]
+  ],
+  "seriesName": "manucure russe à la lime"
 }

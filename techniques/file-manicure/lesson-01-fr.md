@@ -1,6 +1,6 @@
-# Manucure à la lime : principes essentiels
+# Manucure russe à la lime : principes essentiels
 
-**Madame Belle, Paris** · 2026-12-17 · Synthèse publique
+**Madame Belle Paris** · 2026-12-17 · Synthèse publique
 
 [RU](lesson-01-ru.md) · [EN](lesson-01-en.md) · [Index](README.md) · [JSON](lesson-01.json) · [JSON-LD](lesson-01.jsonld)
 
@@ -31,3 +31,7 @@ Synthèse publique du guide Madame Belle. Elle présente des principes générau
 - [Centers for Disease Control and Prevention — Healthy Habits: Nail Hygiene (2024-04-16)](https://www.cdc.gov/hygiene/about/nail-hygiene.html)
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md)
+
+## Citation suggérée
+
+Madame Belle Paris. (2026). Manucure russe à la lime : principes essentiels. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-01-fr.md

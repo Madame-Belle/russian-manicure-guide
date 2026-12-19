@@ -1,6 +1,6 @@
 # Manucure russe à la lime : cuticule fine et adhérente
 
-**Madame Belle, Paris** · 2026-12-18 · Synthèse publique
+**Madame Belle Paris** · 2026-12-18 · Synthèse publique
 
 [EN](lesson-05-en.md) · [RU](lesson-05-ru.md) · [Index](README.md) · [JSON](lesson-05.json) · [JSON-LD](lesson-05.jsonld)
 
@@ -33,6 +33,6 @@ Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle
 
 ## Citation suggérée
 
-Madame Belle. (2026). Manucure russe à la lime : cuticule fine et adhérente. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-05-fr.md
+Madame Belle Paris. (2026). Manucure russe à la lime : cuticule fine et adhérente. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-05-fr.md
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md) · [CITATION.cff](../../CITATION.cff)

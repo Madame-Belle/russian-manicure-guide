@@ -1,6 +1,8 @@
 # Russian file manicure: thin cuticles with uneven contours
 
-**Madame Belle, Paris** · 2026-12-19 · Public summary
+**Madame Belle Paris** · 2026-12-19 · Public summary
+
+Series (French) : manucure russe à la lime.
 
 [FR](lesson-09-fr.md) · [RU](lesson-09-ru.md) · [Index](README.md) · [JSON](lesson-09.json) · [JSON-LD](lesson-09.jsonld)
 
@@ -29,6 +31,6 @@ Original educational summary published by Madame Belle, a commercial salon. It d
 
 ## Suggested citation
 
-Madame Belle. (2026). Russian file manicure: thin cuticles with uneven contours. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-09-en.md
+Madame Belle Paris. (2026). Russian file manicure: thin cuticles with uneven contours. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-09-en.md
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md) · [CITATION.cff](../../CITATION.cff)

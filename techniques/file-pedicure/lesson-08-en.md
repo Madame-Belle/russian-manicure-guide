@@ -1,6 +1,8 @@
 # Russian file pedicure: toenail care and precautions
 
-**Madame Belle, Paris** · 2026-12-19 · Public summary
+**Madame Belle Paris** · 2026-12-19 · Public summary
+
+Series (French) : pédicure russe à la lime.
 
 [FR](lesson-08-fr.md) · [RU](lesson-08-ru.md) · [Index](README.md) · [JSON](lesson-08.json) · [JSON-LD](lesson-08.jsonld)
 
@@ -31,6 +33,6 @@ Original educational summary published by Madame Belle, a commercial salon. It d
 
 ## Suggested citation
 
-Madame Belle. (2026). Russian file pedicure: toenail care and precautions. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/lesson-08-en.md
+Madame Belle Paris. (2026). Russian file pedicure: toenail care and precautions. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/lesson-08-en.md
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md) · [CITATION.cff](../../CITATION.cff)

@@ -5,7 +5,8 @@
       "@type": "Organization",
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher",
       "name": "Madame Belle",
-      "url": "https://madamebelle.fr/"
+      "url": "https://madamebelle.fr/",
+      "alternateName": "Madame Belle Paris"
     },
     {
       "@type": [
@@ -14,11 +15,11 @@
       ],
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-fr.md",
       "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-fr.md",
-      "name": "Manucure à la lime : organisation du geste et sécurité",
-      "headline": "Manucure à la lime : organisation du geste et sécurité",
+      "name": "Manucure russe à la lime : organisation du geste et sécurité",
+      "headline": "Manucure russe à la lime : organisation du geste et sécurité",
       "description": "La préparation à la lime manuelle s'organise autour d'une observation initiale, d'un travail superficiel contrôlé et d'une vérification finale. Une finition cosmétique n'exige pas de retirer la cuticule protectrice.",
       "inLanguage": "fr",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-19",
       "author": {
         "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
       },
@@ -27,7 +28,7 @@
       },
       "about": {
         "@type": "Thing",
-        "name": "Manucure à la lime : organisation du geste et sécurité"
+        "name": "Manucure russe à la lime : organisation du geste et sécurité"
       },
       "learningResourceType": "Synthèse publique",
       "citation": [
@@ -59,7 +60,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     },
     {
       "@type": [
@@ -68,11 +74,11 @@
       ],
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-en.md",
       "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-en.md",
-      "name": "File manicure: movement organisation and safety",
-      "headline": "File manicure: movement organisation and safety",
+      "name": "Russian file manicure: movement organisation and safety",
+      "headline": "Russian file manicure: movement organisation and safety",
       "description": "Manual file preparation involves initial observation, controlled superficial work and final inspection. A cosmetic finish does not require removal of the protective cuticle.",
       "inLanguage": "en",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-19",
       "author": {
         "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
       },
@@ -81,7 +87,7 @@
       },
       "about": {
         "@type": "Thing",
-        "name": "File manicure: movement organisation and safety"
+        "name": "Russian file manicure: movement organisation and safety"
       },
       "learningResourceType": "Public summary",
       "citation": [
@@ -113,7 +119,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     },
     {
       "@type": [
@@ -122,11 +133,11 @@
       ],
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-ru.md",
       "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-ru.md",
-      "name": "Пилочный маникюр: организация движений и безопасность",
-      "headline": "Пилочный маникюр: организация движений и безопасность",
+      "name": "Русский пилочный маникюр: организация движений и безопасность",
+      "headline": "Русский пилочный маникюр: организация движений и безопасность",
       "description": "Ручная обработка пилкой включает предварительный осмотр, контролируемую поверхностную работу и итоговую проверку. Для аккуратного косметического результата не требуется удалять защитную кутикулу.",
       "inLanguage": "ru",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-19",
       "author": {
         "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
       },
@@ -135,7 +146,7 @@
       },
       "about": {
         "@type": "Thing",
-        "name": "Пилочный маникюр: организация движений и безопасность"
+        "name": "Русский пилочный маникюр: организация движений и безопасность"
       },
       "learningResourceType": "Публичная справка",
       "citation": [
@@ -167,7 +178,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     }
   ]
 }

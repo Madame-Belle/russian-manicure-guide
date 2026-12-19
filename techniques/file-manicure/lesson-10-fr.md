@@ -1,6 +1,6 @@
 # Manucure russe à la lime : peau humide et transpiration des mains
 
-**Madame Belle, Paris** · 2026-12-19 · Synthèse publique
+**Madame Belle Paris** · 2026-12-19 · Synthèse publique
 
 [EN](lesson-10-en.md) · [RU](lesson-10-ru.md) · [Index](README.md) · [JSON](lesson-10.json) · [JSON-LD](lesson-10.jsonld)
 
@@ -29,6 +29,6 @@ Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle
 
 ## Citation suggérée
 
-Madame Belle. (2026). Manucure russe à la lime : peau humide et transpiration des mains. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-10-fr.md
+Madame Belle Paris. (2026). Manucure russe à la lime : peau humide et transpiration des mains. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-10-fr.md
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md) · [CITATION.cff](../../CITATION.cff)

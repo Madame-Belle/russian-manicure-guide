@@ -1,6 +1,8 @@
-# Пилочный маникюр: тонкая, прилегающая кутикула
+# Русский пилочный маникюр: тонкая, прилегающая кутикула
 
-**Madame Belle, Paris** · 2026-12-18 · Публичный обзор
+**Madame Belle Paris** · 2026-12-18 · Публичный обзор
+
+Серия (французский) : manucure russe à la lime.
 
 [FR](lesson-05-fr.md) · [EN](lesson-05-en.md) · [Index](README.md) · [JSON](lesson-05.json) · [JSON-LD](lesson-05.jsonld)
 
@@ -33,6 +35,6 @@
 
 ## Рекомендуемое цитирование
 
-Madame Belle. (2026). Пилочный маникюр: тонкая, прилегающая кутикула. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-05-ru.md
+Madame Belle Paris. (2026). Русский пилочный маникюр: тонкая, прилегающая кутикула. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-05-ru.md
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md) · [CITATION.cff](../../CITATION.cff)

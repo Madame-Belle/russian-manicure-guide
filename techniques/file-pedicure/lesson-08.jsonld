@@ -5,7 +5,8 @@
       "@type": "Organization",
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher",
       "name": "Madame Belle",
-      "url": "https://madamebelle.fr/"
+      "url": "https://madamebelle.fr/",
+      "alternateName": "Madame Belle Paris"
     },
     {
       "@type": [
@@ -69,7 +70,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "pédicure russe à la lime",
+        "Madame Belle Paris",
+        "Russian pedicure"
+      ]
     },
     {
       "@type": [
@@ -133,7 +139,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "pédicure russe à la lime",
+        "Madame Belle Paris",
+        "Russian pedicure"
+      ]
     },
     {
       "@type": [
@@ -142,8 +153,8 @@
       ],
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/lesson-08-ru.md",
       "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/lesson-08-ru.md",
-      "name": "Пилочный педикюр: уход за ногтями стоп и меры предосторожности",
-      "headline": "Пилочный педикюр: уход за ногтями стоп и меры предосторожности",
+      "name": "Русский пилочный педикюр: уход за ногтями стоп и меры предосторожности",
+      "headline": "Русский пилочный педикюр: уход за ногтями стоп и меры предосторожности",
       "description": "Эстетический пилочный педикюр предполагает поверхностный уход за ногтями стоп и их контуром. Это не лечение заболеваний и не подологическое вмешательство.",
       "inLanguage": "ru",
       "datePublished": "2026-12-19",
@@ -156,7 +167,7 @@
       },
       "about": {
         "@type": "Thing",
-        "name": "Пилочный педикюр: уход за ногтями стоп и меры предосторожности"
+        "name": "Русский пилочный педикюр: уход за ногтями стоп и меры предосторожности"
       },
       "learningResourceType": "Публичный обзор",
       "citation": [
@@ -197,7 +208,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "pédicure russe à la lime",
+        "Madame Belle Paris",
+        "Russian pedicure"
+      ]
     }
   ]
 }

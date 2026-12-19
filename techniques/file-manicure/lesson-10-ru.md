@@ -1,6 +1,8 @@
-# Пилочный маникюр: влажная кожа и потливость ладоней
+# Русский пилочный маникюр: влажная кожа и потливость ладоней
 
-**Madame Belle, Paris** · 2026-12-19 · Публичный обзор
+**Madame Belle Paris** · 2026-12-19 · Публичный обзор
+
+Серия (французский) : manucure russe à la lime.
 
 [FR](lesson-10-fr.md) · [EN](lesson-10-en.md) · [Index](README.md) · [JSON](lesson-10.json) · [JSON-LD](lesson-10.jsonld)
 
@@ -29,6 +31,6 @@
 
 ## Рекомендуемое цитирование
 
-Madame Belle. (2026). Пилочный маникюр: влажная кожа и потливость ладоней. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-10-ru.md
+Madame Belle Paris. (2026). Русский пилочный маникюр: влажная кожа и потливость ладоней. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-10-ru.md
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md) · [CITATION.cff](../../CITATION.cff)

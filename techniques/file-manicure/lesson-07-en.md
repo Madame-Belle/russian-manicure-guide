@@ -1,6 +1,8 @@
 # Russian file manicure: organising work by stages
 
-**Madame Belle, Paris** · 2026-12-19 · Public summary
+**Madame Belle Paris** · 2026-12-19 · Public summary
+
+Series (French) : manucure russe à la lime.
 
 [FR](lesson-07-fr.md) · [RU](lesson-07-ru.md) · [Index](README.md) · [JSON](lesson-07.json) · [JSON-LD](lesson-07.jsonld)
 
@@ -29,6 +31,6 @@ Original educational summary published by Madame Belle, a commercial salon. It d
 
 ## Suggested citation
 
-Madame Belle. (2026). Russian file manicure: organising work by stages. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-07-en.md
+Madame Belle Paris. (2026). Russian file manicure: organising work by stages. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-07-en.md
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md) · [CITATION.cff](../../CITATION.cff)

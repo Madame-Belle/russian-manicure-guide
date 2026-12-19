@@ -1,6 +1,8 @@
 # Russian file manicure: mature hands and rough nail folds
 
-**Madame Belle, Paris** · 2026-12-19 · Public summary
+**Madame Belle Paris** · 2026-12-19 · Public summary
+
+Series (French) : manucure russe à la lime.
 
 [FR](lesson-12-fr.md) · [RU](lesson-12-ru.md) · [Index](README.md) · [JSON](lesson-12.json) · [JSON-LD](lesson-12.jsonld)
 
@@ -30,6 +32,6 @@ Original educational summary published by Madame Belle, a commercial salon. It d
 
 ## Suggested citation
 
-Madame Belle. (2026). Russian file manicure: mature hands and rough nail folds. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-en.md
+Madame Belle Paris. (2026). Russian file manicure: mature hands and rough nail folds. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-en.md
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md) · [CITATION.cff](../../CITATION.cff)

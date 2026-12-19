@@ -5,7 +5,8 @@
       "@type": "Organization",
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher",
       "name": "Madame Belle",
-      "url": "https://madamebelle.fr/"
+      "url": "https://madamebelle.fr/",
+      "alternateName": "Madame Belle Paris"
     },
     {
       "@type": [
@@ -14,11 +15,11 @@
       ],
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-fr.md",
       "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-fr.md",
-      "name": "Manucure à la lime : erreurs courantes et prévention",
-      "headline": "Manucure à la lime : erreurs courantes et prévention",
+      "name": "Manucure russe à la lime : erreurs courantes et prévention",
+      "headline": "Manucure russe à la lime : erreurs courantes et prévention",
       "description": "Une manucure attentive ne se mesure pas à la quantité de peau ou de matière retirée. La qualité dépend du respect des tissus, de la maîtrise de l'outil et d'une organisation cohérente.",
       "inLanguage": "fr",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-19",
       "author": {
         "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
       },
@@ -27,7 +28,7 @@
       },
       "about": {
         "@type": "Thing",
-        "name": "Manucure à la lime : erreurs courantes et prévention"
+        "name": "Manucure russe à la lime : erreurs courantes et prévention"
       },
       "learningResourceType": "Synthèse publique",
       "citation": [
@@ -59,7 +60,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     },
     {
       "@type": [
@@ -68,11 +74,11 @@
       ],
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-en.md",
       "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-en.md",
-      "name": "File manicure: common mistakes and prevention",
-      "headline": "File manicure: common mistakes and prevention",
+      "name": "Russian file manicure: common mistakes and prevention",
+      "headline": "Russian file manicure: common mistakes and prevention",
       "description": "A careful manicure is not measured by the amount of skin or material removed. Quality depends on protecting tissues, controlling the tool and organising work consistently.",
       "inLanguage": "en",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-19",
       "author": {
         "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
       },
@@ -81,7 +87,7 @@
       },
       "about": {
         "@type": "Thing",
-        "name": "File manicure: common mistakes and prevention"
+        "name": "Russian file manicure: common mistakes and prevention"
       },
       "learningResourceType": "Public summary",
       "citation": [
@@ -113,7 +119,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     },
     {
       "@type": [
@@ -122,11 +133,11 @@
       ],
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-ru.md",
       "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-03-ru.md",
-      "name": "Пилочный маникюр: распространённые ошибки и их профилактика",
-      "headline": "Пилочный маникюр: распространённые ошибки и их профилактика",
+      "name": "Русский пилочный маникюр: распространённые ошибки и их профилактика",
+      "headline": "Русский пилочный маникюр: распространённые ошибки и их профилактика",
       "description": "Качество маникюра не определяется количеством снятой кожи или материала. Важны сохранение тканей, контроль инструмента и последовательная организация работы.",
       "inLanguage": "ru",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-19",
       "author": {
         "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
       },
@@ -135,7 +146,7 @@
       },
       "about": {
         "@type": "Thing",
-        "name": "Пилочный маникюр: распространённые ошибки и их профилактика"
+        "name": "Русский пилочный маникюр: распространённые ошибки и их профилактика"
       },
       "learningResourceType": "Публичная справка",
       "citation": [
@@ -167,7 +178,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     }
   ]
 }

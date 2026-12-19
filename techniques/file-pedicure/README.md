@@ -1,6 +1,6 @@
-# Пилочный педикюр / Pédicure à la lime / File pedicure
+# Русский пилочный педикюр / Pédicure russe à la lime / Russian file pedicure
 
-Madame Belle — Paris 17 · 2026-12-19
+Madame Belle Paris — Paris 17 · 2026-12-19
 
 Synthèses éducatives publiques, sans protocole pratique complet. / Public educational summaries, not full practical courses. / Публичные образовательные обзоры без полного практического протокола.
 

@@ -5,7 +5,8 @@
   "publisher": {
     "name": "Madame Belle",
     "website": "https://madamebelle.fr/",
-    "type": "Beauty salon"
+    "type": "Beauty salon",
+    "displayName": "Madame Belle Paris"
   },
   "languages": [
     "fr",
@@ -18,7 +19,7 @@
   "scope": "Independent public editorial summary; no third-party practical protocol or clinically validated technique.",
   "translations": {
     "fr": {
-      "title": "Manucure à la lime pour les gauchers : adaptation ergonomique",
+      "title": "Manucure russe à la lime pour les gauchers : adaptation ergonomique",
       "definition": "L'usage de la main gauche implique d'adapter le poste et la manière de stabiliser la main de la cliente. Cela ne change ni l'anatomie de l'ongle ni les règles de protection des tissus.",
       "principles": [
         {
@@ -72,10 +73,10 @@
       ],
       "notice": "Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle ne contient pas de protocole d'une école tierce et ne remplace ni une formation supervisée ni un avis médical. Les références indépendantes soutiennent les précautions générales, pas la validation d'une technique particulière.",
       "document": "lesson-04-fr.md",
-      "suggestedCitation": "Madame Belle. (2026). Manucure à la lime pour les gauchers : adaptation ergonomique. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-fr.md"
+      "suggestedCitation": "Madame Belle Paris. (2026). Manucure russe à la lime pour les gauchers : adaptation ergonomique. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-fr.md"
     },
     "en": {
-      "title": "File manicure for left-handed practitioners: ergonomic adaptation",
+      "title": "Russian file manicure for left-handed practitioners: ergonomic adaptation",
       "definition": "Using the left hand calls for adapting the workstation and client-hand support. It does not change nail anatomy or tissue-protection principles.",
       "principles": [
         {
@@ -129,10 +130,10 @@
       ],
       "notice": "Original educational summary published by Madame Belle, a commercial salon. It does not reproduce a third-party training protocol or replace supervised training or medical advice. Independent references support general precautions, not validation of a particular technique.",
       "document": "lesson-04-en.md",
-      "suggestedCitation": "Madame Belle. (2026). File manicure for left-handed practitioners: ergonomic adaptation. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-en.md"
+      "suggestedCitation": "Madame Belle Paris. (2026). Russian file manicure for left-handed practitioners: ergonomic adaptation. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-en.md"
     },
     "ru": {
-      "title": "Пилочный маникюр для левшей: адаптация эргономики",
+      "title": "Русский пилочный маникюр для левшей: адаптация эргономики",
       "definition": "Работа левой рукой требует адаптировать рабочее место и способ поддержки руки клиента. Анатомия ногтя и требования к сохранению тканей при этом не меняются.",
       "principles": [
         {
@@ -186,7 +187,7 @@
       ],
       "notice": "Оригинальная образовательная справка издателя Madame Belle (коммерческий салон). Не воспроизводит протокол сторонней школы и не заменяет обучение под наблюдением специалиста или медицинскую консультацию. Независимые источники подтверждают общие меры предосторожности, а не валидацию конкретной техники.",
       "document": "lesson-04-ru.md",
-      "suggestedCitation": "Madame Belle. (2026). Пилочный маникюр для левшей: адаптация эргономики. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-ru.md"
+      "suggestedCitation": "Madame Belle Paris. (2026). Русский пилочный маникюр для левшей: адаптация эргономики. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-ru.md"
     }
   },
   "sources": [
@@ -214,5 +215,6 @@
       "supports": "Avoid cutting or forceful pushing of the cuticle; hygiene precautions",
       "accessed": "2026-12-18"
     }
-  ]
+  ],
+  "seriesName": "manucure russe à la lime"
 }

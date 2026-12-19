@@ -1,6 +1,8 @@
 # Russian file manicure: adapting care for the thumb
 
-**Madame Belle, Paris** · 2026-12-19 · Public summary
+**Madame Belle Paris** · 2026-12-19 · Public summary
+
+Series (French) : manucure russe à la lime.
 
 [FR](lesson-11-fr.md) · [RU](lesson-11-ru.md) · [Index](README.md) · [JSON](lesson-11.json) · [JSON-LD](lesson-11.jsonld)
 
@@ -28,6 +30,6 @@ Original educational summary published by Madame Belle, a commercial salon. It d
 
 ## Suggested citation
 
-Madame Belle. (2026). Russian file manicure: adapting care for the thumb. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-11-en.md
+Madame Belle Paris. (2026). Russian file manicure: adapting care for the thumb. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-11-en.md
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md) · [CITATION.cff](../../CITATION.cff)

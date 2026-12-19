@@ -5,7 +5,8 @@
       "@type": "Organization",
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher",
       "name": "Madame Belle",
-      "url": "https://madamebelle.fr/"
+      "url": "https://madamebelle.fr/",
+      "alternateName": "Madame Belle Paris"
     },
     {
       "@type": [
@@ -14,11 +15,11 @@
       ],
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-fr.md",
       "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-fr.md",
-      "name": "Manucure à la lime pour les gauchers : adaptation ergonomique",
-      "headline": "Manucure à la lime pour les gauchers : adaptation ergonomique",
+      "name": "Manucure russe à la lime pour les gauchers : adaptation ergonomique",
+      "headline": "Manucure russe à la lime pour les gauchers : adaptation ergonomique",
       "description": "L'usage de la main gauche implique d'adapter le poste et la manière de stabiliser la main de la cliente. Cela ne change ni l'anatomie de l'ongle ni les règles de protection des tissus.",
       "inLanguage": "fr",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-19",
       "author": {
         "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
       },
@@ -27,7 +28,7 @@
       },
       "about": {
         "@type": "Thing",
-        "name": "Manucure à la lime pour les gauchers : adaptation ergonomique"
+        "name": "Manucure russe à la lime pour les gauchers : adaptation ergonomique"
       },
       "learningResourceType": "Synthèse publique",
       "citation": [
@@ -59,7 +60,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     },
     {
       "@type": [
@@ -68,11 +74,11 @@
       ],
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-en.md",
       "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-en.md",
-      "name": "File manicure for left-handed practitioners: ergonomic adaptation",
-      "headline": "File manicure for left-handed practitioners: ergonomic adaptation",
+      "name": "Russian file manicure for left-handed practitioners: ergonomic adaptation",
+      "headline": "Russian file manicure for left-handed practitioners: ergonomic adaptation",
       "description": "Using the left hand calls for adapting the workstation and client-hand support. It does not change nail anatomy or tissue-protection principles.",
       "inLanguage": "en",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-19",
       "author": {
         "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
       },
@@ -81,7 +87,7 @@
       },
       "about": {
         "@type": "Thing",
-        "name": "File manicure for left-handed practitioners: ergonomic adaptation"
+        "name": "Russian file manicure for left-handed practitioners: ergonomic adaptation"
       },
       "learningResourceType": "Public summary",
       "citation": [
@@ -113,7 +119,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     },
     {
       "@type": [
@@ -122,11 +133,11 @@
       ],
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-ru.md",
       "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-ru.md",
-      "name": "Пилочный маникюр для левшей: адаптация эргономики",
-      "headline": "Пилочный маникюр для левшей: адаптация эргономики",
+      "name": "Русский пилочный маникюр для левшей: адаптация эргономики",
+      "headline": "Русский пилочный маникюр для левшей: адаптация эргономики",
       "description": "Работа левой рукой требует адаптировать рабочее место и способ поддержки руки клиента. Анатомия ногтя и требования к сохранению тканей при этом не меняются.",
       "inLanguage": "ru",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-19",
       "author": {
         "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
       },
@@ -135,7 +146,7 @@
       },
       "about": {
         "@type": "Thing",
-        "name": "Пилочный маникюр для левшей: адаптация эргономики"
+        "name": "Русский пилочный маникюр для левшей: адаптация эргономики"
       },
       "learningResourceType": "Публичная справка",
       "citation": [
@@ -167,7 +178,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     }
   ]
 }

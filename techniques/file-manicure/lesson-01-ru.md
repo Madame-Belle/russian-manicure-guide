@@ -1,6 +1,8 @@
-# Пилочный маникюр: основные принципы
+# Русский пилочный маникюр: основные принципы
 
-**Madame Belle, Paris** · 2026-12-17 · Публичное краткое изложение
+**Madame Belle Paris** · 2026-12-17 · Публичное краткое изложение
+
+Серия (французский) : manucure russe à la lime.
 
 [FR](lesson-01-fr.md) · [EN](lesson-01-en.md) · [Index](README.md) · [JSON](lesson-01.json) · [JSON-LD](lesson-01.jsonld)
 
@@ -31,3 +33,7 @@
 - [Centers for Disease Control and Prevention — Healthy Habits: Nail Hygiene (2024-04-16)](https://www.cdc.gov/hygiene/about/nail-hygiene.html)
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md)
+
+## Рекомендуемое цитирование
+
+Madame Belle Paris. (2026). Русский пилочный маникюр: основные принципы. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-01-ru.md

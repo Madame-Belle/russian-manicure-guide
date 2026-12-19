@@ -1,6 +1,8 @@
-# File manicure: movement organisation and safety
+# Russian file manicure: movement organisation and safety
 
-**Madame Belle, Paris** · 2026-12-18 · Public summary
+**Madame Belle Paris** · 2026-12-18 · Public summary
+
+Series (French) : manucure russe à la lime.
 
 [FR](lesson-02-fr.md) · [RU](lesson-02-ru.md) · [Index](README.md) · [JSON](lesson-02.json) · [JSON-LD](lesson-02.jsonld)
 
@@ -31,6 +33,6 @@ Original educational summary published by Madame Belle, a commercial salon. It d
 
 ## Suggested citation
 
-Madame Belle. (2026). File manicure: movement organisation and safety. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-en.md
+Madame Belle Paris. (2026). Russian file manicure: movement organisation and safety. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-en.md
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md) · [CITATION.cff](../../CITATION.cff)

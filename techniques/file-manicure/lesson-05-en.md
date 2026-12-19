@@ -1,6 +1,8 @@
 # Russian file manicure: thin, adherent cuticles
 
-**Madame Belle, Paris** · 2026-12-18 · Public summary
+**Madame Belle Paris** · 2026-12-18 · Public summary
+
+Series (French) : manucure russe à la lime.
 
 [FR](lesson-05-fr.md) · [RU](lesson-05-ru.md) · [Index](README.md) · [JSON](lesson-05.json) · [JSON-LD](lesson-05.jsonld)
 
@@ -33,6 +35,6 @@ Original educational summary published by Madame Belle, a commercial salon. It d
 
 ## Suggested citation
 
-Madame Belle. (2026). Russian file manicure: thin, adherent cuticles. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-05-en.md
+Madame Belle Paris. (2026). Russian file manicure: thin, adherent cuticles. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-05-en.md
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md) · [CITATION.cff](../../CITATION.cff)

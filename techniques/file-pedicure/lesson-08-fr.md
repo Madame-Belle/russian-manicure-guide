@@ -1,6 +1,6 @@
 # Pédicure russe à la lime : soin des ongles des pieds et précautions
 
-**Madame Belle, Paris** · 2026-12-19 · Synthèse publique
+**Madame Belle Paris** · 2026-12-19 · Synthèse publique
 
 [EN](lesson-08-en.md) · [RU](lesson-08-ru.md) · [Index](README.md) · [JSON](lesson-08.json) · [JSON-LD](lesson-08.jsonld)
 
@@ -31,6 +31,6 @@ Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle
 
 ## Citation suggérée
 
-Madame Belle. (2026). Pédicure russe à la lime : soin des ongles des pieds et précautions. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/lesson-08-fr.md
+Madame Belle Paris. (2026). Pédicure russe à la lime : soin des ongles des pieds et précautions. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/lesson-08-fr.md
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md) · [CITATION.cff](../../CITATION.cff)

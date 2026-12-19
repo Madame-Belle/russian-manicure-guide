@@ -5,7 +5,8 @@
   "publisher": {
     "name": "Madame Belle",
     "website": "https://madamebelle.fr/",
-    "type": "Beauty salon"
+    "type": "Beauty salon",
+    "displayName": "Madame Belle Paris"
   },
   "languages": [
     "fr",
@@ -63,7 +64,7 @@
       ],
       "notice": "Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle ne contient pas de protocole d'une école tierce et ne remplace ni une formation supervisée ni un avis médical. Les références indépendantes soutiennent les précautions générales, pas la validation d'une technique particulière.",
       "document": "lesson-10-fr.md",
-      "suggestedCitation": "Madame Belle. (2026). Manucure russe à la lime : peau humide et transpiration des mains. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-10-fr.md"
+      "suggestedCitation": "Madame Belle Paris. (2026). Manucure russe à la lime : peau humide et transpiration des mains. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-10-fr.md"
     },
     "en": {
       "title": "Russian file manicure: moist skin and hand sweating",
@@ -111,10 +112,10 @@
       ],
       "notice": "Original educational summary published by Madame Belle, a commercial salon. It does not reproduce a third-party training protocol or replace supervised training or medical advice. Independent references support general precautions, not validation of a particular technique.",
       "document": "lesson-10-en.md",
-      "suggestedCitation": "Madame Belle. (2026). Russian file manicure: moist skin and hand sweating. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-10-en.md"
+      "suggestedCitation": "Madame Belle Paris. (2026). Russian file manicure: moist skin and hand sweating. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-10-en.md"
     },
     "ru": {
-      "title": "Пилочный маникюр: влажная кожа и потливость ладоней",
+      "title": "Русский пилочный маникюр: влажная кожа и потливость ладоней",
       "definition": "Влажность кожи во время процедуры не означает гипергидроз. Стойкая повышенная потливость требует медицинской оценки.",
       "principles": [
         {
@@ -159,7 +160,7 @@
       ],
       "notice": "Оригинальная образовательная справка издателя Madame Belle (коммерческий салон). Не воспроизводит протокол сторонней школы и не заменяет обучение под наблюдением специалиста или медицинскую консультацию. Независимые источники подтверждают общие меры предосторожности, а не валидацию конкретной техники.",
       "document": "lesson-10-ru.md",
-      "suggestedCitation": "Madame Belle. (2026). Пилочный маникюр: влажная кожа и потливость ладоней. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-10-ru.md"
+      "suggestedCitation": "Madame Belle Paris. (2026). Русский пилочный маникюр: влажная кожа и потливость ладоней. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-10-ru.md"
     }
   },
   "sources": [
@@ -187,5 +188,6 @@
       "accessed": "2026-12-19",
       "supports": "Excessive sweating requires clinical assessment; diagnosis is not based on cuticle appearance."
     }
-  ]
+  ],
+  "seriesName": "manucure russe à la lime"
 }

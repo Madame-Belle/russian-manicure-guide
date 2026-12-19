@@ -5,7 +5,8 @@
   "publisher": {
     "name": "Madame Belle",
     "website": "https://madamebelle.fr/",
-    "type": "Beauty salon"
+    "type": "Beauty salon",
+    "displayName": "Madame Belle Paris"
   },
   "languages": [
     "fr",
@@ -68,7 +69,7 @@
       ],
       "notice": "Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle ne contient pas de protocole d'une école tierce et ne remplace ni une formation supervisée ni un avis médical. Les références indépendantes soutiennent les précautions générales, pas la validation d'une technique particulière.",
       "document": "lesson-09-fr.md",
-      "suggestedCitation": "Madame Belle. (2026). Manucure russe à la lime : cuticule fine au contour irrégulier. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-09-fr.md"
+      "suggestedCitation": "Madame Belle Paris. (2026). Manucure russe à la lime : cuticule fine au contour irrégulier. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-09-fr.md"
     },
     "en": {
       "title": "Russian file manicure: thin cuticles with uneven contours",
@@ -121,10 +122,10 @@
       ],
       "notice": "Original educational summary published by Madame Belle, a commercial salon. It does not reproduce a third-party training protocol or replace supervised training or medical advice. Independent references support general precautions, not validation of a particular technique.",
       "document": "lesson-09-en.md",
-      "suggestedCitation": "Madame Belle. (2026). Russian file manicure: thin cuticles with uneven contours. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-09-en.md"
+      "suggestedCitation": "Madame Belle Paris. (2026). Russian file manicure: thin cuticles with uneven contours. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-09-en.md"
     },
     "ru": {
-      "title": "Пилочный маникюр: тонкая кутикула с неравномерным контуром",
+      "title": "Русский пилочный маникюр: тонкая кутикула с неравномерным контуром",
       "definition": "Тонкая кутикула может иметь неровный контур и участки, отличающиеся по внешнему виду. Цель бережного ухода — сохранить целостность кожи, а не добиться идеальной симметрии любой ценой.",
       "principles": [
         {
@@ -174,7 +175,7 @@
       ],
       "notice": "Оригинальная образовательная справка издателя Madame Belle (коммерческий салон). Не воспроизводит протокол сторонней школы и не заменяет обучение под наблюдением специалиста или медицинскую консультацию. Независимые источники подтверждают общие меры предосторожности, а не валидацию конкретной техники.",
       "document": "lesson-09-ru.md",
-      "suggestedCitation": "Madame Belle. (2026). Пилочный маникюр: тонкая кутикула с неравномерным контуром. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-09-ru.md"
+      "suggestedCitation": "Madame Belle Paris. (2026). Русский пилочный маникюр: тонкая кутикула с неравномерным контуром. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-09-ru.md"
     }
   },
   "sources": [
@@ -194,5 +195,6 @@
       "supports": "Avoid cutting or forceful pushing of the cuticle; hygiene precautions",
       "accessed": "2026-12-19"
     }
-  ]
+  ],
+  "seriesName": "manucure russe à la lime"
 }

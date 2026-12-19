@@ -1,6 +1,6 @@
 # Manucure russe à la lime : cuticule fine au contour irrégulier
 
-**Madame Belle, Paris** · 2026-12-19 · Synthèse publique
+**Madame Belle Paris** · 2026-12-19 · Synthèse publique
 
 [EN](lesson-09-en.md) · [RU](lesson-09-ru.md) · [Index](README.md) · [JSON](lesson-09.json) · [JSON-LD](lesson-09.jsonld)
 
@@ -29,6 +29,6 @@ Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle
 
 ## Citation suggérée
 
-Madame Belle. (2026). Manucure russe à la lime : cuticule fine au contour irrégulier. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-09-fr.md
+Madame Belle Paris. (2026). Manucure russe à la lime : cuticule fine au contour irrégulier. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-09-fr.md
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md) · [CITATION.cff](../../CITATION.cff)

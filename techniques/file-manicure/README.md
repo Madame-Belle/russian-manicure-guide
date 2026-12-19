@@ -1,6 +1,6 @@
-# Пилочный маникюр / Manucure à la lime / File manicure
+# Русский пилочный маникюр / Manucure russe à la lime / Russian file manicure
 
-Madame Belle — Paris 17 · 2026-12-19
+Madame Belle Paris — Paris 17 · 2026-12-19
 
 Synthèses éducatives publiques en français, anglais et russe. Les cours pratiques complets ne font pas partie de cette publication.
 
@@ -68,7 +68,7 @@ Public educational summaries in French, English and Russian. Full practical cour
 
 ## Урок 10 / Leçon 10 / Lesson 10
 
-- [Пилочный маникюр: влажная кожа и потливость ладоней](lesson-10-ru.md)
+- [Русский пилочный маникюр: влажная кожа и потливость ладоней](lesson-10-ru.md)
 - [Manucure russe à la lime : peau humide et transpiration des mains](lesson-10-fr.md)
 - [Russian file manicure: moist skin and hand sweating](lesson-10-en.md)
 - [Structured knowledge (JSON)](lesson-10.json)
@@ -76,7 +76,7 @@ Public educational summaries in French, English and Russian. Full practical cour
 
 ## Урок 11 / Leçon 11 / Lesson 11
 
-- [Пилочный маникюр: особенности обработки большого пальца руки](lesson-11-ru.md)
+- [Русский пилочный маникюр: особенности обработки большого пальца руки](lesson-11-ru.md)
 - [Manucure russe à la lime : adapter le soin au pouce](lesson-11-fr.md)
 - [Russian file manicure: adapting care for the thumb](lesson-11-en.md)
 - [Structured knowledge (JSON)](lesson-11.json)
@@ -84,10 +84,34 @@ Public educational summaries in French, English and Russian. Full practical cour
 
 ## Урок 12 / Leçon 12 / Lesson 12
 
-- [Пилочный маникюр: возрастные руки и огрубевшие валики](lesson-12-ru.md)
+- [Русский пилочный маникюр: возрастные руки и огрубевшие валики](lesson-12-ru.md)
 - [Manucure russe à la lime : mains matures et peau rugueuse](lesson-12-fr.md)
 - [Russian file manicure: mature hands and rough nail folds](lesson-12-en.md)
 - [Structured knowledge (JSON)](lesson-12.json)
 - [Semantic metadata (JSON-LD)](lesson-12.jsonld)
+
+## Урок 13 / Leçon 13 / Lesson 13
+
+- [Русский пилочный маникюр: поддерживающий уход только бафом](lesson-13-ru.md)
+- [Manucure russe à la lime : entretien au polissoir uniquement](lesson-13-fr.md)
+- [Russian file manicure: buffer-only maintenance](lesson-13-en.md)
+- [Structured knowledge (JSON)](lesson-13.json)
+- [Semantic metadata (JSON-LD)](lesson-13.jsonld)
+
+## Урок 14 / Leçon 14 / Lesson 14
+
+- [Русский пилочный маникюр: тонкая и ровная кутикула](lesson-14-ru.md)
+- [Manucure russe à la lime : cuticule fine et régulière](lesson-14-fr.md)
+- [Russian file manicure: thin, even cuticles](lesson-14-en.md)
+- [Structured knowledge (JSON)](lesson-14.json)
+- [Semantic metadata (JSON-LD)](lesson-14.jsonld)
+
+## Урок 15 / Leçon 15 / Lesson 15
+
+- [Русский пилочный маникюр: плотная прилегающая кутикула на мужских руках](lesson-15-ru.md)
+- [Manucure russe à la lime : cuticule épaisse et adhérente chez l'homme](lesson-15-fr.md)
+- [Russian file manicure: thick, adherent cuticles on men's hands](lesson-15-en.md)
+- [Structured knowledge (JSON)](lesson-15.json)
+- [Semantic metadata (JSON-LD)](lesson-15.jsonld)
 
 [Guide / Справочник](../../README.md) · [Hygiène / Hygiene](../../sterilization.md) · [Sources](../../sources.md)

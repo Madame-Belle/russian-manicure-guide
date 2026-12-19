@@ -5,7 +5,8 @@
       "@type": "Organization",
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher",
       "name": "Madame Belle",
-      "url": "https://madamebelle.fr/"
+      "url": "https://madamebelle.fr/",
+      "alternateName": "Madame Belle Paris"
     },
     {
       "@type": [
@@ -51,7 +52,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     },
     {
       "@type": [
@@ -97,7 +103,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     },
     {
       "@type": [
@@ -106,8 +117,8 @@
       ],
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-09-ru.md",
       "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-09-ru.md",
-      "name": "Пилочный маникюр: тонкая кутикула с неравномерным контуром",
-      "headline": "Пилочный маникюр: тонкая кутикула с неравномерным контуром",
+      "name": "Русский пилочный маникюр: тонкая кутикула с неравномерным контуром",
+      "headline": "Русский пилочный маникюр: тонкая кутикула с неравномерным контуром",
       "description": "Тонкая кутикула может иметь неровный контур и участки, отличающиеся по внешнему виду. Цель бережного ухода — сохранить целостность кожи, а не добиться идеальной симметрии любой ценой.",
       "inLanguage": "ru",
       "datePublished": "2026-12-19",
@@ -120,7 +131,7 @@
       },
       "about": {
         "@type": "Thing",
-        "name": "Пилочный маникюр: тонкая кутикула с неравномерным контуром"
+        "name": "Русский пилочный маникюр: тонкая кутикула с неравномерным контуром"
       },
       "learningResourceType": "Публичный обзор",
       "citation": [
@@ -143,7 +154,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
-# Manucure à la lime : organisation du geste et sécurité
+# Manucure russe à la lime : organisation du geste et sécurité
 
-**Madame Belle, Paris** · 2026-12-18 · Synthèse publique
+**Madame Belle Paris** · 2026-12-18 · Synthèse publique
 
 [EN](lesson-02-en.md) · [RU](lesson-02-ru.md) · [Index](README.md) · [JSON](lesson-02.json) · [JSON-LD](lesson-02.jsonld)
 
@@ -31,6 +31,6 @@ Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle
 
 ## Citation suggérée
 
-Madame Belle. (2026). Manucure à la lime : organisation du geste et sécurité. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-fr.md
+Madame Belle Paris. (2026). Manucure russe à la lime : organisation du geste et sécurité. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-02-fr.md
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md) · [CITATION.cff](../../CITATION.cff)

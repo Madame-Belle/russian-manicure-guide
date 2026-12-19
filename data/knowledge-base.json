@@ -1,10 +1,11 @@
 {
   "schemaVersion": "1.0",
   "id": "madame-belle-russian-manicure-guide",
-  "name": "Russian manicure knowledge base — Madame Belle",
+  "name": "Russian manicure knowledge base — Madame Belle Paris",
   "publisher": {
     "name": "Madame Belle",
-    "website": "https://madamebelle.fr/"
+    "website": "https://madamebelle.fr/",
+    "displayName": "Madame Belle Paris"
   },
   "lastReviewed": "2026-12-19",
   "languages": [
@@ -144,6 +145,42 @@
       ],
       "json": "../techniques/file-manicure/lesson-12.json",
       "jsonld": "../techniques/file-manicure/lesson-12.jsonld",
+      "index": "../techniques/file-manicure/README.md"
+    },
+    {
+      "id": "file-manicure-13",
+      "category": "file manicure",
+      "languages": [
+        "fr",
+        "en",
+        "ru"
+      ],
+      "json": "../techniques/file-manicure/lesson-13.json",
+      "jsonld": "../techniques/file-manicure/lesson-13.jsonld",
+      "index": "../techniques/file-manicure/README.md"
+    },
+    {
+      "id": "file-manicure-14",
+      "category": "file manicure",
+      "languages": [
+        "fr",
+        "en",
+        "ru"
+      ],
+      "json": "../techniques/file-manicure/lesson-14.json",
+      "jsonld": "../techniques/file-manicure/lesson-14.jsonld",
+      "index": "../techniques/file-manicure/README.md"
+    },
+    {
+      "id": "file-manicure-15",
+      "category": "file manicure",
+      "languages": [
+        "fr",
+        "en",
+        "ru"
+      ],
+      "json": "../techniques/file-manicure/lesson-15.json",
+      "jsonld": "../techniques/file-manicure/lesson-15.jsonld",
       "index": "../techniques/file-manicure/README.md"
     },
     {

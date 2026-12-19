@@ -1,6 +1,8 @@
-# File manicure: essential principles
+# Russian file manicure: essential principles
 
-**Madame Belle, Paris** · 2026-12-17 · Public summary
+**Madame Belle Paris** · 2026-12-17 · Public summary
+
+Series (French) : manucure russe à la lime.
 
 [FR](lesson-01-fr.md) · [RU](lesson-01-ru.md) · [Index](README.md) · [JSON](lesson-01.json) · [JSON-LD](lesson-01.jsonld)
 
@@ -31,3 +33,7 @@ Public summary from the Madame Belle guide. It presents general principles, not 
 - [Centers for Disease Control and Prevention — Healthy Habits: Nail Hygiene (2024-04-16)](https://www.cdc.gov/hygiene/about/nail-hygiene.html)
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md)
+
+## Suggested citation
+
+Madame Belle Paris. (2026). Russian file manicure: essential principles. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-01-en.md

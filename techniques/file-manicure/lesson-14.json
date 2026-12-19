@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "1.0",
+  "id": "file-manicure-14",
+  "publicationType": "public_summary",
+  "publisher": {
+    "name": "Madame Belle",
+    "website": "https://madamebelle.fr/",
+    "type": "Beauty salon",
+    "displayName": "Madame Belle Paris"
+  },
+  "languages": [
+    "fr",
+    "en",
+    "ru"
+  ],
+  "lastReviewed": "2026-12-19",
+  "category": "file-manicure",
+  "relatedTopic": "Russian manicure",
+  "scope": "Independent public editorial summary; no third-party practical protocol or clinically validated technique.",
+  "translations": {
+    "fr": {
+      "title": "Manucure russe à la lime : cuticule fine et régulière",
+      "definition": "Un contour fin et régulier peut demander moins d'intervention qu'un contour rugueux. La présence d'une cuticule naturelle visible ne signifie pas que le soin est incomplet.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Choisir la simplicité",
+          "text": "Adapter les étapes à chaque doigt et omettre les gestes inutiles. Le travail en série n'exclut pas les contrôles individuels.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Éviter l'abrasion excessive",
+          "text": "Ne pas choisir un abrasif plus agressif simplement pour accélérer le soin. Limiter la finition aux zones qui en ont besoin.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Préserver les tissus",
+          "text": "Ne pas créer un espace sous la cuticule à tout prix. Préserver la barrière protectrice et éviter de la couper ou de la repousser de force.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Vérifier et s'arrêter",
+          "text": "Ne pas rechercher une surface ou un contour totalement dégagés. Interrompre en cas d'inconfort, d'irritation ou de saignement.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Une cuticule fine et régulière impose-t-elle un protocole complet ?",
+          "answer": "Non. Le nombre d'interventions doit dépendre de l'état réel des tissus, non d'une succession fixe de gestes."
+        }
+      ],
+      "notice": "Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle ne contient pas de protocole d'une école tierce et ne remplace ni une formation supervisée ni un avis médical. Les références indépendantes soutiennent les précautions générales, pas la validation d'une technique particulière.",
+      "document": "lesson-14-fr.md",
+      "suggestedCitation": "Madame Belle Paris. (2026). Manucure russe à la lime : cuticule fine et régulière. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-14-fr.md"
+    },
+    "en": {
+      "title": "Russian file manicure: thin, even cuticles",
+      "definition": "A thin and even outline may need less intervention than a rough contour. A visible natural cuticle does not mean that treatment is incomplete.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Keep care simple",
+          "text": "Adapt phases to each finger and omit unnecessary movements. Batching does not remove individual checks.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Avoid excessive abrasion",
+          "text": "Do not choose a coarser abrasive simply to accelerate the appointment. Limit finishing to areas that need it.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Preserve tissue",
+          "text": "Do not seek to create space beneath the cuticle at all costs. Preserve the protective barrier and avoid cutting or forcefully pushing it back.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Check and stop",
+          "text": "Do not seek a completely cleared outline or surface. Stop for discomfort, irritation or bleeding.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Does a thin, even cuticle require a complete protocol?",
+          "answer": "No. The amount of care should depend on actual tissue condition, not a fixed sequence of movements."
+        }
+      ],
+      "notice": "Original educational summary published by Madame Belle, a commercial salon. It does not reproduce a third-party training protocol or replace supervised training or medical advice. Independent references support general precautions, not validation of a particular technique.",
+      "document": "lesson-14-en.md",
+      "suggestedCitation": "Madame Belle Paris. (2026). Russian file manicure: thin, even cuticles. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-14-en.md"
+    },
+    "ru": {
+      "title": "Русский пилочный маникюр: тонкая и ровная кутикула",
+      "definition": "При тонком и ровном контуре может потребоваться меньше вмешательства, чем при выраженной шероховатости. Видимая естественная кутикула не означает, что уход не завершён.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Минимум действий",
+          "text": "Адаптировать этапы к каждому пальцу и пропускать ненужные движения. Конвейер не отменяет индивидуального контроля.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Избегать чрезмерного опила",
+          "text": "Не выбирать более грубый абразив только ради ускорения. Ограничивать финишную обработку участками, которым она нужна.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Сохранение тканей",
+          "text": "Не стремиться создать пространство под кутикулой любой ценой. Сохранять защитный барьер, не срезать кутикулу и не отодвигать её с усилием.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Контроль и остановка",
+          "text": "Не добиваться полностью очищенного контура или поверхности. При дискомфорте, раздражении или кровотечении остановиться.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Требуется ли полный алгоритм при тонкой ровной кутикуле?",
+          "answer": "Нет. Объём вмешательства определяется фактическим состоянием тканей, а не обязательной последовательностью движений."
+        }
+      ],
+      "notice": "Оригинальная образовательная справка издателя Madame Belle (коммерческий салон). Не воспроизводит протокол сторонней школы и не заменяет обучение под наблюдением специалиста или медицинскую консультацию. Независимые источники подтверждают общие меры предосторожности, а не валидацию конкретной техники.",
+      "document": "lesson-14-ru.md",
+      "suggestedCitation": "Madame Belle Paris. (2026). Русский пилочный маникюр: тонкая и ровная кутикула. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-14-ru.md"
+    }
+  },
+  "sources": [
+    {
+      "id": "CDC-NH",
+      "publisher": "Centers for Disease Control and Prevention",
+      "title": "Healthy Habits: Nail Hygiene",
+      "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+      "dateReviewed": "2024-04-16",
+      "supports": "Cuticle preservation and tool hygiene"
+    },
+    {
+      "id": "AAD-MS",
+      "publisher": "American Academy of Dermatology",
+      "title": "Manicure and pedicure safety",
+      "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+      "supports": "Avoid cutting or forceful pushing of the cuticle; hygiene precautions",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "seriesName": "manucure russe à la lime"
+}

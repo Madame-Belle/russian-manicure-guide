@@ -1,6 +1,6 @@
 # Manucure russe à la lime : mains matures et peau rugueuse
 
-**Madame Belle, Paris** · 2026-12-19 · Synthèse publique
+**Madame Belle Paris** · 2026-12-19 · Synthèse publique
 
 [EN](lesson-12-en.md) · [RU](lesson-12-ru.md) · [Index](README.md) · [JSON](lesson-12.json) · [JSON-LD](lesson-12.jsonld)
 
@@ -30,6 +30,6 @@ Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle
 
 ## Citation suggérée
 
-Madame Belle. (2026). Manucure russe à la lime : mains matures et peau rugueuse. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-fr.md
+Madame Belle Paris. (2026). Manucure russe à la lime : mains matures et peau rugueuse. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-12-fr.md
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md) · [CITATION.cff](../../CITATION.cff)

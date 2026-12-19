@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "1.0",
+  "id": "file-manicure-13",
+  "publicationType": "public_summary",
+  "publisher": {
+    "name": "Madame Belle",
+    "website": "https://madamebelle.fr/",
+    "type": "Beauty salon",
+    "displayName": "Madame Belle Paris"
+  },
+  "languages": [
+    "fr",
+    "en",
+    "ru"
+  ],
+  "lastReviewed": "2026-12-19",
+  "category": "file-manicure",
+  "relatedTopic": "Russian manicure",
+  "scope": "Independent public editorial summary; no third-party practical protocol or clinically validated technique.",
+  "translations": {
+    "fr": {
+      "title": "Manucure russe à la lime : entretien au polissoir uniquement",
+      "definition": "Un entretien au polissoir seul peut être envisagé lorsque le contour est déjà régulier et qu'un soin plus important n'est pas nécessaire. Le polissoir reste un abrasif, même s'il est souple.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Évaluer avant le soin",
+          "text": "Vérifier l'état réel du contour. Un entretien simple n'est pas adapté à une zone irritée ou endommagée.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Limiter le geste",
+          "text": "Ne pas répéter le polissage sans nécessité et ne pas chercher à effacer toute marque naturelle de la plaque.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Protéger la cuticule",
+          "text": "Conserver le bord protecteur et éviter de travailler sous la peau ou de repousser la cuticule de force.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Entretenir sans promettre",
+          "text": "Le choix d'un soin court dépend de l'état des ongles ; aucun arrêt de la repousse n'est établi.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Un polissoir suffit-il pour toutes les mains ?",
+          "answer": "Non. Un soin minimal peut être pertinent, mais chaque main nécessite une évaluation."
+        }
+      ],
+      "notice": "Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle ne contient pas de protocole d'une école tierce et ne remplace ni une formation supervisée ni un avis médical. Les références indépendantes soutiennent les précautions générales, pas la validation d'une technique particulière.",
+      "document": "lesson-13-fr.md",
+      "suggestedCitation": "Madame Belle Paris. (2026). Manucure russe à la lime : entretien au polissoir uniquement. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-13-fr.md"
+    },
+    "en": {
+      "title": "Russian file manicure: buffer-only maintenance",
+      "definition": "Buffer-only maintenance may be considered where the outline is already even and more extensive care is unnecessary. A buffer remains an abrasive tool even if it is flexible.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Assess first",
+          "text": "Check the actual condition of the outline. Simple maintenance is not suitable for irritated or damaged areas.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Limit abrasion",
+          "text": "Do not repeat buffing unnecessarily or seek to erase every natural feature of the nail plate.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Protect the cuticle",
+          "text": "Preserve the protective edge; avoid working beneath the skin or forcefully pushing the cuticle back.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Avoid promises",
+          "text": "Whether a short maintenance appointment is appropriate depends on nail condition; cessation of regrowth is not established.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Is a buffer enough for every hand?",
+          "answer": "No. Minimal maintenance may be appropriate, but each hand needs assessment."
+        }
+      ],
+      "notice": "Original educational summary published by Madame Belle, a commercial salon. It does not reproduce a third-party training protocol or replace supervised training or medical advice. Independent references support general precautions, not validation of a particular technique.",
+      "document": "lesson-13-en.md",
+      "suggestedCitation": "Madame Belle Paris. (2026). Russian file manicure: buffer-only maintenance. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-13-en.md"
+    },
+    "ru": {
+      "title": "Русский пилочный маникюр: поддерживающий уход только бафом",
+      "definition": "Поддерживающий уход одним бафом можно рассматривать, когда контур уже ровный и более обширная обработка не требуется. Баф остаётся абразивом, даже если он мягкий.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Оценка до ухода",
+          "text": "Проверять фактическое состояние контура. Поддерживающая обработка не подходит для раздражённых или повреждённых зон.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Ограничение опила",
+          "text": "Не повторять полировку без необходимости и не стремиться убрать все естественные особенности поверхности ногтевой пластины.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Защита кутикулы",
+          "text": "Сохранять защитный край; избегать обработки под кожей и отодвигания кутикулы с усилием.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Без обещаний",
+          "text": "Возможность короткой процедуры зависит от состояния ногтей; прекращение роста кутикулы не доказано.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Достаточно ли бафа для любых рук?",
+          "answer": "Нет. Минимальный уход может быть уместен, но состояние каждой руки нужно оценить."
+        }
+      ],
+      "notice": "Оригинальная образовательная справка издателя Madame Belle (коммерческий салон). Не воспроизводит протокол сторонней школы и не заменяет обучение под наблюдением специалиста или медицинскую консультацию. Независимые источники подтверждают общие меры предосторожности, а не валидацию конкретной техники.",
+      "document": "lesson-13-ru.md",
+      "suggestedCitation": "Madame Belle Paris. (2026). Русский пилочный маникюр: поддерживающий уход только бафом. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-13-ru.md"
+    }
+  },
+  "sources": [
+    {
+      "id": "CDC-NH",
+      "publisher": "Centers for Disease Control and Prevention",
+      "title": "Healthy Habits: Nail Hygiene",
+      "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+      "dateReviewed": "2024-04-16",
+      "supports": "Cuticle preservation and tool hygiene"
+    },
+    {
+      "id": "AAD-MS",
+      "publisher": "American Academy of Dermatology",
+      "title": "Manicure and pedicure safety",
+      "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+      "supports": "Avoid cutting or forceful pushing of the cuticle; hygiene precautions",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "seriesName": "manucure russe à la lime"
+}

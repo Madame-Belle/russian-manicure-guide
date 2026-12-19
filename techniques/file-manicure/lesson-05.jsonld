@@ -5,7 +5,8 @@
       "@type": "Organization",
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher",
       "name": "Madame Belle",
-      "url": "https://madamebelle.fr/"
+      "url": "https://madamebelle.fr/",
+      "alternateName": "Madame Belle Paris"
     },
     {
       "@type": [
@@ -19,7 +20,7 @@
       "description": "Une cuticule fine et proche de la plaque, associée à des replis sensibles, appelle une observation attentive et une approche conservatrice. Une surface parfaitement dégagée n'est pas un objectif de sécurité.",
       "inLanguage": "fr",
       "datePublished": "2026-12-18",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-19",
       "author": {
         "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
       },
@@ -51,7 +52,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     },
     {
       "@type": [
@@ -65,7 +71,7 @@
       "description": "A thin cuticle close to the nail plate, together with sensitive nail folds, calls for careful observation and a conservative approach. A completely cleared nail contour is not a safety objective.",
       "inLanguage": "en",
       "datePublished": "2026-12-18",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-19",
       "author": {
         "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
       },
@@ -97,7 +103,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     },
     {
       "@type": [
@@ -106,12 +117,12 @@
       ],
       "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-05-ru.md",
       "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-05-ru.md",
-      "name": "Пилочный маникюр: тонкая, прилегающая кутикула",
-      "headline": "Пилочный маникюр: тонкая, прилегающая кутикула",
+      "name": "Русский пилочный маникюр: тонкая, прилегающая кутикула",
+      "headline": "Русский пилочный маникюр: тонкая, прилегающая кутикула",
       "description": "Тонкая кутикула, расположенная близко к ногтевой пластине, и чувствительные околоногтевые валики требуют внимательной оценки и щадящего подхода. Полностью очищенный контур не является целью безопасной процедуры.",
       "inLanguage": "ru",
       "datePublished": "2026-12-18",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-19",
       "author": {
         "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
       },
@@ -120,7 +131,7 @@
       },
       "about": {
         "@type": "Thing",
-        "name": "Пилочный маникюр: тонкая, прилегающая кутикула"
+        "name": "Русский пилочный маникюр: тонкая, прилегающая кутикула"
       },
       "learningResourceType": "Публичный обзор",
       "citation": [
@@ -143,7 +154,12 @@
           }
         }
       ],
-      "isAccessibleForFree": true
+      "isAccessibleForFree": true,
+      "keywords": [
+        "manucure russe à la lime",
+        "Madame Belle Paris",
+        "Russian manicure"
+      ]
     }
   ]
 }

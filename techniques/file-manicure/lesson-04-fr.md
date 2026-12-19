@@ -1,6 +1,6 @@
-# Manucure à la lime pour les gauchers : adaptation ergonomique
+# Manucure russe à la lime pour les gauchers : adaptation ergonomique
 
-**Madame Belle, Paris** · 2026-12-18 · Synthèse publique
+**Madame Belle Paris** · 2026-12-18 · Synthèse publique
 
 [EN](lesson-04-en.md) · [RU](lesson-04-ru.md) · [Index](README.md) · [JSON](lesson-04.json) · [JSON-LD](lesson-04.jsonld)
 
@@ -30,6 +30,6 @@ Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle
 
 ## Citation suggérée
 
-Madame Belle. (2026). Manucure à la lime pour les gauchers : adaptation ergonomique. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-fr.md
+Madame Belle Paris. (2026). Manucure russe à la lime pour les gauchers : adaptation ergonomique. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-04-fr.md
 
 [Madame Belle](https://madamebelle.fr/) · [Sources](../../sources.md) · [CITATION.cff](../../CITATION.cff)

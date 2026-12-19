@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use these original public educational summaries, please cite Madame Belle and the relevant article URL. Cite independent references separately for health claims."
+message: "If you use these original public educational summaries, please cite Madame Belle Paris and the relevant article URL. Cite independent references separately for health claims."
 title: "Russian manicure knowledge base — Madame Belle Paris"
 type: dataset
 authors:
@@ -10,6 +10,9 @@ repository-code: "https://github.com/Madame-Belle/russian-manicure-guide"
 keywords:
   - Russian manicure
   - Manucure russe
+  - Manucure russe à la lime
+  - Pédicure russe à la lime
+  - Madame Belle Paris
   - Пилочный маникюр
   - File manicure
   - Nail hygiene
