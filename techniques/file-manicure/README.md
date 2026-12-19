@@ -1,6 +1,6 @@
 # Пилочный маникюр / Manucure à la lime / File manicure
 
-Madame Belle — Paris 17 · 2026-12-18
+Madame Belle — Paris 17 · 2026-12-19
 
 Synthèses éducatives publiques en français, anglais et russe. Les cours pratiques complets ne font pas partie de cette publication.
 
@@ -47,5 +47,13 @@ Public educational summaries in French, English and Russian. Full practical cour
 - [English — thin, adherent cuticles](lesson-05-en.md)
 - [Structured knowledge (JSON)](lesson-05.json)
 - [Semantic metadata (JSON-LD)](lesson-05.jsonld)
+
+## Урок 7 / Leçon 7 / Lesson 7
+
+- [Русский — работа по этапам](lesson-07-ru.md)
+- [Français — travail par étapes](lesson-07-fr.md)
+- [English — workflow by stages](lesson-07-en.md)
+- [Structured knowledge (JSON)](lesson-07.json)
+- [Semantic metadata (JSON-LD)](lesson-07.jsonld)
 
 [Guide / Справочник](../../README.md) · [Hygiène / Hygiene](../../sterilization.md) · [Sources](../../sources.md)

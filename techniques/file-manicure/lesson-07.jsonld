@@ -1,0 +1,149 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher",
+      "name": "Madame Belle",
+      "url": "https://madamebelle.fr/"
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-07-fr.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-07-fr.md",
+      "name": "Manucure russe à la lime : organiser le travail par étapes",
+      "headline": "Manucure russe à la lime : organiser le travail par étapes",
+      "description": "Le travail en série consiste à regrouper une même phase de soin sur plusieurs doigts avant de passer à la suivante. L'intérêt recherché est de réduire les changements de prise et d'outil, sans sacrifier l'observation de chaque ongle.",
+      "inLanguage": "fr",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Manucure russe à la lime : organiser le travail par étapes"
+      },
+      "learningResourceType": "Synthèse publique",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-07-en.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-07-en.md",
+      "name": "Russian file manicure: organising work by stages",
+      "headline": "Russian file manicure: organising work by stages",
+      "description": "Batching means grouping a common phase of nail care across several fingers before moving to the next. The aim is to reduce changes of grip and tools without sacrificing individual nail assessment.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Russian file manicure: organising work by stages"
+      },
+      "learningResourceType": "Public summary",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-07-ru.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-07-ru.md",
+      "name": "Пилочный маникюр в конвейере: организация работы по этапам",
+      "headline": "Пилочный маникюр в конвейере: организация работы по этапам",
+      "description": "Конвейерный подход означает, что однотипную фазу ухода группируют на нескольких пальцах, а затем переходят к следующей. Цель — уменьшить число смен положения руки и инструмента, не отказываясь от индивидуальной оценки ногтей.",
+      "inLanguage": "ru",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Пилочный маникюр в конвейере: организация работы по этапам"
+      },
+      "learningResourceType": "Публичный обзор",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        }
+      ],
+      "isAccessibleForFree": true
+    }
+  ]
+}

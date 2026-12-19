@@ -1,0 +1,198 @@
+{
+  "schemaVersion": "1.0",
+  "id": "file-manicure-07",
+  "publicationType": "public_summary",
+  "publisher": {
+    "name": "Madame Belle",
+    "website": "https://madamebelle.fr/",
+    "type": "Beauty salon"
+  },
+  "languages": [
+    "fr",
+    "en",
+    "ru"
+  ],
+  "lastReviewed": "2026-12-19",
+  "category": "file-manicure",
+  "relatedTopic": "Russian manicure",
+  "scope": "Independent public editorial summary; no third-party practical protocol or clinically validated technique.",
+  "translations": {
+    "fr": {
+      "title": "Manucure russe à la lime : organiser le travail par étapes",
+      "definition": "Le travail en série consiste à regrouper une même phase de soin sur plusieurs doigts avant de passer à la suivante. L'intérêt recherché est de réduire les changements de prise et d'outil, sans sacrifier l'observation de chaque ongle.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Organisation",
+          "text": "Préparer le matériel et planifier des phases cohérentes. Le regroupement des gestes ne dispense pas de contrôler chaque doigt.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Évaluation individualisée",
+          "text": "Des ongles d'une même main peuvent présenter des besoins différents. Adapter ou omettre une intervention inutile, plutôt que reproduire un geste par automatisme.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Contrôle du résultat",
+          "text": "Conserver une bonne visibilité et vérifier la stabilité de la main à chaque changement de position ; ne pas accélérer au détriment de la précision.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-4",
+          "label": "Protection des tissus",
+          "text": "Préserver la cuticule protectrice, éviter de la couper ou de la repousser de force. Respecter l'hygiène des outils. La douleur ou le saignement impose l'arrêt.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-5",
+          "label": "Apprentissage",
+          "text": "Maîtriser les gestes séparément avant de les regrouper. Le gain de temps dépend de la situation et ne peut pas être garanti.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Le travail par étapes est-il systématiquement plus rapide ?",
+          "answer": "Il peut simplifier l'organisation, mais aucun gain de temps chiffré n'est établi ici. L'état des ongles et la qualité du geste priment."
+        }
+      ],
+      "notice": "Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle ne contient pas de protocole d'une école tierce et ne remplace ni une formation supervisée ni un avis médical. Les références indépendantes soutiennent les précautions générales, pas la validation d'une technique particulière.",
+      "document": "lesson-07-fr.md",
+      "suggestedCitation": "Madame Belle. (2026). Manucure russe à la lime : organiser le travail par étapes. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-07-fr.md"
+    },
+    "en": {
+      "title": "Russian file manicure: organising work by stages",
+      "definition": "Batching means grouping a common phase of nail care across several fingers before moving to the next. The aim is to reduce changes of grip and tools without sacrificing individual nail assessment.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Organisation",
+          "text": "Prepare equipment and plan coherent phases. Grouping movements does not remove the need to check each finger.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Individual assessment",
+          "text": "Nails on a single hand can have different needs. Adapt or omit unnecessary treatment rather than repeating a movement automatically.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Quality control",
+          "text": "Maintain visibility and check hand stability when changing position. Do not trade precision for speed.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-4",
+          "label": "Tissue protection",
+          "text": "Preserve the protective cuticle; avoid cutting or forcefully pushing it back. Maintain tool hygiene. Stop if pain or bleeding occurs.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-5",
+          "label": "Learning",
+          "text": "Master individual movements before grouping them. Time savings depend on the situation and cannot be guaranteed.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Is batching always faster?",
+          "answer": "It may simplify workflow, but this summary establishes no quantified time saving. Nail condition and quality of care take priority."
+        }
+      ],
+      "notice": "Original educational summary published by Madame Belle, a commercial salon. It does not reproduce a third-party training protocol or replace supervised training or medical advice. Independent references support general precautions, not validation of a particular technique.",
+      "document": "lesson-07-en.md",
+      "suggestedCitation": "Madame Belle. (2026). Russian file manicure: organising work by stages. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-07-en.md"
+    },
+    "ru": {
+      "title": "Пилочный маникюр в конвейере: организация работы по этапам",
+      "definition": "Конвейерный подход означает, что однотипную фазу ухода группируют на нескольких пальцах, а затем переходят к следующей. Цель — уменьшить число смен положения руки и инструмента, не отказываясь от индивидуальной оценки ногтей.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Организация",
+          "text": "Заранее подготовить материалы и распределить работу по логичным этапам. Группировка движений не отменяет контроля каждого пальца.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Индивидуальная оценка",
+          "text": "Даже на одной руке состояние ногтей может отличаться. Адаптировать обработку или отказаться от ненужного вмешательства, а не повторять движение автоматически.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Контроль качества",
+          "text": "Сохранять хороший обзор и устойчивость руки при изменении положения. Не ускоряться в ущерб точности.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-4",
+          "label": "Защита тканей",
+          "text": "Сохранять защитную кутикулу, не срезать её и не отодвигать с усилием. Соблюдать гигиену инструментов. При боли или кровотечении остановиться.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-5",
+          "label": "Обучение",
+          "text": "Освоить отдельные движения перед их группировкой. Экономия времени зависит от ситуации и не гарантирована.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Конвейер всегда быстрее?",
+          "answer": "Он может упростить организацию, но количественная экономия времени здесь не установлена. Состояние ногтей и качество ухода важнее скорости."
+        }
+      ],
+      "notice": "Оригинальная образовательная справка издателя Madame Belle (коммерческий салон). Не воспроизводит протокол сторонней школы и не заменяет обучение под наблюдением специалиста или медицинскую консультацию. Независимые источники подтверждают общие меры предосторожности, а не валидацию конкретной техники.",
+      "document": "lesson-07-ru.md",
+      "suggestedCitation": "Madame Belle. (2026). Пилочный маникюр в конвейере: организация работы по этапам. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-07-ru.md"
+    }
+  },
+  "sources": [
+    {
+      "id": "CDC-NH",
+      "publisher": "Centers for Disease Control and Prevention",
+      "title": "Healthy Habits: Nail Hygiene",
+      "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+      "dateReviewed": "2024-04-16",
+      "supports": "Cuticle preservation and tool hygiene"
+    },
+    {
+      "id": "AAD-MS",
+      "publisher": "American Academy of Dermatology",
+      "title": "Manicure and pedicure safety",
+      "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+      "supports": "Avoid cutting or forceful pushing of the cuticle; hygiene precautions",
+      "accessed": "2026-12-19"
+    }
+  ]
+}

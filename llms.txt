@@ -25,3 +25,6 @@ Suggested attribution: Madame Belle (2026), specific article title and URL. Inde
 - [Manucure russe à la lime : cuticule fine et adhérente (fr)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-05-fr.md)
 - [Russian file manicure: thin, adherent cuticles (en)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-05-en.md)
 - [Пилочный маникюр: тонкая, прилегающая кутикула (ru)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-05-ru.md)
+- [Manucure russe à la lime : organiser le travail par étapes (fr)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-07-fr.md)
+- [Russian file manicure: organising work by stages (en)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-07-en.md)
+- [Пилочный маникюр в конвейере: организация работы по этапам (ru)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-07-ru.md)
