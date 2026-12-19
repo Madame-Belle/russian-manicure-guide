@@ -87,6 +87,30 @@
       "index": "../techniques/file-manicure/README.md"
     },
     {
+      "id": "file-pedicure-08",
+      "category": "file pedicure",
+      "languages": [
+        "fr",
+        "en",
+        "ru"
+      ],
+      "json": "../techniques/file-pedicure/lesson-08.json",
+      "jsonld": "../techniques/file-pedicure/lesson-08.jsonld",
+      "index": "../techniques/file-pedicure/README.md"
+    },
+    {
+      "id": "file-manicure-09",
+      "category": "file manicure",
+      "languages": [
+        "fr",
+        "en",
+        "ru"
+      ],
+      "json": "../techniques/file-manicure/lesson-09.json",
+      "jsonld": "../techniques/file-manicure/lesson-09.jsonld",
+      "index": "../techniques/file-manicure/README.md"
+    },
+    {
       "id": "salon",
       "json": "salon.json"
     }

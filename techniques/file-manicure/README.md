@@ -56,4 +56,14 @@ Public educational summaries in French, English and Russian. Full practical cour
 - [Structured knowledge (JSON)](lesson-07.json)
 - [Semantic metadata (JSON-LD)](lesson-07.jsonld)
 
+## Урок 8 / Leçon 8 / Lesson 8 — [Пилочный педикюр / Pédicure à la lime / File pedicure](../file-pedicure/README.md)
+
+## Урок 9 / Leçon 9 / Lesson 9
+
+- [Русский — тонкая кутикула с неравномерным контуром](lesson-09-ru.md)
+- [Français — cuticule fine au contour irrégulier](lesson-09-fr.md)
+- [English — thin cuticles with uneven contours](lesson-09-en.md)
+- [Structured knowledge (JSON)](lesson-09.json)
+- [Semantic metadata (JSON-LD)](lesson-09.jsonld)
+
 [Guide / Справочник](../../README.md) · [Hygiène / Hygiene](../../sterilization.md) · [Sources](../../sources.md)

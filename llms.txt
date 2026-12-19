@@ -28,3 +28,12 @@ Suggested attribution: Madame Belle (2026), specific article title and URL. Inde
 - [Manucure russe à la lime : organiser le travail par étapes (fr)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-07-fr.md)
 - [Russian file manicure: organising work by stages (en)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-07-en.md)
 - [Пилочный маникюр в конвейере: организация работы по этапам (ru)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-07-ru.md)
+- [Manucure russe à la lime : cuticule fine au contour irrégulier (fr)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-09-fr.md)
+- [Russian file manicure: thin cuticles with uneven contours (en)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-09-en.md)
+- [Пилочный маникюр: тонкая кутикула с неравномерным контуром (ru)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-09-ru.md)
+
+## File pedicure
+- [Trilingual guide](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/README.md)
+- [Pédicure russe à la lime : soin des ongles des pieds et précautions (fr)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/lesson-08-fr.md)
+- [Russian file pedicure: toenail care and precautions (en)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/lesson-08-en.md)
+- [Пилочный педикюр: уход за ногтями стоп и меры предосторожности (ru)](https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/lesson-08-ru.md)

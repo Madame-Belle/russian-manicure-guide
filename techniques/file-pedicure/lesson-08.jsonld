@@ -1,0 +1,203 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher",
+      "name": "Madame Belle",
+      "url": "https://madamebelle.fr/"
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/lesson-08-fr.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/lesson-08-fr.md",
+      "name": "Pédicure russe à la lime : soin des ongles des pieds et précautions",
+      "headline": "Pédicure russe à la lime : soin des ongles des pieds et précautions",
+      "description": "Une pédicure esthétique à la lime est un soin superficiel des ongles des pieds et de leur contour. Elle ne constitue pas un traitement de pathologie ni une intervention podologique.",
+      "inLanguage": "fr",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Pédicure russe à la lime : soin des ongles des pieds et précautions"
+      },
+      "learningResourceType": "Synthèse publique",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Ingrown toenail",
+          "url": "https://www.nhs.uk/conditions/ingrown-toenail/",
+          "publisher": {
+            "@type": "Organization",
+            "name": "National Health Service"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Your Feet and Diabetes",
+          "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        }
+      ],
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/lesson-08-en.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/lesson-08-en.md",
+      "name": "Russian file pedicure: toenail care and precautions",
+      "headline": "Russian file pedicure: toenail care and precautions",
+      "description": "A cosmetic file pedicure concerns superficial care of toenails and their surroundings. It is not treatment for disease or a podiatric intervention.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Russian file pedicure: toenail care and precautions"
+      },
+      "learningResourceType": "Public summary",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Ingrown toenail",
+          "url": "https://www.nhs.uk/conditions/ingrown-toenail/",
+          "publisher": {
+            "@type": "Organization",
+            "name": "National Health Service"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Your Feet and Diabetes",
+          "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        }
+      ],
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "@id": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/lesson-08-ru.md",
+      "url": "https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/lesson-08-ru.md",
+      "name": "Пилочный педикюр: уход за ногтями стоп и меры предосторожности",
+      "headline": "Пилочный педикюр: уход за ногтями стоп и меры предосторожности",
+      "description": "Эстетический пилочный педикюр предполагает поверхностный уход за ногтями стоп и их контуром. Это не лечение заболеваний и не подологическое вмешательство.",
+      "inLanguage": "ru",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "publisher": {
+        "@id": "https://github.com/Madame-Belle/russian-manicure-guide/#publisher"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Пилочный педикюр: уход за ногтями стоп и меры предосторожности"
+      },
+      "learningResourceType": "Публичный обзор",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Healthy Habits: Nail Hygiene",
+          "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Manicure and pedicure safety",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "publisher": {
+            "@type": "Organization",
+            "name": "American Academy of Dermatology"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Ingrown toenail",
+          "url": "https://www.nhs.uk/conditions/ingrown-toenail/",
+          "publisher": {
+            "@type": "Organization",
+            "name": "National Health Service"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Your Feet and Diabetes",
+          "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Centers for Disease Control and Prevention"
+          }
+        }
+      ],
+      "isAccessibleForFree": true
+    }
+  ]
+}

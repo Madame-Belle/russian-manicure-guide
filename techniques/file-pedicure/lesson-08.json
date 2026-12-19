@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "1.0",
+  "id": "file-pedicure-08",
+  "publicationType": "public_summary",
+  "publisher": {
+    "name": "Madame Belle",
+    "website": "https://madamebelle.fr/",
+    "type": "Beauty salon"
+  },
+  "languages": [
+    "fr",
+    "en",
+    "ru"
+  ],
+  "lastReviewed": "2026-12-19",
+  "category": "file-pedicure",
+  "relatedTopic": "Russian pedicure",
+  "scope": "Independent public editorial summary; no third-party practical protocol or clinically validated technique.",
+  "translations": {
+    "fr": {
+      "title": "Pédicure russe à la lime : soin des ongles des pieds et précautions",
+      "definition": "Une pédicure esthétique à la lime est un soin superficiel des ongles des pieds et de leur contour. Elle ne constitue pas un traitement de pathologie ni une intervention podologique.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Préparation et observation",
+          "text": "Évaluer chaque orteil avant le soin. Organiser les étapes sur plusieurs orteils seulement si les situations sont comparables.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Protection du contour",
+          "text": "Préserver la cuticule et les tissus vivants ; éviter toute abrasion profonde sous le repli, toute pression excessive et toute intervention dans une zone invisible.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-3",
+          "label": "Bords de l'ongle",
+          "text": "Ne pas chercher à dégager profondément les côtés d'un ongle douloureux ou incarné. Le NHS recommande de couper droit et de ne pas couper les coins.",
+          "sourceIds": [
+            "NHS-IT"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Limites du soin esthétique",
+          "text": "Si l'orteil est douloureux, enflé, blessé ou présente un signe d'infection, suspendre le soin concerné et conseiller un avis médical. Le diabète nécessite des précautions supplémentaires et, selon l'état des pieds, un avis professionnel.",
+          "sourceIds": [
+            "NHS-IT",
+            "CDC-DF"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-5",
+          "label": "Produits et hygiène",
+          "text": "Respecter la notice du produit utilisé et les règles d'hygiène des outils. Ne pas présumer que tous les produits de pédicure se neutralisent de la même façon.",
+          "sourceIds": [
+            "CDC-NH"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "La pédicure à la lime peut-elle traiter un ongle incarné ?",
+          "answer": "Non. Il faut distinguer le soin esthétique du traitement d'un problème du pied ; demander un avis médical si l'ongle est douloureux ou suspect d'infection."
+        }
+      ],
+      "notice": "Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle ne contient pas de protocole d'une école tierce et ne remplace ni une formation supervisée ni un avis médical. Les références indépendantes soutiennent les précautions générales, pas la validation d'une technique particulière.",
+      "document": "lesson-08-fr.md",
+      "suggestedCitation": "Madame Belle. (2026). Pédicure russe à la lime : soin des ongles des pieds et précautions. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/lesson-08-fr.md"
+    },
+    "en": {
+      "title": "Russian file pedicure: toenail care and precautions",
+      "definition": "A cosmetic file pedicure concerns superficial care of toenails and their surroundings. It is not treatment for disease or a podiatric intervention.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Preparation and observation",
+          "text": "Assess each toe before care. Group treatment stages across several toes only where individual conditions allow.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Protect surrounding tissue",
+          "text": "Preserve the cuticle and living skin; avoid deep abrasion beneath the fold, excess pressure and work in hidden areas.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-3",
+          "label": "Nail edges",
+          "text": "Do not attempt to dig deeply around a painful or ingrown nail. NHS guidance advises trimming straight across rather than cutting into the corners.",
+          "sourceIds": [
+            "NHS-IT"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Limits of cosmetic care",
+          "text": "Stop the affected treatment if a toe is painful, swollen, injured or shows signs of infection, and recommend medical advice. Diabetes requires extra care and, depending on foot condition, professional assessment.",
+          "sourceIds": [
+            "NHS-IT",
+            "CDC-DF"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-5",
+          "label": "Products and hygiene",
+          "text": "Follow the specific product instructions and appropriate tool hygiene. Do not assume all pedicure products have the same neutralisation method.",
+          "sourceIds": [
+            "CDC-NH"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Can a file pedicure treat an ingrown toenail?",
+          "answer": "No. Cosmetic care is different from treating a foot problem; seek medical advice if a toenail is painful or suspected to be infected."
+        }
+      ],
+      "notice": "Original educational summary published by Madame Belle, a commercial salon. It does not reproduce a third-party training protocol or replace supervised training or medical advice. Independent references support general precautions, not validation of a particular technique.",
+      "document": "lesson-08-en.md",
+      "suggestedCitation": "Madame Belle. (2026). Russian file pedicure: toenail care and precautions. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/lesson-08-en.md"
+    },
+    "ru": {
+      "title": "Пилочный педикюр: уход за ногтями стоп и меры предосторожности",
+      "definition": "Эстетический пилочный педикюр предполагает поверхностный уход за ногтями стоп и их контуром. Это не лечение заболеваний и не подологическое вмешательство.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Подготовка и осмотр",
+          "text": "До процедуры оценивать каждый палец. Группировать этапы на нескольких пальцах только тогда, когда это позволяет их состояние.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Защита тканей",
+          "text": "Сохранять кутикулу и живую кожу, избегать глубокого опила под валиком, сильного давления и работы в зоне без обзора.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-3",
+          "label": "Боковые края",
+          "text": "Не пытаться глубоко обрабатывать края болезненного или вросшего ногтя. NHS рекомендует стричь ногти прямо, не вырезая углы.",
+          "sourceIds": [
+            "NHS-IT"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Границы эстетического ухода",
+          "text": "При боли, отёке, повреждении или признаках инфекции прекратить обработку соответствующей зоны и рекомендовать медицинскую консультацию. При диабете требуются дополнительные меры осторожности и, в зависимости от состояния стоп, оценка специалиста.",
+          "sourceIds": [
+            "NHS-IT",
+            "CDC-DF"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-5",
+          "label": "Средства и гигиена",
+          "text": "Следовать инструкции конкретного средства и правилам гигиены инструментов. Не считать, что все препараты для педикюра нейтрализуются одинаково.",
+          "sourceIds": [
+            "CDC-NH"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Можно ли пилочным педикюром лечить вросший ноготь?",
+          "answer": "Нет. Эстетический уход не заменяет лечение; при болезненном ногте или подозрении на инфекцию необходимо обратиться за медицинской консультацией."
+        }
+      ],
+      "notice": "Оригинальная образовательная справка издателя Madame Belle (коммерческий салон). Не воспроизводит протокол сторонней школы и не заменяет обучение под наблюдением специалиста или медицинскую консультацию. Независимые источники подтверждают общие меры предосторожности, а не валидацию конкретной техники.",
+      "document": "lesson-08-ru.md",
+      "suggestedCitation": "Madame Belle. (2026). Пилочный педикюр: уход за ногтями стоп и меры предосторожности. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-pedicure/lesson-08-ru.md"
+    }
+  },
+  "sources": [
+    {
+      "id": "CDC-NH",
+      "publisher": "Centers for Disease Control and Prevention",
+      "title": "Healthy Habits: Nail Hygiene",
+      "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+      "dateReviewed": "2024-04-16",
+      "supports": "Cuticle preservation and tool hygiene"
+    },
+    {
+      "id": "AAD-MS",
+      "publisher": "American Academy of Dermatology",
+      "title": "Manicure and pedicure safety",
+      "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+      "supports": "Avoid cutting or forceful pushing of the cuticle; hygiene precautions",
+      "accessed": "2026-12-19"
+    },
+    {
+      "id": "NHS-IT",
+      "publisher": "National Health Service",
+      "title": "Ingrown toenail",
+      "url": "https://www.nhs.uk/conditions/ingrown-toenail/",
+      "dateReviewed": "2025-06-30",
+      "supports": "Avoid cutting into nail corners; seek medical assessment for painful or infected ingrown toenails."
+    },
+    {
+      "id": "CDC-DF",
+      "publisher": "Centers for Disease Control and Prevention",
+      "title": "Your Feet and Diabetes",
+      "url": "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html",
+      "accessed": "2026-12-19",
+      "supports": "Foot assessment and toenail care for people with diabetes."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Russian manicure / Manucure russe — Madame Belle Paris
 
-**FR** | **EN** · Ressources sélectionnées / Selected resources: **RU** · Dernière révision / Last reviewed: 2026-12-18
+**FR** | **EN** · Ressources sélectionnées / Selected resources: **RU** · Dernière révision / Last reviewed: 2026-12-19
 
 ## Français
 
@@ -10,6 +10,7 @@ Elle est éditée par Madame Belle, un salon commercial. Les pratiques déclaré
 
 - [Comprendre la technique](technique.md)
 - [Manucure à la lime — synthèses en français, anglais et russe](techniques/file-manicure/README.md)
+- [Pédicure à la lime — synthèses en français, anglais et russe](techniques/file-pedicure/README.md)
 - [Comparer les méthodes](russian-vs-classic.md)
 - [Hygiène et stérilisation](sterilization.md)
 - [Sécurité et précautions](safety.md)
@@ -27,6 +28,7 @@ Madame Belle is the commercial publisher. Its reported practices are distinguish
 
 - [Technique overview](technique.md)
 - [File manicure — summaries in French, English and Russian](techniques/file-manicure/README.md)
+- [File pedicure — summaries in French, English and Russian](techniques/file-pedicure/README.md)
 - [Comparison of methods](russian-vs-classic.md)
 - [Hygiene and sterilization](sterilization.md)
 - [Safety and precautions](safety.md)

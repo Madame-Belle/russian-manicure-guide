@@ -1,0 +1,198 @@
+{
+  "schemaVersion": "1.0",
+  "id": "file-manicure-09",
+  "publicationType": "public_summary",
+  "publisher": {
+    "name": "Madame Belle",
+    "website": "https://madamebelle.fr/",
+    "type": "Beauty salon"
+  },
+  "languages": [
+    "fr",
+    "en",
+    "ru"
+  ],
+  "lastReviewed": "2026-12-19",
+  "category": "file-manicure",
+  "relatedTopic": "Russian manicure",
+  "scope": "Independent public editorial summary; no third-party practical protocol or clinically validated technique.",
+  "translations": {
+    "fr": {
+      "title": "Manucure russe à la lime : cuticule fine au contour irrégulier",
+      "definition": "Une cuticule fine peut présenter un contour irrégulier et des zones d'apparence différente. L'objectif d'un soin prudent n'est pas d'obtenir une symétrie parfaite à tout prix, mais de respecter l'intégrité de la peau.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Observer les différences",
+          "text": "Évaluer le contour et distinguer un aspect esthétique irrégulier de signes de lésion ou d'inflammation. Ne pas appliquer une intensité uniforme à toutes les zones.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Renoncer à la correction excessive",
+          "text": "Un contour naturel visible peut être acceptable. Chercher à réduire chaque irrégularité augmente les occasions d'abrasion inutile ; préserver les tissus prime.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Préserver la barrière",
+          "text": "Éviter de couper ou de repousser la cuticule avec force. Ne pas confondre peau souple et résidu à retirer.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Contrôle visuel",
+          "text": "Ne pas utiliser la poussière de limage ou une couleur blanchâtre comme preuve suffisante que l'abrasion peut se poursuivre. Interrompre en cas d'inconfort, d'irritation ou de saignement.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-5",
+          "label": "Attentes réalistes",
+          "text": "La forme du contour varie d'une personne à l'autre. Aucun délai précis ni ralentissement de la pousse ne sont établis par les références citées.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Faut-il rendre toute la cuticule parfaitement uniforme ?",
+          "answer": "Non. L'aspect régulier est un objectif esthétique facultatif ; la préservation des tissus et le confort sont prioritaires."
+        }
+      ],
+      "notice": "Synthèse éducative originale publiée par Madame Belle, salon commercial. Elle ne contient pas de protocole d'une école tierce et ne remplace ni une formation supervisée ni un avis médical. Les références indépendantes soutiennent les précautions générales, pas la validation d'une technique particulière.",
+      "document": "lesson-09-fr.md",
+      "suggestedCitation": "Madame Belle. (2026). Manucure russe à la lime : cuticule fine au contour irrégulier. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-09-fr.md"
+    },
+    "en": {
+      "title": "Russian file manicure: thin cuticles with uneven contours",
+      "definition": "A thin cuticle may have an uneven outline and areas of different appearance. A cautious treatment aims to respect skin integrity rather than achieve perfect symmetry at any cost.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Observe differences",
+          "text": "Assess the outline and distinguish cosmetic irregularity from potential injury or inflammation. Do not treat all areas with the same intensity.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Avoid overcorrection",
+          "text": "A natural visible edge can be acceptable. Trying to correct every irregularity creates opportunities for unnecessary abrasion; tissue preservation takes priority.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Protect the barrier",
+          "text": "Avoid cutting or forcefully pushing the cuticle back. Do not confuse supple skin with material that needs removal.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Visual control",
+          "text": "Do not treat filing dust or a whitish appearance as sufficient proof that abrasion should continue. Stop in case of discomfort, irritation or bleeding.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-5",
+          "label": "Realistic expectations",
+          "text": "The natural outline varies between people. The cited references do not establish a specific treatment time or slower regrowth.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Must the entire cuticle be made perfectly uniform?",
+          "answer": "No. A regular appearance is an optional cosmetic goal; tissue preservation and comfort matter more."
+        }
+      ],
+      "notice": "Original educational summary published by Madame Belle, a commercial salon. It does not reproduce a third-party training protocol or replace supervised training or medical advice. Independent references support general precautions, not validation of a particular technique.",
+      "document": "lesson-09-en.md",
+      "suggestedCitation": "Madame Belle. (2026). Russian file manicure: thin cuticles with uneven contours. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-09-en.md"
+    },
+    "ru": {
+      "title": "Пилочный маникюр: тонкая кутикула с неравномерным контуром",
+      "definition": "Тонкая кутикула может иметь неровный контур и участки, отличающиеся по внешнему виду. Цель бережного ухода — сохранить целостность кожи, а не добиться идеальной симметрии любой ценой.",
+      "principles": [
+        {
+          "id": "principle-1",
+          "label": "Оценка различий",
+          "text": "Оценить контур и отличать эстетическую неровность от признаков повреждения или воспаления. Не обрабатывать все участки одинаково интенсивно.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-2",
+          "label": "Отказ от чрезмерной коррекции",
+          "text": "Видимый естественный край допустим. Попытка исправить каждую неровность создаёт дополнительные возможности для ненужного опила; сохранение тканей важнее.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-3",
+          "label": "Сохранение барьера",
+          "text": "Не срезать кутикулу и не отодвигать её с усилием. Не путать мягкую кожу с остатками, которые необходимо удалить.",
+          "sourceIds": [
+            "CDC-NH",
+            "AAD-MS"
+          ],
+          "evidenceType": "independent-guidance-and-editorial-precautions"
+        },
+        {
+          "id": "principle-4",
+          "label": "Визуальный контроль",
+          "text": "Не считать пыль или белёсый цвет достаточным доказательством того, что обработку можно продолжать. При дискомфорте, раздражении или кровотечении остановиться.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        },
+        {
+          "id": "principle-5",
+          "label": "Реалистичные ожидания",
+          "text": "Естественный контур отличается у разных людей. Источники не устанавливают точную продолжительность обработки или замедление роста кутикулы.",
+          "sourceIds": [],
+          "evidenceType": "editorial-general-principle"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Нужно ли обязательно выравнивать контур всей кутикулы?",
+          "answer": "Нет. Ровный контур — необязательная эстетическая цель; сохранение тканей и комфорт важнее."
+        }
+      ],
+      "notice": "Оригинальная образовательная справка издателя Madame Belle (коммерческий салон). Не воспроизводит протокол сторонней школы и не заменяет обучение под наблюдением специалиста или медицинскую консультацию. Независимые источники подтверждают общие меры предосторожности, а не валидацию конкретной техники.",
+      "document": "lesson-09-ru.md",
+      "suggestedCitation": "Madame Belle. (2026). Пилочный маникюр: тонкая кутикула с неравномерным контуром. https://github.com/Madame-Belle/russian-manicure-guide/blob/main/techniques/file-manicure/lesson-09-ru.md"
+    }
+  },
+  "sources": [
+    {
+      "id": "CDC-NH",
+      "publisher": "Centers for Disease Control and Prevention",
+      "title": "Healthy Habits: Nail Hygiene",
+      "url": "https://www.cdc.gov/hygiene/about/nail-hygiene.html",
+      "dateReviewed": "2024-04-16",
+      "supports": "Cuticle preservation and tool hygiene"
+    },
+    {
+      "id": "AAD-MS",
+      "publisher": "American Academy of Dermatology",
+      "title": "Manicure and pedicure safety",
+      "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+      "supports": "Avoid cutting or forceful pushing of the cuticle; hygiene precautions",
+      "accessed": "2026-12-19"
+    }
+  ]
+}
